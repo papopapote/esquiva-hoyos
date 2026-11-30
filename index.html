@@ -437,13 +437,14 @@ function hitBtn(p){ for (let i = UI.length - 1; i >= 0; i--){ const b = UI[i]; i
 cv.addEventListener('pointerdown', e => {
   SFX.init(); e.preventDefault(); try { cv.setPointerCapture(e.pointerId); } catch(_){}
   const p = tp(e), b = hitBtn(p);
+  if (scene === 'play' && G.comic && !G.paused && !(b && b.id === 'pause')){ skipComic(); ptrs.set(e.pointerId, { kind:'btn' }); return; }
   if (b){ if (b.hold) ptrs.set(e.pointerId, { kind:'hold', id:b.id }); else { ptrs.set(e.pointerId, { kind:'btn' }); SFX.click(); b.fn(); } }
   else ptrs.set(e.pointerId, { kind:'steer', lastX:p.x });
 });
 cv.addEventListener('pointermove', e => {
   const q = ptrs.get(e.pointerId); if (!q || q.kind !== 'steer') return;
   const p = tp(e);
-  if (scene === 'play' && G.P && G.state === 'run') G.P.tgtLat += (p.x - q.lastX) / G.Z * 1.25;
+  if (scene === 'play' && G.P && G.state === 'run' && !G.comic) G.P.tgtLat += (p.x - q.lastX) / G.Z * 1.25;
   q.lastX = p.x;
 });
 const up = e => ptrs.delete(e.pointerId);
@@ -455,6 +456,7 @@ addEventListener('keydown', e => {
   if (e.repeat) return;
   if (e.code === 'KeyM') SFX.toggle();
   if (scene === 'play'){
+    if (G.comic && ['Space', 'Enter'].includes(e.code)) skipComic();
     if (e.code === 'KeyP' || e.code === 'Escape') togglePause();
     if (e.code === 'KeyA') chooseTurn('L'); if (e.code === 'KeyW') chooseTurn('S'); if (e.code === 'KeyD') chooseTurn('R');
   } else if (e.code === 'Enter' || e.code === 'Space'){ const b = UI.find(b => b.main); if (b) b.fn(); }
@@ -586,7 +588,7 @@ function updateMinistro(dt, run){
   // decretos absurdos
   G.decT -= dt;
   if (G.decree){ G.decree.t -= dt; if (G.decree.t <= 0){ msg('Decreto derogado', 1, 16, '#ddd', 140); G.decree = null; } }
-  if (run && G.decT <= 0 && !G.decree){ G.decT = rnd(26, 38); const d = pick(DECRETOS.filter(d => !(d.k === 'pacos30' && !G.cops.length))); G.decree = Object.assign({ t:18, n:Math.floor(rnd(1000, 9999)) }, d); SFX.whistle(); }
+  if (run && G.decT <= 0 && !G.decree){ G.decT = rnd(26, 38); const d = pick(DECRETOS.filter(d => !(d.k === 'pacos30' && !G.cops.length))); G.decree = Object.assign({ t:18, n:Math.floor(rnd(1000, 9999)) }, d); SFX.whistle(); comic({ who:'ministro', name:'MINISTRO BAGATELA', title:'📜 DECRETO N° ' + G.decree.n, col:'#b28dff', line:d.tx, minor:true }); }
   if (G.decree && run){
     if (G.decree.k === 'recto') P.tgtLat += Math.sin(G.t * 2.6) * dt * 5;
     if (G.decree.k === 'cumbia'){ G.cumT -= dt; if (G.cumT <= 0){ G.cumT = 1.6; SFX.cumbia(); } }
@@ -595,13 +597,13 @@ function updateMinistro(dt, run){
   // órdenes inútiles a los pacos
   G.ordT -= dt;
   if (run && G.ordT <= 0 && G.cops.some(c => c.state === 'chase')){ G.ordT = rnd(18, 26); const o = pick(ORDENES);
-    msg('📻 MINISTRO BAGATELA', 2, 18, '#ffd23f', -20, o); for (const c of G.cops) if (c.state === 'chase') blunder(c, 'orden', 3.6); }
+    comic({ who:'ministro', name:'MINISTRO BAGATELA', title:'📻 ORDEN POR RADIO', col:'#b28dff', line:o, sub:'Los pacos dejan de perseguirte un rato', minor:true }); for (const c of G.cops) if (c.state === 'chase') blunder(c, 'orden', 3.6); }
   // inauguración
   if (!I) return;
   I.bubT -= dt;
   const e = ED[I.e], rel = (P.s - I.s) * I.dir, onE = P.e === I.e && P.dir === I.dir;
   const d = Math.hypot(I.mx - P.x, I.my - P.y); I.d = d;
-  if (I.state === 'wait' && d < 36 && run){ I.state = 'speech'; I.tT = 4.2; I.k = 0; msg('🎩 ¡INAUGURACIÓN! FRENA', 1.4, 20, '#ffd23f', 40, 'El Ministro de Temas Poco Importantes inaugura ' + I.obj); }
+  if (I.state === 'wait' && d < 36 && run){ I.state = 'speech'; I.tT = 4.2; I.k = 0; comic({ who:'ministro', tool:true, name:'MINISTRO BAGATELA', title:'🎩 ¡INAUGURACIÓN! FRENA', col:'#b28dff', line:'Queridos vecinos: hoy inauguro ' + I.obj + '. ¡Que nadie rompa mi cinta!', sub:'Frena antes de la cinta roja o te cae multa ministerial (+3 s)' }); }
   if (I.state === 'speech'){
     I.tT -= dt; const k = Math.min(DISCURSO.length - 1, Math.floor((4.2 - I.tT) / 1.4) * 2); if (k !== I.k || I.bubT <= 0){ I.k = k; I.bub = DISCURSO[k]; I.bubT = 1.4; }
     if (I.tT <= 0){ I.state = 'done'; I.bub = '¡Queda inaugurado ' + I.obj + '!'; I.bubT = 4; SFX.win(); G.churus += 3; for (let k = 0; k < 14; k++) G.fx.push({ k:'conf', x:I.mx, y:I.my, vx:rnd(-6, 6), vy:rnd(-6, 6), t:0, life:1.4, c:pick(['#e8414c', '#ffd23f', '#3a7bd5', '#7dff8a']) }); }
@@ -618,8 +620,10 @@ function updateMayor(dt, run){
     m.bubT -= dt;
     const d = Math.hypot(m.x - P.x, m.y - P.y);
     if (!m.seen && d < 70){ m.seen = true; G.mayorSeen = (G.mayorSeen || 0) + 1;
-      msg(G.mayorSeen === 1 ? '¡APARECIÓ EL ALCALDE TODONOVIC!' : pick(['¿OTRA VEZ EL ALCALDE?', '¿¡CÓMO LLEGÓ ANTES QUE YO!?', '¡EL ALCALDE ESTÁ EN TODAS!']), 1.6, 20, '#ffb347', 70,
-        G.mayorSeen === 1 ? 'Hace todas las pegas de la muni él mismo' : null); }
+      m.bub = Math.random() < 0.5 ? pick(ORGULLO) : pick(MAYOR[m.t]); m.bubT = Math.max(4, m.bub.length / 8);
+      comic({ who:'alcalde', tool:m.t, name:'ALCALDE TODONOVIC', col:'#ff9f43', line:m.bub, snd:'coin',
+        title:G.mayorSeen === 1 ? '¡APARECIÓ EL ALCALDE!' : pick(['¿OTRA VEZ EL ALCALDE?', '¿¡CÓMO LLEGÓ ANTES QUE YO!?', '¡EL ALCALDE ESTÁ EN TODAS!']),
+        sub:G.mayorSeen === 1 ? 'Hace todas las pegas de la muni él mismo. Y entrena todas las mañanas.' : null }); }
     if (m.bubT <= -3 && d < 70){ m.bub = Math.random() < 0.45 ? pick(ORGULLO) : pick(MAYOR[m.t]); m.bubT = Math.max(4, m.bub.length / 8); }
     if (!run || m.used) continue;
     if (m.t === 'pala' && d < 30 && m.h && !m.h.cool){ m.used = true; m.h.gone = true; G.churus += 3; SFX.boing(); G.fx.push({ k:'dust', x:m.h.x, y:m.h.y, t:0, life:1 }); msg('¡HOYO TAPADO EN VIVO!', 1.4, 20, '#7dff8a', 100, 'El alcalde lo tapó con su propia pala. +3 churus'); }
@@ -635,8 +639,8 @@ function updateRevuelta(dt, run){
   const P = G.P;
   for (const a of G.allies){
     const d = Math.hypot(a.x - P.x, a.y - P.y);
-    if (a.t === 'perro' && !a.used && d < 6 && run){ a.used = true; G.dog = { t:28, bite:0, x:a.x, y:a.y }; SFX.bark(); msg('¡EL NEGRO MATAPACOS SE SUBIÓ AL CARRO!', 2, 20, '#ffd23f', 30, 'Te acompaña un rato y les muerde los pantalones a los pacos'); }
-    if (a.t === 'pika' && d < 16 && run && !a.used && G.cops.length){ a.used = true; SFX.dance(); msg('¡BAILA, TÍA PIKACHU!', 1.8, 24, '#ffe14d', 30, 'Los pacos se pusieron a bailar');
+    if (a.t === 'perro' && !a.used && d < 6 && run){ a.used = true; G.dog = { t:28, bite:0, x:a.x, y:a.y }; SFX.bark(); comic({ who:'perro', name:'NEGRO MATAPACOS', title:'¡SE SUBIÓ AL CARRO!', col:'#e8414c', line:'¡GUAU! ¡GUAU GUAU!', sub:'Te acompaña un rato y les muerde los pantalones a los pacos' }); }
+    if (a.t === 'pika' && d < 16 && run && !a.used && G.cops.length){ a.used = true; SFX.dance(); comic({ who:'pika', name:'TÍA PIKACHU', title:'¡BAILA, TÍA PIKACHU!', col:'#ffe14d', line:'¡Pika pika! ¡A bailar, pacos!', sub:'Los pacos se pusieron a bailar' });
       for (const c of G.cops) blunder(c, 'baile', 3.8); }
   }
   if (G.dog){
@@ -684,10 +688,124 @@ function damage(kind, mult = 1){
   G.meter = Math.max(0, G.meter - v);
 }
 
+// ---------- Viñeta cómic: el auto se congela estilo Matrix y el personaje sale en primer plano ----------
+const COMIC_SLOW = 0.45;   // cámara lenta antes de congelar
+const COMIC_FIG = {        // alto y pie de cada figura (en px a escala 1) para encuadrarla
+  alcalde:{ h:80, foot:32, sc:4.4 }, paco:{ h:52, foot:20, sc:5.6 }, general:{ h:52, foot:18, sc:6 },
+  ministro:{ h:54, foot:15, sc:5.6 }, perro:{ h:26, foot:9, sc:9 }, pika:{ h:52, foot:18, sc:5.6 } };
+function comic(o){
+  // o = { who, name, line, title, sub, col, tool, minor, snd }
+  if (o.minor && (G.comic || G.time - (G.comicEnd || -99) < 6)){ msg(o.title || o.name, 1.6, 20, o.col || '#ffe14d', 0, o.sub || o.line); return; }
+  if (G.comic){ G.comicQ = G.comicQ || []; if (G.comicQ.length < 3) G.comicQ.push(o); return; }
+  startComic(o, false);
+}
+function startComic(o, quick){
+  const n = (o.line || '').length + (o.sub || '').length + (o.title || '').length;
+  G.comic = Object.assign({ t:quick ? COMIC_SLOW : 0, dur:clamp(2.8 + n / 16, 3.4, 7), col:'#ffd23f', orb:(Math.random() < 0.5 ? -1 : 1) * 0.55 }, o);
+  G.comic.end = COMIC_SLOW + G.comic.dur;
+  SFX.whistle(); if (o.snd && SFX[o.snd]) SFX[o.snd]();
+}
+function skipComic(){ const c = G.comic; if (c && c.t > COMIC_SLOW + 0.5 && c.t < c.end) c.t = c.end; }
+// devuelve el factor de tiempo para el resto del juego: <1 cámara lenta, 0 congelado
+function stepComic(dt){
+  const c = G.comic; if (!c) return 1;
+  c.t += dt;
+  const out = c.end + 0.25;
+  if (c.t >= out){ G.comic = null; G.comicEnd = G.time; G.camOrb = 0; G.camZm = 1;
+    if (G.comicQ && G.comicQ.length){ startComic(G.comicQ.shift(), true); return 0; }
+    return 1; }
+  const u = c.t < c.end ? clamp(c.t / (COMIC_SLOW + 0.4), 0, 1) : 1 - (c.t - c.end) / 0.25, e = u * u * (3 - 2 * u);
+  G.camOrb = c.orb * e; G.camZm = 1 + 0.45 * e;
+  if (G.msgQ) for (const m of G.msgQ) m.born += dt;    // los avisos en fila no se vencen mientras dura la viñeta
+  return c.t < COMIC_SLOW ? 0.12 : 0;
+}
+function comicFig(who, x, y, sc, c){
+  ctx.save(); ctx.translate(x, y); ctx.scale(sc, sc);
+  if (who === 'alcalde') mayorFig(0, 0, c.tool || 'pala', false);
+  else if (who === 'paco') pacoFig(0, 0, 1);
+  else if (who === 'general') generalFig(0, 0, 1, c.hp ?? 3);
+  else if (who === 'ministro') ministroFig(0, 0, 1, !!c.tool);
+  else if (who === 'perro') dogFig(0, 0, 1);
+  else if (who === 'pika') pikaFig(0, 0, 1);
+  ctx.restore();
+}
+function comicBg(c, pw, ph){
+  const k = Math.min(2, KPX), cv2 = document.createElement('canvas'); cv2.width = Math.ceil(pw * k); cv2.height = Math.ceil(ph * k);
+  const g = cv2.getContext('2d'); g.scale(k, k);
+  g.fillStyle = c.col; g.fillRect(0, 0, pw, ph);
+  const cx = pw / 2, cy = ph * 0.62, R = Math.hypot(pw, ph);
+  g.fillStyle = 'rgba(255,255,255,.28)';
+  for (let i = 0; i < 18; i++){ const a = i / 18 * TAU; g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx + Math.cos(a) * R, cy + Math.sin(a) * R); g.lineTo(cx + Math.cos(a + TAU / 36) * R, cy + Math.sin(a + TAU / 36) * R); g.closePath(); g.fill(); }
+  g.fillStyle = 'rgba(0,0,0,.16)'; g.beginPath();      // trama de puntitos (halftone)
+  for (let y = 6; y < ph; y += 12) for (let x = (y / 12 % 2) * 6 + 6; x < pw; x += 12){ const r = clamp(Math.hypot(x - cx, y - cy) / R * 7, 0.6, 4); g.moveTo(x + r, y); g.arc(x, y, r, 0, TAU); }
+  g.fill();
+  return cv2;
+}
+function drawComic(){
+  const c = G.comic; if (!c) return;
+  const T = c.t, inA = clamp(T / 0.3, 0, 1), outA = T > c.end ? clamp(1 - (T - c.end) / 0.25, 0, 1) : 1, A = inA * outA;
+  // mundo congelado: tinte verde y lluvia de letras estilo Matrix
+  ctx.fillStyle = `rgba(0,28,8,${0.55 * A})`; ctx.fillRect(0, 0, W, H);
+  ctx.font = '700 15px Menlo, monospace'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  const CH = 'MAIPÚHOYO0123456789アカサタナ$#%';
+  for (let k = 0; k < 20; k++){ const x = 12 + k * (W / 20), sp = 90 + (k * 53) % 110, y0 = ((G.time * sp + k * 211) % (H + 240)) - 120;
+    for (let j = 0; j < 8; j++){ ctx.fillStyle = j ? `rgba(70,255,110,${(0.42 - j * 0.05) * A})` : `rgba(210,255,215,${0.8 * A})`; ctx.fillText(CH[(k * 7 + j * 3 + Math.floor(G.time * 6)) % CH.length], x, y0 - j * 17); } }
+  // flash blanco al congelar
+  if (T > COMIC_SLOW - 0.05 && T < COMIC_SLOW + 0.15){ ctx.fillStyle = `rgba(255,255,255,${0.7 * (1 - (T - COMIC_SLOW + 0.05) / 0.2)})`; ctx.fillRect(0, 0, W, H); }
+  if (T < COMIC_SLOW) return;
+  // viñeta
+  const px = 14, pw = W - 28, py = SAFE_T + Math.max(70, H * 0.11), ph = Math.min(H * 0.6, H - py - 170 - SAFE_B);
+  const pu = clamp((T - COMIC_SLOW) / 0.3, 0, 1), sc = (pu < 1 ? 1 + 1.6 * Math.pow(pu - 1, 3) + 0.6 * Math.pow(pu - 1, 2) : 1) * (0.92 + 0.08 * outA);
+  if (!c.bg) c.bg = comicBg(c, pw, ph);
+  ctx.save(); ctx.globalAlpha = outA; ctx.translate(W / 2, py + ph / 2); ctx.rotate(-0.025); ctx.scale(sc, sc); ctx.translate(-W / 2, -(py + ph / 2));
+  ctx.fillStyle = '#111'; rr(px + 7, py + 8, pw, ph, 6); ctx.fill();                 // sombra
+  ctx.save(); rr(px, py, pw, ph, 6); ctx.clip(); ctx.drawImage(c.bg, px, py, pw, ph);
+  // líneas de velocidad desde los bordes
+  const cx = W / 2, cy = py + ph * 0.62; ctx.strokeStyle = 'rgba(255,255,255,.75)'; ctx.lineWidth = 2;
+  for (let i = 0; i < 26; i++){ const a = i / 26 * TAU + Math.sin(G.time * 3 + i) * 0.03, r0 = Math.max(pw, ph) * (0.42 + 0.06 * Math.sin(G.time * 9 + i * 2)), r1 = r0 + 180;
+    ctx.beginPath(); ctx.moveTo(cx + Math.cos(a) * r0, cy + Math.sin(a) * r0); ctx.lineTo(cx + Math.cos(a) * r1, cy + Math.sin(a) * r1); ctx.stroke(); }
+  // título
+  let top = py + 12;
+  if (c.title){ txt(c.title, W / 2, top + 16, 24, '#fff', 'center', true, pw - 24); top += 38; }
+  // globo de diálogo
+  let bubB = top;
+  if (c.line){ const fs = c.line.length > 60 ? 18 : 21, ls = wrap(c.line, pw - 70, fs, 900), bh = ls.length * (fs + 5) + 22, bw = Math.min(pw - 30, Math.max(...ls.map(l => { ctx.font = `900 ${fs}px Arial`; return ctx.measureText(l).width; })) + 36);
+    const bx = W / 2 - bw / 2, by = top + 4;
+    ctx.fillStyle = '#fff'; ctx.strokeStyle = '#111'; ctx.lineWidth = 3.5;
+    ctx.beginPath(); ctx.moveTo(W / 2 - 18, by + bh - 2); ctx.lineTo(W / 2 + 10, by + bh + 26); ctx.lineTo(W / 2 + 14, by + bh - 2); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.ellipse(W / 2, by + bh / 2, bw / 2 + 8, bh / 2 + 6, 0, 0, TAU); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#fff'; ctx.fillRect(W / 2 - 16, by + bh - 10, 28, 14);
+    ctx.fillStyle = '#111'; ctx.font = `900 ${fs}px Arial, sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    const shown = Math.floor((T - COMIC_SLOW - 0.15) * 60); let left = shown;   // texto que va apareciendo
+    ls.forEach((l, i) => { if (left <= 0) return; ctx.fillText(l.slice(0, left), W / 2, by + 11 + (fs + 5) * (i + 0.5)); left -= l.length; });
+    bubB = by + bh + 28; }
+  // personaje en primer plano
+  const F = COMIC_FIG[c.who] || COMIC_FIG.paco, footY = py + ph - 46, room = footY - bubB - 6;
+  const fsc = Math.max(2.2, Math.min(F.sc, room / F.h)) * (1 + 0.05 * Math.sin(G.time * 2.5));
+  ctx.fillStyle = 'rgba(0,0,0,.25)'; ctx.beginPath(); ctx.ellipse(W / 2, footY + 6, 26 * fsc / 3, 6 * fsc / 3, 0, 0, TAU); ctx.fill();
+  comicFig(c.who, W / 2, footY - F.foot * fsc, fsc, c);
+  ctx.restore();
+  ctx.strokeStyle = '#111'; ctx.lineWidth = 5; rr(px, py, pw, ph, 6); ctx.stroke();
+  // nombre del personaje
+  ctx.font = '900 17px Arial, sans-serif'; const nw = ctx.measureText(c.name).width + 22;
+  ctx.fillStyle = '#ffe14d'; ctx.strokeStyle = '#111'; ctx.lineWidth = 3; rr(px + 12, py + ph - 34, nw, 28, 4); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = '#111'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.fillText(c.name, px + 23, py + ph - 20);
+  ctx.restore();
+  // recuadro de narrador bajo la viñeta
+  ctx.globalAlpha = outA;
+  let yb = py + ph + 18;
+  if (c.sub){ const ls = wrap(c.sub, pw - 40, 15); const bh = ls.length * 20 + 14;
+    ctx.fillStyle = '#fff6c8'; ctx.strokeStyle = '#111'; ctx.lineWidth = 3; rr(px + 10, yb, pw - 20, bh, 4); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#111'; ctx.font = '700 15px Arial, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ls.forEach((l, i) => ctx.fillText(l, W / 2, yb + 17 + i * 20)); yb += bh + 10; }
+  if (T > COMIC_SLOW + 0.5 && T < c.end){ ctx.globalAlpha = outA * (0.55 + 0.45 * Math.sin(G.time * 6)); txt('Toca para seguir ▶', W / 2, yb + 12, 14, '#fff', 'center', true); }
+  ctx.globalAlpha = 1;
+}
+
 // ---------- Actualización ----------
 function update(dt){
   G.time = (G.time || 0) + dt; menuT += dt;
   if (scene !== 'play' || G.paused || G.state === 'done'){ SFX.engine(0, false); SFX.siren(0); return; }
+  if (G.comic){ const k = stepComic(dt); if (!k){ SFX.engine(0, false); SFX.siren(0); return; } dt *= k; }
   const P = G.P, e0 = ED[P.e];
   for (const m of G.msgs){ m.t += dt; if (G.msgQ && G.msgQ.length && m.t < m.life - 0.4) m.t += dt * 0.6; }  // si hay fila, avanza un poco más rápido
   G.msgs = G.msgs.filter(m => m.t < m.life);
@@ -925,7 +1043,7 @@ function spawnBoss(){
   const d = Math.max(0, G.trailD - 90), p = trailAt(d);
   G.cops.push({ boss:true, hp:3, d, v:G.P.v, x:p.x, y:p.y, ang:p.a, state:'chase', bt:0, kind:'', next:rnd(8, 12), name:'GRAL. BIGOTÓN', bub:'¡ALTO! ¡Soy el General Bigotón!', bubT:4, gapT:0, hoyos:new Set(), callT:12, shortT:0 });
   G.bossOn = true; SFX.alarm(); SFX.whistle();
-  G.msgs = []; msg('⚠️ JEFE FINAL: GRAL. BIGOTÓN', 3, 26, '#ff6b6b', -30, 'Quítale sus 3 medallas: hazlo caer en hoyos, charcos y trampas de tus aliados');
+  G.msgs = []; comic({ who:'general', name:'GRAL. BIGOTÓN', title:'⚠️ JEFE FINAL', col:'#e8414c', line:'¡ALTO! ¡Soy el General Bigotón y esto va a mis memorias!', sub:'Quítale sus 3 medallas: hazlo caer en hoyos, charcos y trampas de tus aliados' });
 }
 function spawnCop(x, y, text){
   if (G.cops.filter(c => !c.boss).length >= 3) return;
@@ -933,7 +1051,7 @@ function spawnCop(x, y, text){
   const names = G.L.id === 'abrazo' ? ['REALISTA 1', 'CABO OSORIO', 'TAMBOR MAYOR', 'GRANADERO PERDIDO', 'SGTO. MAPA AL REVÉS'] : COPNAMES;
   const name = names[G.copName++ % names.length];
   G.cops.push({ d, v:G.P.v, x:x ?? p.x, y:y ?? p.y, ang:p.a, state:'chase', bt:0, kind:'', next:rnd(3.5, 7), name, bub:pick(BUB.spawn), bubT:3.8, gapT:0, hoyos:new Set() });
-  G.copCool = 12; SFX.whistle(); msg(text, 1.8, 22, '#ff6b6b', -10, name + ' te persigue');
+  G.copCool = 12; comic({ who:'paco', name, title:text, line:G.cops[G.cops.length - 1].bub, sub:name + ' te persigue', col:'#5aa469', minor:G.cops.length > 1 });
 }
 const MEDALLA = ['hoyo', 'mojado', 'perro', 'baile', 'pare', 'escudos', 'gas', 'alcalde', 'orden'];
 function blunder(c, kind, t){
@@ -1244,7 +1362,7 @@ function drawPlay(){
   const P = G.P; G.sy = G.sy || H * 0.74; G.sy += ((G.cops.length ? 0.64 : 0.74) * H - G.sy) * 0.03; const sy = G.sy;
   let sx = 0, syk = 0; if (G.shake > 0){ sx = rnd(-5, 5) * G.shake; syk = rnd(-5, 5) * G.shake; }
   ctx.save(); ctx.translate(sx, syk);
-  drawWorld(P.vx, P.vy, G.camAng, G.Z, sy, { gps:true, night:G.L.night, defer:true });
+  drawWorld(P.vx, P.vy, G.camAng + (G.camOrb || 0), G.Z * (G.camZm || 1), sy, { gps:true, night:G.L.night, defer:true });
   inWorld(() => {
     // meta
     const g = G.goal, pu = 1 + Math.sin(G.time * 4) * 0.08;
@@ -1424,9 +1542,23 @@ function mayorFig(x, y, t, lit){
   ctx.fillStyle = '#111'; rr(18, 8 + Math.sin(T * 5) * 2, 5, 8, 1); ctx.fill(); ctx.fillStyle = '#7fd3ff'; ctx.fillRect(19, 9 + Math.sin(T * 5) * 2, 3, 5);
   ctx.lineWidth = 1.5;
   // cuerpo
-  ctx.fillStyle = '#2c3e66'; rr(-8, -2 + bob, 16, 18, 4); ctx.fill(); ctx.stroke();
-  ctx.fillStyle = '#ff8c1a'; rr(-8, -2 + bob, 16, 13, 3); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#fff36b'; ctx.fillRect(-8, 3 + bob, 16, 2.5);
-  ctx.fillStyle = '#1a1a1a'; ctx.font = '900 4px Arial'; ctx.textAlign = 'center'; ctx.fillText('MUNI', 0, 9 + bob);
+  // pantalón
+  ctx.fillStyle = '#2c3e66'; rr(-7.5, 10 + bob, 15, 7, 2); ctx.fill(); ctx.stroke();
+  // torso de gimnasio en V (el alcalde entrena antes de tapar hoyos)
+  ctx.fillStyle = '#e8b06a'; ctx.beginPath(); ctx.moveTo(-12, -3 + bob); ctx.lineTo(12, -3 + bob); ctx.quadraticCurveTo(10, 5 + bob, 7.5, 11 + bob); ctx.lineTo(-7.5, 11 + bob); ctx.quadraticCurveTo(-10, 5 + bob, -12, -3 + bob); ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.lineWidth = 0.8;
+  ctx.beginPath(); ctx.moveTo(-8.5, 1 + bob); ctx.quadraticCurveTo(-4, 3.2 + bob, -0.2, 1.2 + bob); ctx.moveTo(8.5, 1 + bob); ctx.quadraticCurveTo(4, 3.2 + bob, 0.2, 1.2 + bob); ctx.moveTo(0, -2.5 + bob); ctx.lineTo(0, 10.5 + bob); ctx.stroke(); // pectorales y línea alba
+  for (let r = 0; r < 3; r++) for (const sx of [-1, 1]){ const w = 4.4 - r * 0.4, x0 = sx > 0 ? 0.55 : -0.55 - w, y0 = 3.3 + r * 2.5 + bob; // six pack bien marcado
+    ctx.fillStyle = '#9c6a34'; rr(x0, y0 + 0.5, w, 2.2, 1); ctx.fill();          // sombra bajo cada cuadro
+    ctx.fillStyle = '#f2c088'; rr(x0, y0, w, 2.1, 1); ctx.fill();                  // cuadro
+    ctx.fillStyle = '#fff1dc'; rr(x0 + w * 0.2, y0 + 0.3, w * 0.45, 0.6, 0.3); ctx.fill(); } // brillo
+  ctx.strokeStyle = '#7a4a1e'; ctx.beginPath(); ctx.moveTo(-7, 3 + bob); ctx.lineTo(-5, 10 + bob); ctx.moveTo(7, 3 + bob); ctx.lineTo(5, 10 + bob); ctx.stroke(); // oblicuos
+  ctx.strokeStyle = '#1a1a1a'; ctx.lineWidth = 1.5;
+  // chaleco reflectante de la muni, abierto
+  for (const sx of [-1, 1]){ ctx.fillStyle = '#ff8c1a'; ctx.beginPath(); ctx.moveTo(sx * 12.5, -3.5 + bob); ctx.lineTo(sx * 8, -3.5 + bob); ctx.lineTo(sx * 8.6, 10 + bob); ctx.lineTo(sx * 8.2, 11 + bob); ctx.quadraticCurveTo(sx * 11, 5 + bob, sx * 12.5, -3.5 + bob); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#fff36b'; ctx.fillRect(sx > 0 ? 8.5 : -11.7, 2 + bob, 3.2, 1.6); }
+  ctx.fillStyle = '#1a1a1a'; ctx.font = '900 2.6px Arial'; ctx.textAlign = 'center'; ctx.fillText('MUNI', -10, 6 + bob); ctx.fillText('MUNI', 10, 6 + bob);
+  if (Math.sin(T * 3) > 0.7){ ctx.fillStyle = '#fff'; const sp = (sx, sy, r) => { ctx.beginPath(); ctx.moveTo(sx, sy - r); ctx.lineTo(sx + r * 0.3, sy); ctx.lineTo(sx, sy + r); ctx.lineTo(sx - r * 0.3, sy); ctx.closePath(); ctx.moveTo(sx - r, sy); ctx.lineTo(sx, sy + r * 0.3); ctx.lineTo(sx + r, sy); ctx.lineTo(sx, sy - r * 0.3); ctx.closePath(); ctx.fill(); }; sp(4.5, 4 + bob, 2.2); } // destello
   // cabeza grande
   ctx.fillStyle = '#f1c27d'; ctx.beginPath(); ctx.arc(0, -14 + bob, 10, 0, TAU); ctx.fill(); ctx.stroke();
   ctx.fillStyle = '#3b2a1a'; ctx.beginPath(); ctx.arc(0, -18 + bob, 10, Math.PI * 1.05, Math.PI * 1.95); ctx.fill();
@@ -1538,7 +1670,7 @@ function drawHUD(){
   const P = G.P, top = SAFE_T + 8;
   // barra superior
   ctx.fillStyle = 'rgba(20,24,30,.82)'; rr(8, top, W - 16, 88, 14); ctx.fill();
-  UI.push({ x:12, y:top + 4, w:44, h:40, fn:togglePause });
+  UI.push({ x:12, y:top + 4, w:44, h:40, id:'pause', fn:togglePause });
   ctx.fillStyle = '#fff'; ctx.fillRect(25, top + 14, 6, 20); ctx.fillRect(37, top + 14, 6, 20);
   txt(fmtT(G.t + G.pen), W / 2, top + 24, 26, G.t + G.pen > G.par ? '#ff9f43' : '#fff');
   ctx.font = '700 11px Arial'; ctx.fillStyle = '#aab'; ctx.textAlign = 'center'; ctx.fillText(`meta ★★★: ${fmtT(G.par)}`, W / 2, top + 44);
@@ -1611,6 +1743,7 @@ function drawHUD(){
   const bx = W - 104, bh = 84; UI.push({ x:bx, y:by, w:96, h:bh, id:'brake', hold:true });
   ctx.fillStyle = brakeHeld ? '#ff2a2a' : 'rgba(200,40,40,.85)'; rr(bx, by, 96, bh, 18); ctx.fill(); ctx.strokeStyle = '#fff'; ctx.lineWidth = 3; ctx.stroke();
   txt('FRENO', bx + 48, by + bh / 2, 17, '#fff');
+  drawComic();
   if (G.paused) drawPause();
 }
 function drawPause(){

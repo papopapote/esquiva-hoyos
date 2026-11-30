@@ -65,7 +65,10 @@ Lee `investigacion/` y escribe `data.js` (red de 12.973 tramos de OSM, 3.012 de 
 
 - **2026-11-08 (tarde):** pacos más insistentes (más rápidos, menos torpezas, refuerzos tras perderlos, 2 patrullas por control desde el nivel 3), colores de Carabineros, personajes del estallido, guanaco y zorrillo. Bot: los 6 niveles se completan; arreglado un error que mostraba "FALLASTE" vacío al reiniciar.
 
-## Próximos pasos (al 2026-11-08)
+- **2026-11-30:** viñetas estilo cómic: cuando aparece el alcalde, una patrulla, el General, el ministro (inauguración, decretos y órdenes por radio), el Negro Matapacos o la Tía Pikachu, el juego pasa a cámara lenta, se congela con giro de cámara y lluvia verde estilo Matrix, y el personaje aparece en grande con globo de texto y recuadro de narrador. Dura de 3,4 a 7 s según el texto; se salta tocando la pantalla (o Espacio). Los avisos menores (patrulla de refuerzo, decretos, órdenes) quedan como texto normal si hubo una viñeta hace menos de 6 s, para no cortar el juego a cada rato. El reloj del nivel no corre durante la viñeta. Alcalde Todonovic con chaleco abierto, torso en V y six pack marcado. Probado en Chrome headless (4 viñetas, el reloj se detiene y la cámara vuelve a su lugar).
+
+## Próximos pasos (al 2026-11-30)
+- Probar en iPhone las viñetas: si son muchas o muy largas, ajustar duración o la regla de 6 s.
 - **Pendiente:** el usuario prueba en iPhone la versión con General, feria, Abrazo, metro, vehículos y música; ajustar dificultad, controles y rendimiento según sus comentarios.
 - Ranking de tiempos: descartado por ahora (decisión del usuario, 2026-11-08).
 - Solo nombres de parodia.
