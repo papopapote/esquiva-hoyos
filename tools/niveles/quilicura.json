@@ -1,0 +1,65 @@
+{
+ "levels": [
+  {
+   "id": "torta",
+   "name": "La torta de Quilicura",
+   "frm": "Ilustre Municipalidad de Quilicura",
+   "to": "Parque Central",
+   "cargo": "torta"
+  },
+  {
+   "id": "novia",
+   "name": "La novia atrasada de Quilicura",
+   "frm": "Metro Ferrocarril",
+   "to": "Parroquia Nuestra Señora del Carmen",
+   "cargo": "novia",
+   "rush": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en Quilicura",
+   "frm": "Metro Lo Cruzat",
+   "to": "Parque de las Naciones",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
+ "cfg": {
+  "comuna": "Quilicura",
+  "alcalde": "Alcaldesa Bobadilla-Viral",
+  "prop": "📱",
+  "lema": "¡QUILICURA: LA AUTOPISTA PASA POR LA PUERTA!",
+  "mayor": [
+   "¡Señor Presidente, mire este hoyo! (lo grabé)",
+   "Esto va directo a las redes",
+   "Con la autopista de fondo queda mejor el video",
+   "¡Exijo seguridad... y un buen encuadre!"
+  ],
+  "orgullo": [
+   "¡Quilicura: rodeada de autopistas y de cariño!",
+   "Cada reclamo, un video viral",
+   "Aquí el Presidente ya sabe mi número",
+   "Quilicura: más TAG que hoyos",
+   "Grabando para la posteridad"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "story": {
+   "torta": "La tía cumple 80 en Parque Central y tú llevas la torta de 3 pisos desde Ilustre Municipalidad de Quilicura. Cada hoyo y cada choque la desarman. Alcaldesa Bobadilla-Viral prometió tapar los baches... él mismo.",
+   "novia": "La novia se quedó dormida en Metro Ferrocarril. El novio espera en Parroquia Nuestra Señora del Carmen y se le acaba la paciencia. Hora punta en Quilicura: ¡suerte!",
+   "noche": "De noche, un michi sin churu se escapó a Metro Lo Cruzat y su dueña lo espera en Parque de las Naciones. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "torta": "🎂 ¡Feliz cumpleaños, tía! 📱",
+   "novia": "💒 ¡Sí, acepto! 📱",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 📱"
+  }
+ }
+}

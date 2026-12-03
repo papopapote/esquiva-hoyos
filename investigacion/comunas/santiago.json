@@ -1,0 +1,285 @@
+{
+ "comuna": "Santiago",
+ "consultado": "2026-12-03",
+ "alcalde": {
+  "nombre_real": "Mario Desbordes Jiménez",
+  "partido": "Ex-RN (renunció a Renovación Nacional en marzo 2026 tras 26 años de militancia; partido actual: no encontrado)",
+  "periodo": "2024-2028 (asumió 6 dic 2024)",
+  "fuente": "https://www.bcn.cl/historiapolitica/resenas_parlamentarias/wiki/Mario_Guillermo_Desbordes_Jiménez ; https://www.theclinic.cl/2026/03/23/las-razones-que-llevaron-a-mario-desbordes-a-renunciar-a-rn-tras-26-anos-de-militancia-y-su-perdida-de-influencia-en-el-partido/",
+  "rasgos_publicos": "1) Excarabinero y exministro de Defensa de Piñera (2020); ganó Santiago a Irací Hassler en oct 2024 (https://www.latercera.com/politica/noticia/mario-desbordes-se-impone-frente-a-iraci-hassler-y-se-queda-con-la-alcaldia-de-santiago/XBHLQTHD5NFKXPIVMID67KRJAA/). 2) Cruzada contra el comercio ambulante y los 'toldos azules' en Meiggs/Alameda: dijo que erradicarlo 100% es 'casi imposible' y que 'esto no se soluciona ni en seis meses ni en un año y medio' (https://www.t13.cl/noticia/nacional/erradicar-100-comercio-ilegal-casi-imposible-alcalde-desbordes-ambulantes-santi-12-12-2024 ; https://www.latercera.com/nacional/noticia/desbordes-y-expansion-de-toldos-azules-lo-dije-super-claro-esto-no-se-soluciona-ni-seis-meses-ni-en-un-ano-y-medio/). 3) Frase 'no voy a arreglar el desastre que dejó en tres años' sobre Hassler (https://www.theclinic.cl/2025/07/11/alcalde-mario-desbordes-arremete-contra-iraci-hassler-y-su-gestion-en-santiago-en-7-meses-no-voy-a-arreglar-el-desastre-que-dejo-en-tres-anos/amp/). 4) Tenso cruce con JC Rodríguez por comercio ilegal (https://www.chilevision.cl/noticias/nacional/tenso-cruce-de-mario-desbordes-y-jc-rodriguez-por-comercio-ilegal-en-santiago-cuando-yo-digo/amp/). 5) Nov 2026 insiste en seguridad: 'de día ya no hay comercio ilegal en Lastarria' (https://www.emol.com/noticias/Nacional/2026/11/30/1218590/mario-desbordes-seguridad-santiago.html).",
+  "anecdotas_divertidas": [
+   {
+    "hecho": "Practicó cueca en videos en redes antes del primer pie de cueca de las Fiestas Patrias 2025 y bromeó que no bailaría con el Presidente sino con una directiva del municipio; dijo que con una presidenta como Bachelet 'feliz bailo con ella'.",
+    "url": "https://www.meganoticias.cl/nacional/498817-mario-desbordes-primer-pie-de-cueca-con-quien-bailara-brk-12-09-2025.html",
+    "fecha": "2025-09-12"
+   },
+   {
+    "hecho": "Adoptó al perro rescatado 'Morocho' como símbolo de la Dirección de Seguridad Comunal; dijo 'Morocho es parte de esta familia' y que las agrupaciones animalistas pueden opinar pero no deciden. Aparece además la referencia a Rocky, otro perro que trabajó años con funcionarios municipales.",
+    "url": "https://www.24horas.cl/actualidad/nacional/desbordes-defiende-adopcion-de-morocho-en-seguridad-municipal-",
+    "fecha": "2026-10-09"
+   }
+  ],
+  "rasgo_comico": "Alcalde que ensaya cueca en redes y anda con su perro mascota 'Morocho' como jefe honorario de Seguridad Municipal; solemne contra los toldos azules, pero se ablanda con el perrito."
+ },
+ "hoyos": [
+  {
+   "lugar": "Puente Toesca, sentido oriente, a la altura de Av. Manuel Rodríguez Norte (salida Metro Toesca)",
+   "cruce": [
+    "Puente Toesca",
+    "Av. Manuel Rodríguez Norte"
+   ],
+   "detalle": "Bache profundo y grietas en el paso peatonal tras lluvias; Transporte Informa pidió a vehículos bajos evitar el punto.",
+   "fuente": "Meganoticias, 22-10-2026",
+   "url": "https://www.meganoticias.cl/nacional/534595-advierten-profundo-bache-grietas-metro-toesca-centro-santiago-manuel-rodriguez-22-10-2026.html"
+  },
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró un segundo ni tercer hoyo con calle y cruce en la comuna de Santiago para 2025-2026. Contexto (2023, no 2026): Automovilistas Furiosos ubica a Santiago entre las 5 comunas con más hoyos (Maipú, Recoleta, Estación Central, Independencia, Santiago).",
+   "fuente": "The Clinic, 19-03-2023",
+   "url": "https://www.theclinic.cl/2023/03/19/estudio-hoyos-santiago-region-metropolitana/"
+  }
+ ],
+ "obras_y_cierres": [
+  {
+   "lugar": "Ricardo Cumming entre Alameda y Romero",
+   "cruce": [
+    "Ricardo Cumming",
+    "Alameda",
+    "Romero"
+   ],
+   "detalle": "Obras de pavimentación desde el 25-06-2026, cierre de calzada oriente; desvíos de buses Red 'por tiempo indefinido'.",
+   "fuente": "En Cancha, 27-06-2026",
+   "url": "https://www.encancha.cl/enlahora/movilidad/2026/06/27/red-movilidad-confirma-nuevos-desvios-en-el-centro-de-santiago-por-tiempo-indefinido/"
+  },
+  {
+   "lugar": "Huérfanos entre Amunátegui y San Martín (Palacio Pereira)",
+   "cruce": [
+    "Huérfanos",
+    "Amunátegui",
+    "San Martín"
+   ],
+   "detalle": "Solicitud de cierre total de calzada por obras de puesta en valor (decreto Diario Oficial 03-10-2026; vigencia actual sin confirmar).",
+   "fuente": "Diario Oficial, 03-10-2026",
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/03/44565/01/2879909.pdf"
+  },
+  {
+   "lugar": "Paseo Bandera (obras de peatonalización/vuelta de buses Red)",
+   "cruce": [
+    "Paseo Bandera"
+   ],
+   "detalle": "Obras con término proyectado 30-07-2026 según Emol; La Tercera habla de buses Red en el segundo semestre 2026. Fechas no coinciden, estado actual sin confirmar.",
+   "fuente": "Emol, 14-05-2026",
+   "url": "https://www.emol.com/noticias/Nacional/2026/05/14/1200005/paseo-bandera.html"
+  },
+  {
+   "lugar": "Nataniel Cox entre Copiapó y Coquimbo",
+   "cruce": [
+    "Nataniel Cox",
+    "Copiapó",
+    "Coquimbo"
+   ],
+   "detalle": "Obras de Aguas Andinas cortaron el tránsito sentido sur toda la tarde del 02-06-2026.",
+   "fuente": "Radio Agricultura, 02-06-2026",
+   "url": "https://www.radioagricultura.cl/noticias/nacional/obras-de-aguas-andinas-obligan-a-cortar-transito-en-santiago-durante-toda-la-tarde-revisa-los-desvios_20260602/"
+  }
+ ],
+ "anegamientos": [
+  {
+   "lugar": "Paso bajo nivel Lira bajo Alameda",
+   "cruce": [
+    "Lira",
+    "Alameda"
+   ],
+   "detalle": "Anegado y cerrado en tormentas del 07-10-2026 y 13-10-2026 (reporte Transporte Informa).",
+   "fuente": "Radio Agricultura, 13-10-2026",
+   "url": "https://www.radioagricultura.cl/noticias/nacional/lluvias-dejan-varios-pasos-bajo-nivel-anegados-en-la-rm-revisa-los-puntos-afectados_20261013/"
+  },
+  {
+   "lugar": "Av. El Parque desde Viel hacia el norte",
+   "cruce": [
+    "Av. El Parque",
+    "Viel"
+   ],
+   "detalle": "Tránsito suspendido por anegamiento (17-07-2026 09:26).",
+   "fuente": "Emol, 17-07-2026",
+   "url": "https://www.emol.com/noticias/Nacional/2026/07/17/1205887/calles-anegadas-semaforos-cortados-santiago.html"
+  },
+  {
+   "lugar": "Matucana entre Compañía y San Pablo",
+   "cruce": [
+    "Matucana",
+    "Compañía",
+    "San Pablo"
+   ],
+   "detalle": "'Totalmente anegada', agua sobre la acera afectando paraderos Red (17-07-2026). El artículo no nombra la comuna; el tramo es de Santiago centro [SUPUESTO].",
+   "fuente": "Emol, 17-07-2026",
+   "url": "https://www.emol.com/noticias/Nacional/2026/07/17/1205887/calles-anegadas-semaforos-cortados-santiago.html"
+  },
+  {
+   "lugar": "Puente Patronato",
+   "cruce": [
+    "Puente Patronato"
+   ],
+   "detalle": "Anegamiento ~30 cm de agua en la tormenta de julio 2026 (fecha exacta de la nota sin confirmar).",
+   "fuente": "24horas",
+   "url": "https://www.24horas.cl/actualidad/nacional/puente-patronato-registra-importante-anegamiento"
+  }
+ ],
+ "robos_de_vehiculos": [
+  {
+   "lugar": "Comuna de Santiago, calle no informada",
+   "cruce": [],
+   "detalle": "Funcionario PDI de franco frustró un asalto armado (3-4 sujetos, dos vehículos bloqueando) a un hombre en su auto estacionado frente a su casa, noche 22-23 ago 2026. Sin calle ni barrio.",
+   "fuente": "Emol, 23-08-2026",
+   "url": "https://www.emol.com/noticias/Nacional/2026/08/23/1209292/pdi-frustra-robo-auto-santiago.html"
+  },
+  {
+   "lugar": "Av. Portugal con Coquimbo",
+   "cruce": [
+    "Av. Portugal",
+    "Coquimbo"
+   ],
+   "detalle": "Encerrona de 2023 (FUERA del rango 2025-2026), útil solo como referencia de zona.",
+   "fuente": "El Dínamo, 14-03-2023",
+   "url": "https://www.eldinamo.cl/pais/2023/03/14/mujer-intento-frustrar-encerrona-en-santiago-centro-y-se-subio-al-techo-de-su-auto/"
+  }
+ ],
+ "trafico": [
+  {
+   "lugar": "Alameda oriente, tramo Exposición - Manuel Rodríguez",
+   "cruce": [
+    "Alameda",
+    "Exposición",
+    "Manuel Rodríguez"
+   ],
+   "detalle": "Listado de puntos críticos de congestión (fecha de la nota no confirmada).",
+   "fuente": "Chilevisión",
+   "url": "https://www.chilevision.cl/noticias/nacional/para-preparar-la-super-semana-los-138-puntos-criticos-de-congestion-en-santiago/amp/"
+  },
+  {
+   "lugar": "Cruce Alameda-Providencia y obras ciclovía Alameda",
+   "cruce": [
+    "Alameda",
+    "Providencia"
+   ],
+   "detalle": "Foco crítico según balance UOCT.",
+   "fuente": "The Clinic, 13-03-2025",
+   "url": "https://www.theclinic.cl/2025/03/13/radiografia-de-los-tacos-en-santiago-los-puntos-de-mayor-congestion-y-las-alternativas-para-evitarlos/"
+  },
+  {
+   "lugar": "Plaza Baquedano / Costanera Norte oriente",
+   "cruce": [
+    "Plaza Baquedano",
+    "Costanera Norte"
+   ],
+   "detalle": "Estudio UDP jul 2026: Costanera Norte pierde 30% de velocidad en punta mañana tras cambios en Baquedano.",
+   "fuente": "UDP, julio 2026",
+   "url": "https://ingenieriayciencias.udp.cl/cms/wp-content/uploads/2026/08/CiDS_PlazaBaquedano_Julio2026.pdf"
+  },
+  {
+   "lugar": "Ruta 5 salidas Toesca y Moneda (Autopista Central)",
+   "cruce": [
+    "Ruta 5",
+    "Toesca",
+    "Moneda"
+   ],
+   "detalle": "Congestión habitual según documento MOP (2023).",
+   "fuente": "Emol, 03-03-2023",
+   "url": "https://www.emol.com/noticias/Nacional/2023/03/03/1088312/30-puntos-criticos-mop-autopistas.html"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Plaza de Armas",
+   "categoria": "plaza",
+   "direccion": "Centro histórico, frente a Catedral y Municipalidad [dirección sin verificar]",
+   "por_que": "Kilómetro cero de Santiago, Catedral Metropolitana y Museo Histórico Nacional (https://chile.travel/atractivos/centro-historico/)"
+  },
+  {
+   "nombre": "Mercado Central",
+   "categoria": "comida",
+   "direccion": "San Pablo 967 [SIN VERIFICAR]",
+   "por_que": "Edificio de hierro fundido (obra iniciada 1869) con pescaderías y restaurantes (fuente: guía de resultados, civitatis/chile.travel)"
+  },
+  {
+   "nombre": "Cerro Santa Lucía",
+   "categoria": "parque",
+   "direccion": "Alameda con Santa Lucía [SIN VERIFICAR]",
+   "por_que": "Sitio de la fundación de Santiago en 1541, mirador en pleno centro"
+  },
+  {
+   "nombre": "Palacio de La Moneda",
+   "categoria": "icono",
+   "direccion": "Plaza de la Constitución [SIN VERIFICAR]",
+   "por_que": "Sede del gobierno; cortes de calles en cambio de mando y marchas"
+  },
+  {
+   "nombre": "Barrio Lastarria / Parque Forestal",
+   "categoria": "parque",
+   "direccion": "Lastarria y J.V. Lastarria [SIN VERIFICAR]",
+   "por_que": "Museos (Bellas Artes, MAVI) y el GAM; Desbordes habló de su seguridad en nov 2026"
+  },
+  {
+   "nombre": "Estación Metro Universidad de Chile",
+   "categoria": "metro",
+   "direccion": "Alameda con Nueva York/Paseo Ahumada [SIN VERIFICAR]",
+   "por_que": "Línea 1 y 3; nudo de combinación en el centro (Línea 1 sirve Santa Lucía, U. de Chile, La Moneda, Los Héroes)"
+  },
+  {
+   "nombre": "Estación Metro Baquedano",
+   "categoria": "metro",
+   "direccion": "Plaza Baquedano (Italia) [SIN VERIFICAR]",
+   "por_que": "Combinación L1/L5; epicentro de manifestaciones y de la obra en la plaza (estudio UDP 2026)"
+  },
+  {
+   "nombre": "Estación Metro Los Héroes",
+   "categoria": "metro",
+   "direccion": "Alameda con Tucapel Jiménez [SIN VERIFICAR]",
+   "por_que": "Combinación L1/L2 en la Alameda"
+  },
+  {
+   "nombre": "Estación Metro Plaza de Armas",
+   "categoria": "metro",
+   "direccion": "Línea 5 [SIN VERIFICAR]",
+   "por_que": "Línea 5 en el centro histórico"
+  },
+  {
+   "nombre": "Estación Metro Santa Ana",
+   "categoria": "metro",
+   "direccion": "Línea 2 y 5 [SIN VERIFICAR]",
+   "por_que": "Combinación L2/L5 junto al Barrio Meiggs"
+  },
+  {
+   "nombre": "Estación Metro Toesca",
+   "categoria": "metro",
+   "direccion": "Av. Manuel Rodríguez con Alameda [SIN VERIFICAR]",
+   "por_que": "Escenario del bache y grietas del Puente Toesca (oct 2026)"
+  },
+  {
+   "nombre": "Barrio Meiggs",
+   "categoria": "feria",
+   "direccion": "Av. Ricardo Cumming/ San Alfonso [SIN VERIFICAR]",
+   "por_que": "Foco de los 'toldos azules' y la pelea de Desbordes con el comercio ambulante"
+  },
+  {
+   "nombre": "Puente Patronato / barrio Patronato",
+   "categoria": "comida",
+   "direccion": "Patronato, Recoleta limítrofe [SIN VERIFICAR]",
+   "por_que": "Anegamiento en julio 2026; barrio de comida y comercio"
+  },
+  {
+   "nombre": "Centro Cultural Gabriela Mistral (GAM)",
+   "categoria": "icono",
+   "direccion": "Alameda con Villavicencio [SIN VERIFICAR]",
+   "por_que": "Centro cultural del barrio Lastarria (mencionado en https://chile.travel/atractivos/centro-historico/)"
+  }
+ ],
+ "ideas_mision": [
+  "Llevar un completo italiano de la Plaza de Armas al Metro Toesca evitando el bache del Puente Toesca (Transporte Informa alertó el 22-10-2026)",
+  "Cruzar Meiggs esquivando 'toldos azules' con un pedido de empanadas del Mercado Central sin que lo pare el alcalde",
+  "Llevar mote con huesillo desde el Mercado Central a Lastarria esquivando el paso bajo Lira anegado",
+  "Repartir pan amasado entre Palacio Pereira (Huérfanos cerrada) y la Plaza de Armas con desvíos de Ricardo Cumming",
+  "Entregar al Presidente (La Moneda) un churrasco italiano en día de marcha con desvíos en Alameda"
+ ]
+}

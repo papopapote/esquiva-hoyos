@@ -1,0 +1,66 @@
+{
+ "levels": [
+  {
+   "id": "feria",
+   "name": "Huevos de Feria El Anillo",
+   "frm": "Feria El Anillo",
+   "to": "Parque Mapocho Río Tramo 5",
+   "cargo": "huevos",
+   "feria": true
+  },
+  {
+   "id": "novia",
+   "name": "La novia atrasada de Cerro Navia",
+   "frm": "Parque Mapocho Río Tramo 3",
+   "to": "Iglesia del Senor de Nazaret",
+   "cargo": "novia",
+   "rush": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en Cerro Navia",
+   "frm": "Ilustre Municipalidad de Cerro Navia",
+   "to": "Parque Javiera Carrera",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
+ "cfg": {
+  "comuna": "Cerro Navia",
+  "alcalde": "Alcalde Tamayolo",
+  "prop": "📸",
+  "lema": "¡CERRO NAVIA: SALUDOS PROTOCOLARES A TODO EL MUNDO!",
+  "mayor": [
+   "¡Saludo protocolar a este hoyo!",
+   "Esto lo discuto en vivo en la tele",
+   "¿Quién se estacionó en MI estacionamiento?",
+   "Mando saludos a Vietnam y a la vecina"
+  ],
+  "orgullo": [
+   "¡Cerro Navia saluda al mundo entero!",
+   "Si hay polémica, hay transmisión en vivo",
+   "Saludo protocolar para usted también, vecino",
+   "Un estacionamiento a la vez",
+   "Cerro Navia: famosa hasta en Vietnam"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "story": {
+   "feria": "La abuela necesita una docena de huevos de Feria El Anillo y los espera en Parque Mapocho Río Tramo 5. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Tamayolo anda por ahí haciendo de todo.",
+   "novia": "La novia se quedó dormida en Parque Mapocho Río Tramo 3. El novio espera en Iglesia del Senor de Nazaret y se le acaba la paciencia. Hora punta en Cerro Navia: ¡suerte!",
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Cerro Navia y su dueña lo espera en Parque Javiera Carrera. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "feria": "🥚 ¡Huevos sanos para la abuela! 📸",
+   "novia": "💒 ¡Sí, acepto! 📸",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 📸"
+  }
+ }
+}

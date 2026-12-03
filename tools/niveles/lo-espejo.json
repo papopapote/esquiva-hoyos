@@ -1,0 +1,67 @@
+{
+ "levels": [
+  {
+   "id": "feria",
+   "name": "Huevos con planilla",
+   "frm": "Feria La Habana",
+   "to": "Parque Violeta Parra",
+   "cargo": "huevos",
+   "feria": true
+  },
+  {
+   "id": "sopa",
+   "name": "Sopaipillas del Metrotren",
+   "frm": "Estación Lo Espejo",
+   "to": "Parque Las Américas",
+   "cargo": "sopaipillas",
+   "rain": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi del estadio",
+   "frm": "Ilustre Municipalidad de Lo Espejo",
+   "to": "Estadio Clara Estrella",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
+ "cfg": {
+  "comuna": "Lo Espejo",
+  "alcalde": "Alcaldesa Planillez",
+  "lema": "¡LO ESPEJO: REFLEJO DE CHILE (CON PLANILLA)!",
+  "creditos": "Obras, anegamientos y robos: prensa (ver investigacion/comunas/lo-espejo.json)",
+  "mayor": [
+   "Según mi planilla, este hoyo cuesta 3 lucas",
+   "Fila 14, columna B: ¡hoyo tapado!",
+   "El bache tiene retorno social positivo",
+   "Hago la compensación y vuelvo"
+  ],
+  "orgullo": [
+   "¡Lo Espejo: la comuna que se mira y se gusta!",
+   "Todo cuadra en mi Excel, hasta los hoyos",
+   "Terminal Pesquero: el pescado más fresco de Chile",
+   "Si te miras en un charco, ves Lo Espejo",
+   "Planilla al día, vecinos",
+   "Economía y bacheo: mi especialidad"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la Plaza de Armas!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "prop": "📊",
+  "story": {
+   "feria": "La alcaldesa calculó en su planilla que el picnic del Parque Violeta Parra necesita exactamente 12 huevos de la Feria La Habana. Si se quiebra uno, ¡no cuadra el Excel!",
+   "sopa": "Llueve y se anegan los pasos bajo nivel. Lleva sopaipillas crocantes de la Estación Lo Espejo al Parque Las Américas sin que se pongan aguachentas.",
+   "noche": "De noche, el michi de la Muni se arrancó al Estadio Clara Estrella. Hay patrullas por todos lados... y aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "feria": "🥚 ¡12 huevos, 0 quebrados: la planilla cuadra!",
+   "sopa": "🟠 ¡Sopaipillas crocantes, retorno social positivo!",
+   "noche": "😼 ¡Michi en casa! (anotado en la planilla)"
+  }
+ }
+}

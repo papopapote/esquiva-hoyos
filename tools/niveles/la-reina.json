@@ -1,0 +1,31 @@
+{
+ "levels": [],
+ "cfg": {
+  "comuna": "La Reina",
+  "alcalde": "Alcalde Palacios-Presidente",
+  "prop": "🎖️",
+  "lema": "¡LA REINA: AQUÍ TODO TIENE PRESIDENTE!",
+  "mayor": [
+   "Declaro abierta la sesión de este hoyo",
+   "Lo voy a presidir personalmente",
+   "Presidente de la Amuch y de este bache",
+   "Se aprueba el bacheo por unanimidad"
+  ],
+  "orgullo": [
+   "¡La Reina: hasta el taco tiene presidente!",
+   "Aquí todo pasa por la mesa directiva",
+   "Comuna verde y con quórum",
+   "La Reina reina, el alcalde preside",
+   "Sesión levantada, vecinos"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+ }
+}

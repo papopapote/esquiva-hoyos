@@ -1,0 +1,140 @@
+{
+ "comuna": "La Florida",
+ "consultado": "2026-12-03",
+ "alcalde": {
+  "nombre_real": "Daniel Reyes",
+  "partido": "UDI/Chile Vamos (delfín de Carter; SIN VERIFICAR partido exacto)",
+  "periodo": "2024-2028",
+  "fuente": "https://www.latercera.com/politica/noticia/daniel-reyes-el-delfin-de-carter-que-se-convierte-en-el-candidato-mas-votado-de-la-derecha/RWVNAT2NEFDLHNM4VRVKEXIINE/",
+  "anecdotas_divertidas": [
+   {
+    "hecho": "Antes de hablar tras ganar bailó un pie de cueca con una simpatizante (La Tercera, citado por buscador; el artículo es la URL propia).",
+    "url": "https://www.latercera.com/politica/noticia/daniel-reyes-el-delfin-de-carter-que-se-convierte-en-el-candidato-mas-votado-de-la-derecha/RWVNAT2NEFDLHNM4VRVKEXIINE/",
+    "fecha": "2024-10"
+   },
+   {
+    "hecho": "Con Rodolfo Carter celebró bailando 'I Want It That Way' de los Backstreet Boys (los 'Backstreet Boys de La Florida').",
+    "url": "https://www.cnnchile.com/tendencias/backstreet-boys-la-florida-rodolfo-carter-y-daniel-reyes-celebran-bailando/",
+    "fecha": "2024-10"
+   },
+   {
+    "hecho": "Su municipio lanzó el desafío de bailar 100 cuecas seguidas.",
+    "url": "https://www.publimetro.cl/noticias/2025/07/24/la-florida-invita-al-desafio-de-bailar-100-cuecas-sin-parar/",
+    "fecha": "2025-07-24"
+   }
+  ],
+  "rasgo_comico": "Alcalde cuequero y boy-band: celebra todo con pie de cueca y Backstreet Boys.",
+  "rasgos_publicos": "1) Delfín de Rodolfo Carter. 2) Pidió expropiación del Bosque Panul (El Desconcierto). 3) Criticó a Carabineros tras detención de inspector municipal (T13 08-07-2025)."
+ },
+ "hoyos": [
+  {
+   "lugar": "La Florida (calles por definir)",
+   "cruce": [],
+   "detalle": "Chao Baches 2a etapa incluye La Florida (Meganoticias), sin calles.",
+   "fuente": "Meganoticias, 29-10-2026",
+   "url": "https://www.meganoticias.cl/nacional/535075-plan-chao-baches-ministerio-de-vivienda-y-urbanismo-ivan-poduje-5-comunas-que-tendran-prioridad-29-10-2026.html"
+  }
+ ],
+ "obras_y_cierres": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "anegamientos": [
+  {
+   "lugar": "Reina Luisa con El Parque",
+   "cruce": [
+    "Reina Luisa",
+    "El Parque"
+   ],
+   "detalle": "Punto crítico Minvu.",
+   "fuente": "CNN Chile, jul-2026",
+   "url": "https://www.cnnchile.com/pais/los-22-puntos-criticos-que-resguarda-el-minvu-por-el-temporal-que-afectara-a-la-region-metropolitana-hay-riesgo-de-inundaciones-en-calles/"
+  },
+  {
+   "lugar": "Sectores de La Florida",
+   "cruce": [],
+   "detalle": "Gobernación: la comuna con más puntos críticos (18 según texto); clases suspendidas 21-10-2026.",
+   "fuente": "13.cl / El Desconcierto",
+   "url": "https://www.13.cl/programas/noticias-13/servicios/lluvia-en-santiago-conoce-los-puntos-criticos-que-identifico-la"
+  }
+ ],
+ "robos_de_vehiculos": [
+  {
+   "lugar": "La Florida (encerronas)",
+   "cruce": [],
+   "detalle": "PDI 2024: La Florida entre las comunas líderes de encerronas.",
+   "fuente": "T13, 03-02-2025",
+   "url": "https://www.t13.cl/noticia/nacional/informe-pdi-revela-las-comunas-rm-mas-afectadas-por-las-encerronas-3-2-2025"
+  }
+ ],
+ "trafico": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Mall Plaza Vespucio",
+   "categoria": "mall",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Av. Vicuña Mackenna",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Bosque Panul",
+   "categoria": "parque",
+   "direccion": "",
+   "por_que": "Expropiación pedida por el alcalde."
+  },
+  {
+   "nombre": "Av. Walker Martínez",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Metro Bellavista de La Florida / Vicuña Mackenna",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Av. La Florida",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Hospital Sótero del Río (límite)",
+   "categoria": "hospital",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Reina Luisa",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Anegable."
+  }
+ ],
+ "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+ "ideas_mision": [
+  "[IDEA] Llevar una empanada al Mall Plaza Vespucio esquivando la lluvia de Reina Luisa",
+  "[IDEA] Ayudar al alcalde a bailar el pie de cueca sin pisarlo",
+  "[IDEA] Salvar un arbolito del Bosque Panul"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "levels": [],
+ "cfg": {
+  "comuna": "San Ramón",
+  "alcalde": "Alcalde Toro (¿el verdadero?)",
+  "prop": "🎭",
+  "lema": "¡SAN RAMÓN: AQUÍ HAY UN SOLO ALCALDE (CREO)!",
+  "mayor": [
+   "¡Yo soy el verdadero!",
+   "No le crea al del WhatsApp",
+   "Mi foto de perfil es auténtica",
+   "¿Usted me ve o ve al otro?"
+  ],
+  "orgullo": [
+   "¡San Ramón: un alcalde, cero impostores!",
+   "Aquí la caja fuerte está a salvo",
+   "Desconfíe de los WhatsApp con mi foto",
+   "San Ramón: auténtico 100%",
+   "El original no se copia"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+ }
+}

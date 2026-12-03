@@ -1,0 +1,66 @@
+{
+ "levels": [
+  {
+   "id": "compl",
+   "name": "Completo italiano para Morochito",
+   "frm": "Mercado Central de Santiago",
+   "to": "Barrio Lastarria",
+   "cargo": "completos"
+  },
+  {
+   "id": "novia",
+   "name": "La novia de la Catedral",
+   "frm": "Metro Los Héroes",
+   "to": "Catedral Metropolitana de Santiago de Chile",
+   "cargo": "novia",
+   "rush": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi del Santa Lucía",
+   "frm": "Barrio Brasil",
+   "to": "Cerro Santa Lucía",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
+ "cfg": {
+  "comuna": "Santiago",
+  "alcalde": "Alcalde Cuecabordes",
+  "lema": "¡SANTIAGO: EL CENTRO DE TODO (Y DE LOS TACOS)!",
+  "creditos": "Hoyos, obras y anegamientos: prensa (ver investigacion/comunas/santiago.json)",
+  "mayor": [
+   "¡Un, dos, tres... y vuelta! Ensayando la cueca",
+   "Mi perro Morochito es jefe de seguridad",
+   "¡Fuera los toldos azules! ...menos el de Morochito",
+   "Pañuelo arriba, vecinos"
+  ],
+  "orgullo": [
+   "¡Santiago: la comuna más capital de Chile!",
+   "Aquí está La Moneda... y mi pie de cueca",
+   "Morochito aprobó este hoyo como patrimonio",
+   "No bailo con el Presidente: bailo con los vecinos",
+   "Plaza de Armas: punto cero del taco nacional",
+   "¡Zapateo, zapateo y tapo el hoyo!"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la Plaza de Armas!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "story": {
+   "compl": "Morochito, el perro jefe honorario de Seguridad, tiene antojo de completo italiano. Llévalo calientito del Mercado Central a Lastarria, donde el alcalde ensaya su pie de cueca.",
+   "novia": "La novia salió del Metro Los Héroes en plena hora punta y el novio la espera en la Catedral. Alameda con taco, desvíos y pacos: ¡que no se arranque el novio!",
+   "noche": "De noche, un michi del Barrio Brasil quiere ver la ciudad desde el Cerro Santa Lucía. Morochito ladra, los pacos persiguen... y aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "compl": "🌭 ¡Morochito feliz! El alcalde celebró con un zapateo",
+   "novia": "💒 ¡Sí, acepto! (y pie de cueca a la salida)",
+   "noche": "😼 ¡Michi en el cerro y General sin medallas!"
+  },
+  "prop": "🐕"
+ }
+}

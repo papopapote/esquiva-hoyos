@@ -1,0 +1,218 @@
+{
+ "comuna": "Quinta Normal",
+ "consultado": "2026-12-03",
+ "alcalde": {
+  "nombre_real": "Karina Delfino Mussa",
+  "partido": "Partido Socialista (PS)",
+  "periodo": "2024-2028 (reelecta con 47,53%, 33.544 votos)",
+  "fuente": "https://www.pauta.cl/dato-en-pauta/2024/10/27/resultados-de-las-elecciones-2024-de-alcalde-por-quinta-normal.html",
+  "rasgos_publicos": "1) Vicepresidenta (y subrogante) de la Asociación Chilena de Municipalidades; en 2026 cuestionó la compensación de contribuciones del gobierno (https://radio.uchile.cl/2026/07/27/alcaldesa-delfino-responde-a-quiroz-por-compensacion-de-contribuciones-lamento-mucho-el-tono-la-idea-siempre-ha-sido-dialogar/ ; https://www.eldinamo.cl/politica/2026/07/30/karina-delfino-ps-vicepresidenta-de-la-achm-hay-un-componente-de-sobreideologizacion-del-gobierno-en-la-discusion-sobre-contribuciones/). 2) Nota de oct 2026 la presenta como secretaria general del PS, cargo sin verificar en fuente primaria [SIN VERIFICAR] (https://www.24horas.cl/actualidad/politica/karina-delfino-secretaria-general-del-ps-el-gobierno-esta-siendo). 3) Polémica con Fernando Atria por la selección escolar, feb 2024: 'hablar desde las alturas lo hace perderse de la realidad' (https://www.theclinic.cl/2024/02/29/hablar-desde-las-alturas-lo-hace-perderse-de-la-realidad-la-dura-respuesta-de-la-alcaldesa-delfino-a-fernando-atria-tras-polemica-por-la-disputa-ideologica/). 4) Tras el crimen de un carabinero en la comuna dijo que con Piñera 'estábamos peor que ahora en materia de seguridad' (https://www.emol.com/noticias/Nacional/2024/04/12/1127634/crimen-carabinero-quinta-normal-alcaldesa.html). 5) Promesas de municipio 'animalista y verde' y recuperar el recinto del Hospital Félix Bulnes (CNN Chile, fecha sin confirmar, probablemente 2021): https://www.cnnchile.com/lodijeronencnn/karina-delfino-quinta-normal-nuevas-personas/ ; en 2021 ofició a Contraloría por irregularidades heredadas: https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2021/07/05/delfino-oficia-a-contraloria-por-situacion-de-quinta-normal-van-a-embargar-bienes-del-municipio.shtml",
+  "anecdotas_divertidas": [],
+  "anecdotas_nota": "no encontrado: 4 búsquedas sin hallar baile viral, disfraz ni meme de Delfino. Lo más cercano a un rasgo 'blando' es su promesa de municipio animalista y verde con veterinaria municipal (https://www.cnnchile.com/lodijeronencnn/karina-delfino-quinta-normal-nuevas-personas/, fecha probable 2021, sin confirmar) y la polémica verbal con Atria (https://www.theclinic.cl/2024/02/29/hablar-desde-las-alturas-lo-hace-perderse-de-la-realidad-la-dura-respuesta-de-la-alcaldesa-delfino-a-fernando-atria-tras-polemica-por-la-disputa-ideologica/, 2024-02-29).",
+  "rasgo_comico": "[SUPUESTO, sin anécdota verificada] Alcaldesa que responde a todo con 'hay una licitación' y promete arreglar Radal y Salvador Gutiérrez 'después', mientras anuncia un municipio animalista y verde; parodia basada en su discurso público de baches y licitaciones (Meganoticias 17-07-2024)."
+ },
+ "hoyos": [
+  {
+   "lugar": "Vicuña Rozas entre Radal y Pasaje Pedro Montt",
+   "cruce": [
+    "Vicuña Rozas",
+    "Radal",
+    "Pasaje Pedro Montt"
+   ],
+   "detalle": "Primera intervención del plan Minvu 'Chao Baches' (cuadrillas Serviu) lanzado con la alcaldesa Delfino; la alcaldesa dijo que el estado de las calles es de los principales problemas.",
+   "fuente": "Meganoticias, 29-10-2026",
+   "url": "https://www.meganoticias.cl/nacional/535075-plan-chao-baches-ministerio-de-vivienda-y-urbanismo-ivan-poduje-5-comunas-que-tendran-prioridad-29-10-2026.html"
+  },
+  {
+   "lugar": "Radal con Vicuña Rozas",
+   "cruce": [
+    "Radal",
+    "Vicuña Rozas"
+   ],
+   "detalle": "Bache de ~8 m de largo y casi 2 m de ancho, grúas sacando autos con tren delantero quebrado (nota de 2024, estado actual no confirmado; fuera del rango 2025-2026).",
+   "fuente": "Meganoticias, 17-07-2024",
+   "url": "https://www.meganoticias.cl/nacional/453085-vecinos-quinta-normal-alerta-bache-8-metros-ha-causado-varios-accidentes-comuna-brk-17-7-2024.html"
+  },
+  {
+   "lugar": "Radal y calle Azul",
+   "cruce": [
+    "Radal",
+    "Azul"
+   ],
+   "detalle": "La alcaldesa anunció licitación (inversión $4.000 millones) para reparar Radal y calle Azul y luego Salvador Gutiérrez (2024); sin cruce exacto.",
+   "fuente": "Meganoticias, 17-07-2024",
+   "url": "https://www.meganoticias.cl/nacional/453085-vecinos-quinta-normal-alerta-bache-8-metros-ha-causado-varios-accidentes-comuna-brk-17-7-2024.html"
+  }
+ ],
+ "obras_y_cierres": [
+  {
+   "lugar": "Salvador Gutiérrez entre Radal y Samuel Izquierdo",
+   "cruce": [
+    "Salvador Gutiérrez",
+    "Radal",
+    "Samuel Izquierdo"
+   ],
+   "detalle": "Cierre al tránsito motorizado en ambas calzadas por pavimentación y aguas lluvias (resolución ago 2026); residentes exentos; transporte público con plan de desvíos en red.cl.",
+   "fuente": "Diario Oficial, 13-08-2026",
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/08/13/44524/01/2852713.pdf"
+  },
+  {
+   "lugar": "Salvador Gutiérrez entre Samuel Izquierdo y Neptuno",
+   "cruce": [
+    "Salvador Gutiérrez",
+    "Samuel Izquierdo",
+    "Neptuno"
+   ],
+   "detalle": "Resolución de nov 2026 extiende el cierre a este tramo, con períodos que llegan a 2027.",
+   "fuente": "Diario Oficial, 27-11-2026",
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/27/44610/01/2909014.pdf"
+  },
+  {
+   "lugar": "Mapocho entre Radal y Padre Damián Deveuster, y Radal entre Mapocho y Alsino",
+   "cruce": [
+    "Mapocho",
+    "Radal",
+    "Alsino"
+   ],
+   "detalle": "Desvíos de buses Red por construcción de la estación Radal de la futura Línea 7 (fechas no encontradas). Línea 7: 40% de avance a feb 2026, apertura estimada fines de 2028.",
+   "fuente": "Red Movilidad / CNN Chile, 03-02-2026",
+   "url": "https://www.red.cl/en/status-updates/detours/quinta-normal-red-movilidad-implementara-desvios-en-los-ejes-mapocho-entre-radal-y-padre-damian-deveuster-y-radal-entre-mapocho-y-alsino-producto-de-la-construccion-de-la-estacion-radal-de-la-fu"
+  },
+  {
+   "lugar": "Eje Lazo de la Vega",
+   "cruce": [
+    "Lazo de la Vega"
+   ],
+   "detalle": "Desvíos de Red Movilidad por obras (fecha no encontrada).",
+   "fuente": "Red Movilidad",
+   "url": "https://www.red.cl/en/status-updates/detours/quinta-normal-red-movilidad-implementa-desvios-por-obras-en-eje-lazo-de-la-vega"
+  }
+ ],
+ "anegamientos": [
+  {
+   "lugar": "Comuna de Quinta Normal, calle no informada (estación Quinta Normal)",
+   "cruce": [],
+   "detalle": "Tormenta del 13-oct-2026: estación Quinta Normal registró 12,5 mm en una hora; octubre 2026 con récord histórico (108 mm acumulados en la estación). Sin calle puntual anegada reportada en la comuna.",
+   "fuente": "Emol, 14-10-2026 ; The Clinic, 14-10-2026",
+   "url": "https://www.emol.com/noticias/Nacional/2026/10/14/1214075/cinco-claves-colapso-santiago-lluvias.html"
+  },
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró un punto de anegamiento específico en Quinta Normal en 2025-2026. Ojo: Constantino con Nueva Imperial aparece en Emol 17-07-2026 solo como semáforo apagado, no anegamiento.",
+   "fuente": "Emol, 17-07-2026",
+   "url": "https://www.emol.com/noticias/Nacional/2026/07/17/1205887/calles-anegadas-semaforos-cortados-santiago.html"
+  }
+ ],
+ "robos_de_vehiculos": [
+  {
+   "lugar": "Julio Verne con Alberto Lo Seco",
+   "cruce": [
+    "Julio Verne",
+    "Alberto Lo Seco"
+   ],
+   "detalle": "Vecinos denuncian robos de vehículos, portonazos y asaltos ('pasadizo delictual'), cerca de los accesos a Costanera Norte, General Velázquez y Costanera Sur; robo de un camión de huevos.",
+   "fuente": "Meganoticias, 30-08-2026",
+   "url": "https://www.meganoticias.cl/nacional/530546-vecinos-de-quinta-normal-denuncian-ola-de-robos-y-abandono-se-ha-convertido-en-un-pasadizo-delictual-30-08-2026.html"
+  }
+ ],
+ "trafico": [
+  {
+   "lugar": "Ruta 68 / Costanera Norte / Américo Vespucio (enlace Pajaritos)",
+   "cruce": [
+    "Ruta 68",
+    "Costanera Norte",
+    "Américo Vespucio"
+   ],
+   "detalle": "Congestión incluso con poco flujo en el enlace Costanera Norte-Ruta 68; Ruta 68 llega a 95% de saturación cerca de Vespucio (MOP). Borde poniente de la comuna [SUPUESTO sobre ubicación].",
+   "fuente": "The Clinic, 13-03-2025 ; MOP",
+   "url": "https://www.theclinic.cl/2025/03/13/radiografia-de-los-tacos-en-santiago-los-puntos-de-mayor-congestion-y-las-alternativas-para-evitarlos/"
+  },
+  {
+   "lugar": "Matucana / Radal / Salvador Gutiérrez",
+   "cruce": [
+    "Matucana",
+    "Radal",
+    "Salvador Gutiérrez"
+   ],
+   "detalle": "No se encontró un reporte de congestión específico; el cierre de Salvador Gutiérrez y el desvío por obras Línea 7 en Radal son los factores documentados.",
+   "fuente": "Diario Oficial, 13-08-2026",
+   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/08/13/44524/01/2852713.pdf"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Parque Quinta Normal",
+   "categoria": "parque",
+   "direccion": "Entrada principal por Matucana [SIN VERIFICAR número]",
+   "por_que": "Primer parque público de Chile (1841); alberga museos (https://www.memoriachilena.gob.cl/602/w3-article-132542.html)"
+  },
+  {
+   "nombre": "Museo Nacional de Historia Natural",
+   "categoria": "icono",
+   "direccion": "Parque Quinta Normal [SIN VERIFICAR]",
+   "por_que": "El museo más visitado del país, dentro del parque (https://www.meteored.cl/noticias/ocio/5-museos-imperdibles-en-quinta-normal-una-ruta-cultural-para-disfrutar-en-familia.html)"
+  },
+  {
+   "nombre": "Museo Ferroviario",
+   "categoria": "icono",
+   "direccion": "Parque Quinta Normal [SIN VERIFICAR]",
+   "por_que": "Creado en 1984 con aportes de EFE; trenes antiguos"
+  },
+  {
+   "nombre": "Museo Artequin (Pabellón París)",
+   "categoria": "icono",
+   "direccion": "Av. Portales 3530 o Matucana 501, las fuentes difieren",
+   "por_que": "Pabellón de hierro y zinc de la Exposición Universal de París de 1889"
+  },
+  {
+   "nombre": "Matucana 100",
+   "categoria": "icono",
+   "direccion": "Matucana 100 [SIN VERIFICAR]",
+   "por_que": "Centro cultural en antiguas bodegas ferroviarias de 1911, abrió en 2001"
+  },
+  {
+   "nombre": "Museo de la Memoria y los Derechos Humanos",
+   "categoria": "icono",
+   "direccion": "Matucana 501 [SIN VERIFICAR]",
+   "por_que": "Hito cultural en torno a la Quinta Normal"
+  },
+  {
+   "nombre": "Estación Metro Quinta Normal (Línea 5)",
+   "categoria": "metro",
+   "direccion": "Av. Matucana [SIN VERIFICAR]",
+   "por_que": "Acceso al parque; Red Movilidad desvió buses por obras en Lazo de la Vega cerca"
+  },
+  {
+   "nombre": "Futura estación Radal, Línea 7",
+   "categoria": "metro",
+   "direccion": "Mapocho con Radal",
+   "por_que": "En construcción, apertura estimada fines de 2028; mural 'El Tropezón' en el cierre de faenas (https://www.radioagricultura.cl/noticias/nacional/quinta-normal-suma-nuevo-mural-por-obras-de-linea-7-rescata-historia-e-identidad-del-barrio-el-tropezon_20260930/)"
+  },
+  {
+   "nombre": "Hospital Félix Bulnes (recinto sanitario abandonado)",
+   "categoria": "hospital",
+   "direccion": "Quinta Normal [SIN VERIFICAR dirección]",
+   "por_que": "Delfino prometió recuperar el recinto abandonado (CNN Chile)"
+  },
+  {
+   "nombre": "Calle Vicuña Rozas con Radal",
+   "categoria": "icono",
+   "direccion": "Vicuña Rozas con Radal",
+   "por_que": "El 'bache de 8 metros' y arranque del plan Chao Baches"
+  },
+  {
+   "nombre": "Costanera Sur / Julio Verne con Alberto Lo Seco",
+   "categoria": "icono",
+   "direccion": "Julio Verne con Alberto Lo Seco",
+   "por_que": "Zona con denuncias de portonazos cerca de autopistas (Meganoticias 30-08-2026)"
+  }
+ ],
+ "ideas_mision": [
+  "Llevar una torta del Pabellón París (Artequin) al Parque Quinta Normal esquivando el bache de Radal con Vicuña Rozas",
+  "Entregar sopaipillas con lluvia en el Museo Ferroviario sin pasar por Salvador Gutiérrez (cerrada)",
+  "Repartir pan amasado hasta Julio Verne con Alberto Lo Seco evitando portonazos",
+  "Llevar el pedido de empanadas de Matucana 100 a la futura estación Radal con desvíos por la Línea 7",
+  "Atravesar Quinta Normal con un completo en hora punta desde Ruta 68 / Costanera Norte hasta el Parque"
+ ]
+}

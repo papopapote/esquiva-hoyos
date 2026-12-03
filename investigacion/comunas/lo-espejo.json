@@ -1,0 +1,240 @@
+{
+ "comuna": "Lo Espejo",
+ "consultado": "2026-12-03",
+ "alcalde": {
+  "nombre_real": "Javiera Reyes Jara (alcaldesa)",
+  "partido": "Partido Comunista (PC)",
+  "periodo": "2024-2028 (reelecta oct. 2024 con 57,53%; asumió por primera vez en 2021)",
+  "fuente": "https://www.pauta.cl/dato-en-pauta/2024/10/27/resultados-de-las-elecciones-2024-de-alcalde-por-lo-espejo.html",
+  "rasgos_publicos": "1) Denunció en feb. 2026 que bandas narco ofrecieron $100 millones por su cabeza (https://www.chilevision.cl/noticias/nacional/alcaldesa-de-lo-espejo-presento-denuncia-por-amenazas-de-muerte-ofrecieron-100-millones-por-mi-cabeza/amp/). 2) Crítica frecuente al Gobierno en seguridad: dice que 'está al debe' y que al ministro Arrau le falta mirar la dinámica de las poblaciones (https://www.cnnchile.com/lodijeronencnn/alcaldesa-de-lo-espejo-pc-afirma-que-el-gobierno-esta-al-debe-en-seguridad-y-que-al-ministro-arrau-le-falta-mirar-la-dinamica-que-se-produce-en-las-poblaciones/). 3) Defiende el impuesto territorial y critica la fórmula de compensación municipal (Cooperativa, 5-ago-2026: https://cooperativa.cl/noticias/economia/impuestos/alcaldesa-de-lo-espejo-los-impuestos-sirven-para-generar-equidad-y-con/2026-08-05/203239.html). 4) Emplazó en 2023 al senador Ossandón por decir que los niños de la comuna sueñan con ser 'soldados de la droga' (https://eldesconcierto.cl/2023/04/07/soldados-de-la-droga-alcaldesa-reyes-emplaza-a-ossandon-por-comentario-sobre-ninos-de-lo-espejo/amp). 5) Sale a terreno en lluvias: inspeccionó con el gobernador Orrego el paso bajo nivel Clotario Blest con Callejón Lo Ovalle (https://g5noticias.cl/2026/07/15/gobernador-orrego-y-alcaldesa-de-lo-espejo-inspeccionan-paso-bajo-nivel-y-supervisan-trabajos-preventivos-ante-intensas-lluvias/).",
+  "anecdotas_divertidas": [
+   {
+    "hecho": "Inauguró con el Gobierno de Santiago el renovado espacio público 'Las Dunas' (Normalización Espacio Público Salvador Allende, $152.898.039). Hecho neutro, no viral. Nota: no se encontró anécdota viral/graciosa en prensa tras 3 búsquedas; solo hechos neutros.",
+    "url": "https://www.gobiernosantiago.cl/2026/07/01/municipalidad-de-lo-espejo-y-gobierno-de-santiago-inauguran-renovado-espacio-publico-en-el-sector-las-dunas/",
+    "fecha": "2026-07-01"
+   }
+  ],
+  "rasgo_comico": "[PARODIA inventada a partir de rasgos públicos] Alcaldesa-economista (estudió Economía y Negocios en la U. de Chile, El Mercurio/FEN: https://fen.uchile.cl/wp-content/uploads/2026/03/El-Mercurio-Javiera-Reyes.pdf) que convierte todo en planilla: calcula la 'compensación municipal' de cada hoyo y le explica al conductor que el impuesto territorial 'corrige' el bache. Siempre llega al paso bajo nivel con botas y gobernador."
+ },
+ "hoyos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró ninguna nota de prensa 2025-2026 con hoyos/baches ubicados con calle y cruce en Lo Espejo tras 5 búsquedas. Lo Espejo no figura en el plan 'Chao Baches' (Minvu, oct. 2026). Solo hay reclamos vecinales sin ubicación exacta (pasaje en Pob. Clara Estrella, reclamos.cl jul. 2026). [SIN VERIFICAR] no inventar calles; sugerencia: usar anegamientos como 'hoyos' en el juego. Reintento extendido (bacheo/Serviu/calzada 2026): solo apareció la inauguración de espacio público Las Dunas (no es bache). Sigue sin datos.",
+   "fuente": "Meganoticias, 29-10-2026 (lista Chao Baches sin Lo Espejo)",
+   "url": "https://www.meganoticias.cl/nacional/535075-plan-chao-baches-ministerio-de-vivienda-y-urbanismo-ivan-poduje-5-comunas-que-tendran-prioridad-29-10-2026.html"
+  }
+ ],
+ "obras_y_cierres": [
+  {
+   "lugar": "Av. Lo Espejo entre Ruta 5 y General Velásquez (paso bajo nivel)",
+   "cruce": [
+    "Av. Lo Espejo",
+    "Ruta 5",
+    "General Velásquez"
+   ],
+   "detalle": "Paso bajo nivel marcado 'cerrado' en el reporte de Transporte Informa por lluvias del 20-oct-2026.",
+   "fuente": "Meganoticias / Transporte Informa, 20-10-2026",
+   "url": "https://www.meganoticias.cl/nacional/534399-transporte-informa-reporte-vias-anegadas-lluvias-santiago-region-metropolitana-dcv-20-10-2026.html"
+  },
+  {
+   "lugar": "Av. Presidente Eduardo Frei Montalva, Lo Espejo",
+   "cruce": [
+    "Av. Presidente Eduardo Frei Montalva"
+   ],
+   "detalle": "Ficha presupuestaria Dipres incluye proyecto de senda peatonal y espacio público en Av. Eduardo Frei, Lo Espejo; sin fecha ni calles de cruce confirmadas. [SIN VERIFICAR vigencia 2026]",
+   "fuente": "Dipres (PDF, sin fecha en extracto)",
+   "url": "https://www.dipres.gob.cl/597/articles-411792_doc_pdf.pdf"
+  },
+  {
+   "lugar": "Eje Saturno entre Av. Central Cardenal Silva Henríquez y Diagonal Las Torres",
+   "cruce": [
+    "Saturno",
+    "Av. Central Cardenal Raúl Silva Henríquez"
+   ],
+   "detalle": "Pavimentación con desvío de recorridos 329 y H06; inicio sábado 23 de agosto (probablemente 2025, no confirmado a 2026).",
+   "fuente": "Red Metropolitana de Movilidad, aviso de desvío (año por inferir)",
+   "url": "https://www.red.cl/en/status-updates/detours/the-mirror-network-mobility-implements-detours-by-works-on-turn-axis"
+  }
+ ],
+ "anegamientos": [
+  {
+   "lugar": "Paso bajo nivel Clotario Blest con Callejón Lo Ovalle",
+   "cruce": [
+    "Clotario Blest",
+    "Callejón Lo Ovalle"
+   ],
+   "detalle": "Uno de los puntos con mayor historial de anegamientos de la comuna; afecta conectividad y viviendas del entorno. Inspección 15-jul-2026.",
+   "fuente": "G5 Noticias, 15-07-2026",
+   "url": "https://g5noticias.cl/2026/07/15/gobernador-orrego-y-alcaldesa-de-lo-espejo-inspeccionan-paso-bajo-nivel-y-supervisan-trabajos-preventivos-ante-intensas-lluvias/"
+  },
+  {
+   "lugar": "Av. Lo Espejo entre Ruta 5 y General Velásquez (paso bajo nivel)",
+   "cruce": [
+    "Av. Lo Espejo",
+    "General Velásquez"
+   ],
+   "detalle": "Cerrado por anegamiento el 20-oct-2026.",
+   "fuente": "Meganoticias / Transporte Informa, 20-10-2026",
+   "url": "https://www.meganoticias.cl/nacional/534399-transporte-informa-reporte-vias-anegadas-lluvias-santiago-region-metropolitana-dcv-20-10-2026.html"
+  },
+  {
+   "lugar": "Paso Desnivel Lo Sierra / Av. Lo Espejo; Ampliación Villa Sur (colapso de colectores)",
+   "cruce": [
+    "Av. Lo Espejo",
+    "Lo Sierra"
+   ],
+   "detalle": "Puntos críticos listados por la Gobernación Metropolitana (175 puntos en 21 comunas).",
+   "fuente": "13.cl, Gobernación Metropolitana (fecha por confirmar)",
+   "url": "https://www.13.cl/programas/noticias-13/servicios/lluvia-en-santiago-conoce-los-puntos-criticos-que-identifico-la"
+  },
+  {
+   "lugar": "Pobs. José María Caro, Villa Nueva Lo Espejo, Jardines de Velásquez y Lo Sierra (6 puntos)",
+   "cruce": [],
+   "detalle": "Oficio municipal a MOP y Serviu por al menos 6 puntos críticos; calles exactas y fecha no publicadas.",
+   "fuente": "CNN Chile (sin fecha visible)",
+   "url": "https://www.cnnchile.com/pais/lo-espejo-oficia-mop-serviu-inundaciones-lluvias/"
+  }
+ ],
+ "robos_de_vehiculos": [
+  {
+   "lugar": "Caletera Vespucio Sur entre salidas General Velásquez y Av. Central",
+   "cruce": [
+    "Américo Vespucio Sur",
+    "General Velásquez",
+    "Av. Central"
+   ],
+   "detalle": "Jul-2025: adulto y adolescente detenidos por amenazar con pistola a conductores e intentar robar un auto.",
+   "fuente": "BioBioChile, 09-07-2025",
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2025/07/09/dos-detenidos-por-intentar-robar-vehiculo-en-la-caletera-de-vespucio-sur-en-lo-espejo.shtml"
+  },
+  {
+   "lugar": "Vespucio Sur, Lo Espejo",
+   "cruce": [
+    "Américo Vespucio Sur"
+   ],
+   "detalle": "Ago-2025: víctima frustró encerrona, quitó el arma a un delincuente y disparó.",
+   "fuente": "Meganoticias, 31-08-2025",
+   "url": "https://www.meganoticias.cl/nacional/497317-victima-frustra-robo-auto-encerrona-lo-espejo-quita-arma-delincuente-le-dispara-fds01-31-08-2025.html"
+  },
+  {
+   "lugar": "Lo Espejo (zona La Victoria/PAC)",
+   "cruce": [],
+   "detalle": "Jul-2026: PDI allanó domicilios en Lo Espejo y PAC contra banda de portonazos (Plan EPA).",
+   "fuente": "BioBioChile, 29-07-2026",
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/07/29/pdi-realiza-allanamientos-simultaneos-en-lo-espejo-y-pac-para-desbaratar-banda-dedicada-al-portonazo.shtml"
+  }
+ ],
+ "trafico": [
+  {
+   "lugar": "Vespucio Sur y caleteras (General Velásquez, Av. Central)",
+   "cruce": [
+    "Américo Vespucio Sur",
+    "General Velásquez"
+   ],
+   "detalle": "no encontrado: no hay fuente específica de congestión 2025-2026; la comuna está atravesada por Vespucio Sur y las avenidas Lo Ovalle, Central, General Velásquez y Lo Espejo (solo listado de vías).",
+   "fuente": "Wikipedia, comuna de Lo Espejo",
+   "url": "https://es.wikipedia.org/wiki/Lo_Espejo"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Parque Violeta Parra",
+   "categoria": "parque",
+   "direccion": "no encontrado",
+   "por_que": "Principal parque mencionado de la comuna",
+   "fuente_url": "https://es.wikipedia.org/wiki/Lo_Espejo"
+  },
+  {
+   "nombre": "Cementerio Metropolitano",
+   "categoria": "icono",
+   "direccion": "no encontrado",
+   "por_que": "Gran cementerio ubicado en la comuna",
+   "fuente_url": "https://es.wikipedia.org/wiki/Lo_Espejo"
+  },
+  {
+   "nombre": "Terminal Pesquero Metropolitano",
+   "categoria": "comida",
+   "direccion": "no encontrado",
+   "por_que": "Mercado mayorista de pescados y mariscos",
+   "fuente_url": "https://es.wikipedia.org/wiki/Lo_Espejo"
+  },
+  {
+   "nombre": "Mersan (mercado mayorista)",
+   "categoria": "feria",
+   "direccion": "no encontrado",
+   "por_que": "Centro de abastecimiento mayorista",
+   "fuente_url": "https://es.wikipedia.org/wiki/Lo_Espejo"
+  },
+  {
+   "nombre": "Copa de agua Aguas Andinas",
+   "categoria": "icono",
+   "direccion": "no encontrado",
+   "por_que": "Hito visible de la comuna",
+   "fuente_url": "https://es.wikipedia.org/wiki/Lo_Espejo"
+  },
+  {
+   "nombre": "Parroquia Sagrado Corazón de Jesús",
+   "categoria": "icono",
+   "direccion": "no encontrado",
+   "por_que": "Iglesia emblemática",
+   "fuente_url": "https://es.wikipedia.org/wiki/Lo_Espejo"
+  },
+  {
+   "nombre": "Estación Lo Espejo (Metrotren Nos-Estación Central)",
+   "categoria": "metro",
+   "direccion": "no encontrado",
+   "por_que": "Única estación ferroviaria; la comuna no tiene Metro",
+   "fuente_url": "https://es.wikipedia.org/wiki/Lo_Espejo"
+  },
+  {
+   "nombre": "Paso bajo nivel Clotario Blest con Callejón Lo Ovalle",
+   "categoria": "icono",
+   "direccion": "Clotario Blest con Callejón Lo Ovalle",
+   "por_que": "Famoso por anegarse",
+   "fuente_url": "https://g5noticias.cl/2026/07/15/gobernador-orrego-y-alcaldesa-de-lo-espejo-inspeccionan-paso-bajo-nivel-y-supervisan-trabajos-preventivos-ante-intensas-lluvias/"
+  },
+  {
+   "nombre": "Población José María Caro",
+   "categoria": "icono",
+   "direccion": "no encontrado",
+   "por_que": "Población más emblemática de la comuna",
+   "fuente_url": "https://es.wikipedia.org/wiki/Lo_Espejo"
+  },
+  {
+   "nombre": "Población Santa Adriana",
+   "categoria": "icono",
+   "direccion": "no encontrado",
+   "por_que": "Población histórica",
+   "fuente_url": "https://es.wikipedia.org/wiki/Lo_Espejo"
+  },
+  {
+   "nombre": "Población Clara Estrella",
+   "categoria": "icono",
+   "direccion": "no encontrado",
+   "por_que": "Población con reclamos de pasajes en obras",
+   "fuente_url": "https://es.wikipedia.org/wiki/Lo_Espejo"
+  },
+  {
+   "nombre": "Av. Presidente Salvador Allende / Av. Central Silva Henríquez",
+   "categoria": "icono",
+   "direccion": "no encontrado",
+   "por_que": "Ejes viales principales",
+   "fuente_url": "https://es.wikipedia.org/wiki/Lo_Espejo"
+  },
+  {
+   "nombre": "Caletera Vespucio Sur con General Velásquez",
+   "categoria": "icono",
+   "direccion": "Caletera Vespucio Sur, salida General Velásquez",
+   "por_que": "Punto de encerronas",
+   "fuente_url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2025/07/09/dos-detenidos-por-intentar-robar-vehiculo-en-la-caletera-de-vespucio-sur-en-lo-espejo.shtml"
+  }
+ ],
+ "ideas_mision": [
+  "[IDEA, no dato] Llevar un pescado fresco del Terminal Pesquero al otro lado de la comuna sin que se moje en el paso bajo nivel anegado de Clotario Blest",
+  "[IDEA] Cruzar Vespucio Sur por la caletera hasta General Velásquez esquivando encerronas",
+  "[IDEA] Llevar completos calientes a la Pob. José María Caro mientras llueve",
+  "[IDEA] Entregar a tiempo la estación Lo Espejo del Metrotren una encomienda desde Parque Violeta Parra",
+  "[IDEA] Evitar al 'dron de la alcaldesa' que cierra pasajes en obras de Clara Estrella"
+ ]
+}

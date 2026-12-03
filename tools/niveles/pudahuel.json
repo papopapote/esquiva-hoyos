@@ -1,0 +1,66 @@
+{
+ "levels": [
+  {
+   "id": "compl",
+   "name": "Completos para el Audax",
+   "frm": "Feria El Anillo",
+   "to": "Estadio Modelo de Pudahuel",
+   "cargo": "completos"
+  },
+  {
+   "id": "sopa",
+   "name": "Sopaipillas al parque inundable",
+   "frm": "Mall Chino",
+   "to": "Parque Claudio Arrau",
+   "cargo": "sopaipillas",
+   "rain": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi hincha del Audax",
+   "frm": "Ilustre Municipalidad de Pudahuel",
+   "to": "Laguna Sur",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
+ "cfg": {
+  "comuna": "Pudahuel",
+  "alcalde": "Alcalde Ítalo Audaxvo",
+  "lema": "¡PUDAHUEL: LA PUERTA DE CHILE AL MUNDO!",
+  "creditos": "Obras, anegamientos y encerronas: prensa local (ver investigacion/comunas/pudahuel.json)",
+  "mayor": [
+   "¿Ese fichaje lo pidió el técnico o los representantes?",
+   "¡Golazo de bacheo!",
+   "Con este charco, el Audax entrena natación",
+   "Formación 4-4-2: cuatro palas, cuatro escobas y dos conos"
+  ],
+  "orgullo": [
+   "¡Pudahuel: aquí aterriza todo Chile!",
+   "Tenemos aeropuerto y no lo cambiamos por nada",
+   "Audax campeón y Pudahuel sin hoyos (algún día)",
+   "Este hoyo es fuera de juego",
+   "El VAR revisó el bache: ¡es penal!",
+   "Primero la comuna, después el Audax... bueno, empate"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la Plaza de Armas!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "story": {
+   "compl": "El alcalde armó una pichanga \"para analizar el fichaje\" y la galería exige completos calientes. Llévalos de la Feria El Anillo al Estadio Modelo antes de que se enfríen.",
+   "sopa": "Llueve en Pudahuel y el Parque Claudio Arrau hace lo que mejor sabe: inundarse. Lleva sopaipillas crocantes desde el Mall Chino. Ojo con los charcos.",
+   "noche": "De noche, el michi verde del alcalde (hincha del Audax, obvio) se escapó de la Muni y su dueña lo espera en Laguna Sur. A mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "compl": "🌭 ¡Completos calientes y comentario técnico del alcalde!",
+   "sopa": "🟠 ¡Sopaipillas crocantes en el parque inundable!",
+   "noche": "😼 ¡Michi en casa y General sin medallas!"
+  },
+  "prop": "⚽"
+ }
+}

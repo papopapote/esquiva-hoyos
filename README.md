@@ -49,6 +49,18 @@ Aviso en portada: parodia, nombres ficticios, cualquier similitud con personas r
 - 5 vehículos: Tico amarillo, colectivo, micro RED, moto delivery y furgón escolar (cambian velocidad, agilidad y cuánto sufre la carga).
 - Música: cumbia sintetizada distinta por nivel; más intensa en persecución.
 
+## Ampliación a todo el Gran Santiago (desde 2026-12-03)
+Decisión del usuario: las 34 comunas del Gran Santiago (32 de la provincia de Santiago + Puente Alto + San Bernardo; Padre Hurtado se agregó en la tanda 1). 3 niveles por comuna (día · lluvia/hora punta · noche con el Gral. Bigotón). Se publica por tandas.
+- Criterios para decidir sin preguntar: `investigacion/DECISIONES-PAPOTE.md` ("Agente Papote": mismo criterio que Maipú).
+- Investigación por comuna (alcalde y anécdota cómica de prensa, hoyos, obras, anegamientos, robos, lugares; cada dato con URL): `investigacion/comunas/<slug>.json`; fuentes RM: `_fuentes_rm.md`; avance: `_avance.md`, `_avance2.md`.
+- Calles y lugares de OSM por comuna: `investigacion/osm/<slug>.json` y `.pois.json` (Overpass; el nombre "Santiago" trae lugares de otros países → el generador filtra por la caja de la RM).
+- Parodias (alcalde, frases, lema) en `tools/niveles/tanda1_cfg.py`; niveles en `tools/niveles/tanda1_niveles.py` → `tools/niveles/<slug>.json`.
+- Generar una comuna: `python3 -I tools/build_comuna.py <slug>` → `data/<slug>.js`. Medir rutas candidatas: `TRY="Lugar A|Lugar B;..." python3 -I tools/build_comuna.py <slug>`.
+- El juego carga `data/<slug>.js` según `?c=<slug>` (o la última comuna jugada); Maipú sigue en `data.js`. Lista de comunas en `comunas.js` (ok:1 = disponible). Progreso guardado por comuna.
+- Prueba: `python3 -m http.server 8765` y `tools/run_bot.sh <slug> [n niveles]` (Chrome headless; el bot esquiva hoyos y autos, mantiene la carga para probar el recorrido).
+- Pedido 2026-12-03: calles más anchas (pista 3,3 → 4,4 m) y línea del GPS más gruesa (1,8 → 3,2). Afecta también a Maipú; bot OK en Maipú (3 niveles).
+- Hallazgo: casi no se publican hoyos con calle y cruce fuera de Maipú; donde no hay fuente, los hoyos son simulados (igual que en Maipú).
+
 ## Controles
 - **Táctil:** el auto acelera solo. Arrastra el dedo para moverte de pista. En cada cruce aparecen ⬅ ⬆ ➡ con el nombre de la calle; si no eliges, sigue el GPS (que respeta los sentidos). Botón **FRENO** (o dos dedos).
 - **Teclado:** ← → pista · ↑ acelerar · ↓ / Espacio frenar · A / W / D girar en el cruce · P pausa · M sonido.

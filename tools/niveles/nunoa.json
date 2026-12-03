@@ -1,0 +1,31 @@
+{
+ "levels": [],
+ "cfg": {
+  "comuna": "Ñuñoa",
+  "alcalde": "Alcalde Sichelfie",
+  "prop": "🤳",
+  "lema": "¡ÑUÑOA: LA REJA QUEDÓ PEOR!",
+  "mayor": [
+   "No saben cómo quedó la reja...",
+   "Grabando la fiscalización con mi propio celu",
+   "Este hoyo me lo autotrolleo",
+   "¡Ojo con las rejas, vecinos!"
+  ],
+  "orgullo": [
+   "¡Ñuñoa: la comuna con más selfies municipales!",
+   "Plaza Ñuñoa: aquí se graba todo",
+   "Me pegué con la reja y la reja perdió",
+   "Ñuñoa: cultura, plazas y videos verticales",
+   "Like si te gusta el bacheo"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+ }
+}

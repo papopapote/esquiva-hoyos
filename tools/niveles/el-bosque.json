@@ -1,0 +1,31 @@
+{
+ "levels": [],
+ "cfg": {
+  "comuna": "El Bosque",
+  "alcalde": "Alcalde Zúñiga-Carnaval",
+  "prop": "🎉",
+  "lema": "¡EL BOSQUE: TODOS LOS DÍAS ES CARNAVAL!",
+  "mayor": [
+   "¡Traigan cotillón y tapemos este hoyo!",
+   "Disfraz obligatorio para el bacheo",
+   "Cada esquina, una comparsa",
+   "¡Que suene el bombo!"
+  ],
+  "orgullo": [
+   "¡El Bosque: la comuna más carnavalera!",
+   "Aquí se bachea bailando",
+   "Cotillón, disfraz y pavimento",
+   "El Bosque: fiesta todo el año",
+   "¡Serpentina para todos!"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+ }
+}

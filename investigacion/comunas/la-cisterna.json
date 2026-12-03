@@ -1,0 +1,116 @@
+{
+ "comuna": "La Cisterna",
+ "consultado": "2026-12-03",
+ "alcalde": {
+  "nombre_real": "Joel Olmos",
+  "partido": "Acción Humanista (renunció a mediados de 2025; SIN VERIFICAR)",
+  "periodo": "2024-2028",
+  "fuente": "https://www.cnnchile.com/pais/alcalde-joel-olmos-la-cisterna-renuncio-accion-humanista-fracaso-oficialismo-lista-unica_20250812/",
+  "anecdotas_divertidas": [
+   {
+    "hecho": "Dijo: 'No me imagino a un militar decomisando un carro de sopaipillas'.",
+    "url": "https://www.eldinamo.cl/pais/2024/02/15/alcalde-de-la-cisterna-cuestiona-posible-rol-del-ejercito-en-orden-publico-no-los-imagino-decomisando-un-carro-de-sopaipillas/",
+    "fecha": "2024-02-15"
+   }
+  ],
+  "rasgo_comico": "Alcalde defensor del carro de sopaipillas: ningún militar toca una sopaipilla en su comuna.",
+  "rasgos_publicos": "1) Frase del carro de sopaipillas (El Dínamo). 2) Bandera Palestina y orden de Contraloría (El Desconcierto 19-03-2026). 3) Vocero de Jara (2025)."
+ },
+ "hoyos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "obras_y_cierres": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "anegamientos": [
+  {
+   "lugar": "Gran Avenida",
+   "cruce": [
+    "Gran Avenida"
+   ],
+   "detalle": "Agua acumulada el 21-10-2026 (tramo exacto/comuna SIN VERIFICAR).",
+   "fuente": "El Desconcierto, 21-10-2026",
+   "url": "https://eldesconcierto.cl/actualidad/lluvias-santiago-dejan-anegamientos-y-evacuaciones-personas-cinco-comunas-suspenden-clases-n5463311"
+  }
+ ],
+ "robos_de_vehiculos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "trafico": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Metro La Cisterna (L2/L4A)",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "Terminal intermodal [SIN VERIFICAR]."
+  },
+  {
+   "nombre": "Av. Gran Avenida",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Terminal de Buses La Cisterna",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Feria de La Cisterna",
+   "categoria": "feria",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Av. José Miguel Carrera",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Metro El Parrón / Lo Ovalle",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Parque Cerrillos (límite)",
+   "categoria": "parque",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  }
+ ],
+ "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+ "ideas_mision": [
+  "[IDEA] Proteger un carro de sopaipillas de un militar",
+  "[IDEA] Llevar la bandera de Palestina al mástil sin Contraloría",
+  "[IDEA] Llegar a Metro La Cisterna con las sopaipillas aún tibias"
+ ]
+}

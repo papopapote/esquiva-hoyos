@@ -1,0 +1,67 @@
+{
+ "levels": [
+  {
+   "id": "feria",
+   "name": "Huevos de Lo Valledor",
+   "frm": "Mercado Mayorista Lo Valledor",
+   "to": "Estadio Corvi",
+   "cargo": "huevos",
+   "feria": true
+  },
+  {
+   "id": "sopa",
+   "name": "Sopaipillas al parque inundable",
+   "frm": "Metro Lo Valledor",
+   "to": "Parque Inundable Víctor Jara",
+   "cargo": "sopaipillas",
+   "rain": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi del doctor",
+   "frm": "Ilustre Municipalidad de Pedro Aguirre Cerda",
+   "to": "Portal Ochagavía",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
+ "cfg": {
+  "comuna": "Pedro Aguirre Cerda",
+  "alcalde": "Doctor Asturreceta",
+  "lema": "¡PAC: GOBERNAR ES BACHEAR!",
+  "creditos": "Obras, anegamientos y robos: prensa (ver investigacion/comunas/pedro-aguirre-cerda.json)",
+  "mayor": [
+   "Tome dos cuadrillas cada ocho horas",
+   "Diagnóstico: bache crónico. Receta: asfalto",
+   "Abra la boca y diga \"¡bacheo!\"",
+   "Licencia médica para este hoyo"
+  ],
+  "orgullo": [
+   "¡PAC: gobernar es bachear!",
+   "Lo Valledor: la palta más barata de Chile",
+   "Aquí el alcalde te atiende y te receta",
+   "Este hoyo ya tiene hora al especialista",
+   "La Victoria: historia pura de Santiago",
+   "Receta del día: vecinos felices"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la Plaza de Armas!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "prop": "🩺",
+  "story": {
+   "feria": "El Doctor Asturreceta recetó \"un huevo diario\" a todo el Estadio Corvi. Llévalos del Mercado Lo Valledor entre puestos, carros y paltas voladoras.",
+   "sopa": "Llueve y el Parque Inundable Víctor Jara cumple su función. Lleva sopaipillas crocantes desde el Metro Lo Valledor sin que se pongan aguachentas.",
+   "noche": "De noche, el michi del doctor-alcalde se escapó con el estetoscopio y lo esperan en el Portal Ochagavía. Pacos, zorrillo... y el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "feria": "🥚 ¡Receta cumplida: huevos sanos!",
+   "sopa": "🟠 ¡Sopaipillas crocantes! Receta: dos cada ocho horas",
+   "noche": "😼 ¡Michi rescatado y dado de alta!"
+  }
+ }
+}

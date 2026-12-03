@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""Parodias y textos de la tanda 2 (26 comunas), con el criterio de investigacion/DECISIONES-PAPOTE.md.
+Personajes ficticios: el rasgo cómico se basa en la anécdota o rasgo público anotado en investigacion/comunas/<slug>.json
+(los marcados [SUPUESTO] allí no tienen anécdota de prensa). Se descartaron temas sensibles (personas en situación de calle,
+insultos, delitos, temas sexuales).
+Uso: python3 -I tools/niveles/tanda2_cfg.py → escribe/actualiza el bloque "cfg" de tools/niveles/<slug>.json
+"""
+import json, os
+HERE = os.path.dirname(os.path.abspath(__file__))
+ORD = ['¡Prioridad máxima: multar palomas en la plaza!', '¡Todos a contar conos en la avenida!', 'Urgente: revisen si el pasto está muy verde',
+       'Vayan a medir la altura de los lomos de toro', '¡Escolten mi maletín, quedó solito!', 'Necesito un informe sobre el color de las micros']
+def C(comuna, alcalde, prop, lema, mayor, orgullo): return dict(comuna=comuna, alcalde=alcalde, prop=prop, lema=lema, mayor=mayor, orgullo=orgullo, ordenes=ORD,
+                                                             creditos=f'Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)')
+CFG = {
+ 'cerro-navia': C('Cerro Navia', 'Alcalde Tamayolo', '📸', '¡CERRO NAVIA: SALUDOS PROTOCOLARES A TODO EL MUNDO!',
+   ['¡Saludo protocolar a este hoyo!', 'Esto lo discuto en vivo en la tele', '¿Quién se estacionó en MI estacionamiento?', 'Mando saludos a Vietnam y a la vecina'],
+   ['¡Cerro Navia saluda al mundo entero!', 'Si hay polémica, hay transmisión en vivo', 'Saludo protocolar para usted también, vecino', 'Un estacionamiento a la vez', 'Cerro Navia: famosa hasta en Vietnam']),
+ 'lo-prado': C('Lo Prado', 'Alcalde Guaudo Ríos', '🐶', '¡LO PRADO: TERRITORIO GUAU!',
+   ['¡Me querello contra este hoyo por maltrato animal!', 'Ningún perrito pisa un bache en mi comuna', 'Guau guau, vecinos', 'Este bache asustó a un quiltro: ¡querella!'],
+   ['¡Lo Prado: la comuna más perruna!', 'Aquí hasta el túnel es pet friendly', 'Un quiltro feliz es un vecino feliz', 'Querella para el que no recoja', 'Lo Prado: más guaus por metro cuadrado']),
+ 'renca': C('Renca', 'Alcalde Castro-Cartel', '🪧', '¡RENCA LA LL... (LETRAS RETIRADAS)!',
+   ['Le saqué tres letras a este hoyo: ahora es "hy"', 'Ese letrero estigmatiza: ¡sáquenle letras!', 'Renca la ll... ups', 'Menos letras, más pavimento'],
+   ['¡Renca la... bueno, Renca!', 'El cartel del cerro quedó cortito, como el trámite', 'Aquí las letras se ganan', 'Renca: la comuna sin "la lleva"', '¡Orgullo rencano, sin estigma!']),
+ 'quilicura': C('Quilicura', 'Alcaldesa Bobadilla-Viral', '📱', '¡QUILICURA: LA AUTOPISTA PASA POR LA PUERTA!',
+   ['¡Señor Presidente, mire este hoyo! (lo grabé)', 'Esto va directo a las redes', 'Con la autopista de fondo queda mejor el video', '¡Exijo seguridad... y un buen encuadre!'],
+   ['¡Quilicura: rodeada de autopistas y de cariño!', 'Cada reclamo, un video viral', 'Aquí el Presidente ya sabe mi número', 'Quilicura: más TAG que hoyos', 'Grabando para la posteridad']),
+ 'conchali': C('Conchalí', 'Alcalde De la Veguitarra', '🎸', '¡CONCHALÍ: GOBERNAR ES UN SHOW!',
+   ['Uno, dos, probando... ¡bacheo en vivo!', 'Si no fuera músico, no sería alcalde', 'Este hoyo tiene mucho groove', 'Gané por 122 votos... ¡y 122 acordes!'],
+   ['¡Conchalí: la comuna con mejor sonido!', 'Cada inauguración con banda en vivo', 'Ganamos por poquito, pero con estilo', 'Aquí hasta los semáforos van a tempo', '¡Otra, otra, otra!']),
+ 'independencia': C('Independencia', 'Alcalde Iglesias-Multón', '🧾', '¡INDEPENDENCIA: AQUÍ LA FIESTA TERMINA A LAS 12!',
+   ['¡Toc toc! Fiscalización de ruidos molestos', 'Este hoyo hace mucho ruido: ¡multa!', 'Rompa la multa si quiere, tengo más', 'Son las 3 AM, ¿sabe dónde está su parlante?'],
+   ['¡Independencia: comuna tranquila (por ley)!', 'Aquí la música se escucha bajito', 'Multa que se rompe, multa que se repone', 'La Vega abre temprano, las fiestas cierran temprano', '¡Independientes, pero sin ruido!']),
+ 'recoleta': C('Recoleta', 'Alcalde Farmacius Popular', '💊', '¡RECOLETA: TODO ES POPULAR!',
+   ['Bacheo popular, vecinos', 'Este hoyo ahora es parte del proyecto', 'Farmacia popular, óptica popular, ¡hoyo popular!', 'Lo planificamos colectivamente'],
+   ['¡Recoleta: popular hasta en el pavimento!', 'Si es popular, es de Recoleta', 'La Vega, Patronato y un alcalde popular', 'Aquí hasta los semáforos son populares', 'Próximo: bacheo popular a domicilio']),
+ 'huechuraba': C('Huechuraba', 'Alcalde Luksic-Títere', '🧸', '¡HUECHURABA: NOTICIAS DESDE EL CERRO!',
+   ['¡Atención, noticia urgente: un hoyo!', 'Este video lo grabé con títeres (sin permiso)', 'Lamentamos que no les gustara el sketch', 'Aquí el reportero de la Muni'],
+   ['¡Huechuraba: el noticiero más divertido!', 'Cada obra, un video con muñecos', 'Ciudad Empresarial y títeres municipales', 'Noticias frescas desde el cerro', '¡Y ahora, el tiempo!']),
+ 'providencia': C('Providencia', 'Alcalde Bellolio-Pincho', '🍢', '¡PROVIDENCIA: CAPITAL DEL ANTICUCHO!',
+   ['Este anticucho tiene nota 6,5', 'Al hoyo le falta sal', 'Jurado oficial de la Batalla del Anticucho', 'Un pincho más y firmo el decreto'],
+   ['¡Providencia: la comuna mejor evaluada (por mí)!', 'Aquí todo pasa por el jurado', 'Costanera, Providencia y un buen pincho', 'El anticucho perfecto existe', 'Nota 7 al que no pise el hoyo']),
+ 'nunoa': C('Ñuñoa', 'Alcalde Sichelfie', '🤳', '¡ÑUÑOA: LA REJA QUEDÓ PEOR!',
+   ['No saben cómo quedó la reja...', 'Grabando la fiscalización con mi propio celu', 'Este hoyo me lo autotrolleo', '¡Ojo con las rejas, vecinos!'],
+   ['¡Ñuñoa: la comuna con más selfies municipales!', 'Plaza Ñuñoa: aquí se graba todo', 'Me pegué con la reja y la reja perdió', 'Ñuñoa: cultura, plazas y videos verticales', 'Like si te gusta el bacheo']),
+ 'las-condes': C('Las Condes', 'Alcaldesa San Martín-Salgan', '🚪', '¡LAS CONDES: SI QUIEREN PELEAR, SALGAN!',
+   ['Si quieren pelear, ¡salgan de Las Condes!', 'Este hoyo no es de aquí, ¡que salga!', 'Aquí no se discute: se bachea', 'Por favor, a pelear a otra comuna'],
+   ['¡Las Condes: zona libre de peleas!', 'Aquí hasta los hoyos tienen modales', 'Sanhattan: rascacielos y orden', 'Las peleas, en otra comuna, gracias', 'Las Condes: tranquilita y con estilo']),
+ 'vitacura': C('Vitacura', 'Alcaldesa Merino-Sáquela', '🧹', '¡VITACURA: TODO EN SU LUGAR!',
+   ['¡Saquen este hoyo de aquí!', 'Este cono no es del barrio', 'Orden, orden y más orden', 'A este bache lo mando a otra comuna'],
+   ['¡Vitacura: impecable!', 'Aquí hasta las hojas caen ordenadas', 'Ni un hoyo fuera de lugar', 'Alonso de Córdova: limpia y peinada', 'Vitacura: el orden es nuestro estilo']),
+ 'lo-barnechea': C('Lo Barnechea', 'Alcalde Alessandri-Sin-Metro', '🚇', '¡LO BARNECHEA: ÚLTIMA COMUNA SIN METRO!',
+   ['¿Y la estación de Metro para cuándo?', 'Llegué en auto, como siempre', 'Este hoyo sería una buena estación', '¡Línea 10, acuérdate de nosotros!'],
+   ['¡Lo Barnechea: la única sin Metro (por ahora)!', 'Aquí se sube en auto y en teleférico imaginario', 'Farellones nos queda cerca, el Metro no', 'Pedimos Metro desde antes del Metro', 'Cerro, nieve y taco: Lo Barnechea']),
+ 'la-reina': C('La Reina', 'Alcalde Palacios-Presidente', '🎖️', '¡LA REINA: AQUÍ TODO TIENE PRESIDENTE!',
+   ['Declaro abierta la sesión de este hoyo', 'Lo voy a presidir personalmente', 'Presidente de la Amuch y de este bache', 'Se aprueba el bacheo por unanimidad'],
+   ['¡La Reina: hasta el taco tiene presidente!', 'Aquí todo pasa por la mesa directiva', 'Comuna verde y con quórum', 'La Reina reina, el alcalde preside', 'Sesión levantada, vecinos']),
+ 'penalolen': C('Peñalolén', 'Alcalde Concha-123', '🗳️', '¡PEÑALOLÉN: CADA VOTO CUENTA (123 VECES)!',
+   ['Ganamos por 123 votos... déjenme contarlos de nuevo', 'Este hoyo se decide por un voto', '¿Recuento? ¡Recuento!', 'Uno, dos, tres... ciento veintitrés'],
+   ['¡Peñalolén: la democracia más ajustada!', 'Aquí cada vecino vale oro', 'Del cerro a la cordillera, voto a voto', 'Peñalolén: comuna de recuentos', 'Gracias a los 123, ¡ustedes saben quiénes son!']),
+ 'macul': C('Macul', 'Profe Espinoza DT', '📋', '¡MACUL: LA COMUNA MÁS ALBA!',
+   ['¡Formación 4-4-2 contra los baches!', 'Pizarra táctica: el hoyo va por la izquierda', '¡Pita, pita!', 'Hoy dirijo la cuadrilla como DT'],
+   ['¡Macul: donde vive el Cacique!', 'Aquí el bacheo se juega de memoria', 'Monumental, Macul y mucha táctica', 'Este partido lo ganamos 3 a 0', 'Macul: cancha y comuna']),
+ 'san-miguel': C('San Miguel', 'Alcaldesa Bown-Letreros', '🪧', '¡SAN MIGUEL: CAMBIAMOS EL LETRERO!',
+   ['Este hoyo ahora se llama "Salesianos"', 'Votamos 5 a 4 el nombre del bache', 'Cambio de letrero en curso', '¿Cómo se llamaba esta calle ayer?'],
+   ['¡San Miguel: cada calle con nombre nuevo!', 'Gran Avenida, la más larga de Chile', 'Aquí el GPS se actualiza cada semana', 'San Miguel: tradición y letreros nuevos', 'Votación dirimente, vecinos']),
+ 'san-joaquin': C('San Joaquín', 'Alcalde Labra-Cadabra', '🎩', '¡SAN JOAQUÍN: AQUÍ HASTA LOS HOYOS DESAPARECEN!',
+   ['¡Abracadabra! ...el hoyo sigue ahí', 'Del sombrero saco una cuadrilla', 'Show de magia y circo en el parque', 'Para mi próximo truco: tapar el bache'],
+   ['¡San Joaquín: la comuna más mágica!', 'Ferias, circo y un alcalde mago', 'Aquí los conejos salen del sombrero y los hoyos del asfalto', 'San Joaquín: ¡ta-dá!', 'Magia municipal, vecinos']),
+ 'la-cisterna': C('La Cisterna', 'Alcalde Olmos-Sopaipa', '🟠', '¡LA CISTERNA: TIERRA DE SOPAIPILLAS LIBRES!',
+   ['¡Nadie decomisa un carro de sopaipillas aquí!', 'Una sopaipilla por hoyo tapado', 'Con pebre o con mostaza, pero libre', 'El carrito de sopaipillas es patrimonio'],
+   ['¡La Cisterna: la capital de la sopaipilla!', 'Aquí el carrito tiene fuero', 'Gran Avenida y sopaipilla calientita', 'Sopaipilla libre, vecino feliz', 'La Cisterna: frita y orgullosa']),
+ 'la-granja': C('La Granja', 'Alcalde Arriagada-Volví', '🔁', '¡LA GRANJA: EL ALCALDE SIEMPRE VUELVE!',
+   ['Yo ya estuve aquí... en 1992', 'Este hoyo lo conozco hace 30 años', 'Volví, y traje la pala', 'Como les decía en el siglo pasado...'],
+   ['¡La Granja: experiencia garantizada!', 'Alcalde de antes, de ahora y de siempre', 'Aquí volvemos como el boomerang', 'La Granja: tradición municipal', 'El que sabe, sabe (y vuelve)']),
+ 'san-ramon': C('San Ramón', 'Alcalde Toro (¿el verdadero?)', '🎭', '¡SAN RAMÓN: AQUÍ HAY UN SOLO ALCALDE (CREO)!',
+   ['¡Yo soy el verdadero!', 'No le crea al del WhatsApp', 'Mi foto de perfil es auténtica', '¿Usted me ve o ve al otro?'],
+   ['¡San Ramón: un alcalde, cero impostores!', 'Aquí la caja fuerte está a salvo', 'Desconfíe de los WhatsApp con mi foto', 'San Ramón: auténtico 100%', 'El original no se copia']),
+ 'el-bosque': C('El Bosque', 'Alcalde Zúñiga-Carnaval', '🎉', '¡EL BOSQUE: TODOS LOS DÍAS ES CARNAVAL!',
+   ['¡Traigan cotillón y tapemos este hoyo!', 'Disfraz obligatorio para el bacheo', 'Cada esquina, una comparsa', '¡Que suene el bombo!'],
+   ['¡El Bosque: la comuna más carnavalera!', 'Aquí se bachea bailando', 'Cotillón, disfraz y pavimento', 'El Bosque: fiesta todo el año', '¡Serpentina para todos!']),
+ 'la-pintana': C('La Pintana', 'Alcaldesa Pizarro-Koleston', '🐦', '¡LA PINTANA: TENDENCIA EN REDES!',
+   ['Lo tuiteo y es tendencia', 'Este hoyo va a ser trending topic', 'Un tuit y se arregla todo', '#LaPintanaAprueba el bacheo'],
+   ['¡La Pintana: siempre en tendencia!', 'Aquí un tuit vale más que mil decretos', 'Comuna verde y viral', 'La Pintana: la más comentada', 'Retuitea si te gusta el pavimento']),
+ 'la-florida': C('La Florida', 'Alcalde Reyes Backstreet', '🕺', '¡LA FLORIDA: CUECA Y BACKSTREET BOYS!',
+   ['Tell me whyyyy... ¡hay un hoyo aquí!', 'Pie de cueca antes de bachear', '¡I want it that way! (el pavimento)', 'Cien cuecas por cien hoyos'],
+   ['¡La Florida: la comuna que más baila!', 'Vicuña Mackenna al ritmo de la cueca', 'Somos los Backstreet Boys municipales', 'Mall, metro y zapateo', '¡Everybody, rock your body!']),
+ 'puente-alto': C('Puente Alto', 'Alcalde Toledo-Plata', '💸', '¡PUENTE ALTO: LA COMUNA MÁS GRANDE (Y CON MÁS HOYOS)!',
+   ['¿¡Y de dónde más saco plata!?', 'Este hoyo lo grabo para el video', 'Somos más que una región, ¡necesitamos más plata!', 'Contraloría, mire este bache'],
+   ['¡Puente Alto: más grande que varias regiones!', 'La comuna más poblada y más apasionada', 'Plaza de Puente Alto: centro del universo', 'Aquí la plata no alcanza, pero el cariño sí', 'Puente Alto: grande en todo']),
+ 'san-bernardo': C('San Bernardo', 'Alcalde White A-y-B', '🅰️', '¡SAN BERNARDO: CAPITAL DEL FOLCLOR!',
+   ['Esta pista es Chile A, la otra es Chile B', 'Divido el hoyo en dos', 'A la izquierda: A. A la derecha: B', 'Halloween municipal todo el año'],
+   ['¡San Bernardo: capital del folclor!', 'Aquí hay pista A y pista B', 'Maestranza, folclor y pavimento', 'San Bernardo: grande y del sur', 'Elija su pista, vecino']),
+}
+if __name__ == '__main__':
+    for slug, c in CFG.items():
+        p = os.path.join(HERE, slug + '.json')
+        d = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {'levels': []}
+        d['cfg'] = dict(d.get('cfg', {}), **c)
+        json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('ok', len(CFG))

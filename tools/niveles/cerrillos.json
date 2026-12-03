@@ -1,0 +1,67 @@
+{
+ "levels": [
+  {
+   "id": "feria",
+   "name": "Huevos para el Lolla",
+   "frm": "Feria Modelo Aeropuerto",
+   "to": "Parque Bicentenario Cerrillos",
+   "cargo": "huevos",
+   "feria": true
+  },
+  {
+   "id": "sopa",
+   "name": "Sopaipillas con aterrizaje forzoso",
+   "frm": "Ilustre Municipalidad de Cerrillos",
+   "to": "Centro Nacional de Arte Contemporáneo de Los Cerrillos",
+   "cargo": "sopaipillas",
+   "rain": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi aviador",
+   "frm": "Metro Cerrillos",
+   "to": "Parque Bicentenario Cerrillos",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
+ "cfg": {
+  "comuna": "Cerrillos",
+  "alcalde": "Alcalde Johnny Gallitez",
+  "lema": "¡CERRILLOS: TIERRA DE AVIONES Y DE GALLITOS!",
+  "creditos": "Hoyos, obras y encerronas: prensa local (ver investigacion/comunas/cerrillos.json)",
+  "mayor": [
+   "¡Que manden refuerzos! ...para tapar este hoyo",
+   "Le gané el gallito a Santiago: ¡el Lolla es nuestro!",
+   "¿Alguien puede bajarle el volumen a la toma?",
+   "¡Pido militares hasta para el bingo!"
+  ],
+  "orgullo": [
+   "¡Cerrillos: el único aeropuerto con plaza!",
+   "Aquí aterrizaron los aviones... y el Lolla",
+   "Si Santiago tiene Lolla, nosotros tenemos MÁS Lolla",
+   "Cerrillos: el gallito más gallito de Chile",
+   "Próxima obra: paso bajo nivel hasta la Luna",
+   "¡Refuerzos para todos, vecinos!"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la Plaza de Armas!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "prop": "🐓",
+  "story": {
+   "feria": "El alcalde le ganó el gallito a Santiago y el Lolla es suyo: ahora quiere huevos de la Feria Modelo Aeropuerto para el backstage del Parque Bicentenario. Esquiva puestos, carros y hoyos: ¡se quiebran!",
+   "sopa": "Llueve sobre el ex aeródromo y el alcalde pidió refuerzos... de sopaipillas. Llévalas crocantes desde la Muni al Centro de Arte Contemporáneo. Ojo con los charcos.",
+   "noche": "De noche, un michi se subió a la Línea 6 creyéndose piloto. Llévalo del Metro Cerrillos al Parque Bicentenario. A mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "feria": "🥚 ¡Huevos sanos para el Lolla! «¡Gallito ganado!»",
+   "sopa": "🟠 ¡Sopaipillas crocantes con aterrizaje perfecto!",
+   "noche": "😼 ¡Michi aterrizado y General sin medallas!"
+  }
+ }
+}

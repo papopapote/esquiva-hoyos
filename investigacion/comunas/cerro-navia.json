@@ -1,0 +1,131 @@
+{
+ "comuna": "Cerro Navia",
+ "consultado": "2026-12-03",
+ "alcalde": {
+  "nombre_real": "Mauro Tamayo",
+  "partido": "no verificado",
+  "periodo": "2024-2028",
+  "fuente": "https://redgol.cl/tendencias/elecciones-todos-los-alcaldes-electos-en-la-region-metropolitana",
+  "anecdotas_divertidas": [
+   {
+    "hecho": "Discusión en vivo con Julio César Rodríguez por una polémica de estacionamientos en el Hospital Félix Bulnes.",
+    "url": "https://www.chilevision.cl/noticias/julio-cesar-rodriguez-protagoniza-fuerte-discusion-en-vivo-con-alcalde-de-cerro-navia/",
+    "fecha": "sin fecha visible"
+   },
+   {
+    "hecho": "El municipio felicitó en Instagram al Partido Comunista de Vietnam y recibió críticas de vecinos; el municipio dijo que era un saludo protocolar.",
+    "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/01/27/inaceptable-municipio-de-cerro-navia-recibe-criticas-de-vecinos-por-felicitaciones-al-pc-de-vietnam.shtml",
+    "fecha": "2026-01-27"
+   }
+  ],
+  "rasgo_comico": "Alcalde que se pelea en vivo por un estacionamiento del hospital y manda saludos protocolares a Vietnam por Instagram.",
+  "rasgos_publicos": "1) Pelea pública con la Subsecretaría de Seguridad por homicidios (24horas, 2025). 2) Compartió video de un narco velorio para pedir apoyo al Gobierno (The Clinic 09-06-2026 https://www.theclinic.cl/2026/06/09/cerro-navia-emplaza-al-gobierno-por-problemas-de-seguridad-y-aumento-de-homicidios-tras-narco-velorio-que-incluyo-rafaga-de-disparos-hasta-con-una-metralleta/). 3) Contraloría audita viajes a Dubái/Vietnam (CNN Chile https://www.cnnchile.com/pais/contraloria-auditara-a-municipalidad-de-cerro-navia-tras-controversia-por-viaje-del-alcalde-y-jefa-de-gabinete-a-dubai/). [Usar solo lo del estacionamiento/Vietnam para la parodia]"
+ },
+ "hoyos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. Chao Baches no lista Cerro Navia.",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "obras_y_cierres": [
+  {
+   "lugar": "Costanera Sur, Tramo 2 Etapa 2 (Cerro Navia-Quinta Normal)",
+   "cruce": [
+    "Costanera Sur"
+   ],
+   "detalle": "Obra vial en ejecución, 88% de avance, 7 km (cuenta pública Minvu/Serviu 2026).",
+   "fuente": "Serviu RM, cuenta pública jul-2026",
+   "url": "https://serviumetropolitana.minvu.gob.cl/wp-content/uploads/2026/07/PPT-CUENTA-PUBLICA-2026-.pptx.pdf"
+  },
+  {
+   "lugar": "Subestación Metro Cerro Navia (futuras L7 y L9)",
+   "cruce": [],
+   "detalle": "Obras eléctricas comenzarían en noviembre de 2026.",
+   "fuente": "Emol, 17-11-2026",
+   "url": "https://www.emol.com/noticias/Nacional/2026/11/17/1217323/metro-avance-obras-futuras-lineas.html"
+  }
+ ],
+ "anegamientos": [
+  {
+   "lugar": "Costanera Sur con Huelén",
+   "cruce": [
+    "Costanera Sur",
+    "Huelén"
+   ],
+   "detalle": "Punto crítico Minvu por anegamiento.",
+   "fuente": "CNN Chile, jul-2026",
+   "url": "https://www.cnnchile.com/pais/los-22-puntos-criticos-que-resguarda-el-minvu-por-el-temporal-que-afectara-a-la-region-metropolitana-hay-riesgo-de-inundaciones-en-calles/"
+  }
+ ],
+ "robos_de_vehiculos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. Ranking Fiscalía no destaca Cerro Navia.",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "trafico": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Hospital Félix Bulnes",
+   "categoria": "hospital",
+   "direccion": "",
+   "por_que": "Lugar de la polémica de estacionamientos con JC Rodríguez (fuente chilevision)."
+  },
+  {
+   "nombre": "Costanera Sur",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Obra vial en ejecución 2026."
+  },
+  {
+   "nombre": "Parque Las Violetas",
+   "categoria": "parque",
+   "direccion": "",
+   "por_que": "Ciclovía aprobada ene-2026 (Diario Oficial/Seremi Minvu)."
+  },
+  {
+   "nombre": "Av. José Joaquín Pérez",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Eje principal de la comuna [SIN VERIFICAR]."
+  },
+  {
+   "nombre": "Av. Huelén",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Cruce anegable con Costanera Sur."
+  },
+  {
+   "nombre": "Feria libre de Cerro Navia",
+   "categoria": "feria",
+   "direccion": "",
+   "por_que": "Feria típica de la comuna [SIN VERIFICAR]."
+  },
+  {
+   "nombre": "Av. Mapocho",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Eje junto al río [SIN VERIFICAR]."
+  }
+ ],
+ "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+ "ideas_mision": [
+  "[IDEA] Llevar un queque de feria al Hospital Félix Bulnes sin perder el estacionamiento",
+  "[IDEA] Cruzar la Costanera Sur con lluvia (anegamiento en Huelén) con las sopaipillas secas",
+  "[IDEA] Entregar la carta de saludo al alcalde antes de que salga a Vietnam"
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "comuna": "Padre Hurtado",
+ "consultado": "2026-12-03",
+ "alcalde": {
+  "nombre_real": "Felipe Muñoz Heredia",
+  "partido": "Partido Socialista (PS), candidatura 'Contigo Chile Mejor' 2024 (fuente secundaria: resumen basado en Wikipedia/Redgol; no leí el Servel)",
+  "periodo": "2024-2028 (reelecto)",
+  "fuente": "https://en.wikipedia.org/wiki/Padre_Hurtado",
+  "rasgos_publicos": "1) Dice 'tengo el ADN de Padre Hurtado corriendo por mis venas' (El Dínamo, 31-3-2021: https://www.eldinamo.cl/politica/2021/03/31/felipe-munoz-heredia-tengo-el-adn-de-padre-hurtado-corriendo-por-mis-venas/). 2) Estilo directo y en redes (X) con signos de exclamación: 'Estamos cansados!! ... Queremos paz y vivir tranquilos'; pidió usar las FF.AA. (T13, 14-3-2024: https://www.t13.cl/noticia/nacional/alcalde-padre-hurtado-critica-desalojo-tomas-envia-mensaje-boric-error-14-3-2024). 3) Seguridad y mano dura; en 2023 pidió una 'emergencia comunal' (T13, 6-12-2023: https://www.t13.cl/noticia/nacional/alcalde-padre-hurtado-e-idea-emergencia-comunal-municipios-no-tenemos-6-12-2023). 4) Firmó, con otros siete alcaldes, la carta contra la postergación del tramo soterrado del Tren Santiago-Melipilla (Emol, 27-9-2026: https://www.emol.com/noticias/Nacional/2026/09/27/1212535/tren-santiago-melipilla-efe-carta.html). 5) Reclamó transporte público para la comuna por el gasto de hasta $150.000 por familia (El Desconcierto, 9-6-2023: https://eldesconcierto.cl/2023/06/09/comuna-de-padre-hurtado-pide-extender-transporte-publico-alegan-gasto-de-hasta-150-mil-por-familia). NOTA: no confundir con Felipe Muñoz Vallejos, alcalde de Estación Central; Emol/T13 mezclan ambos.",
+  "anecdotas_divertidas": [
+   {
+    "hecho": "Dice tener 'el ADN de Padre Hurtado corriendo por mis venas'; según El Dínamo, desde niño ayudó a crear la biblioteca parroquial y la primera radio del sector (nota no leída completa; dato del extracto de búsqueda).",
+    "url": "https://www.eldinamo.cl/politica/2021/03/31/felipe-munoz-heredia-tengo-el-adn-de-padre-hurtado-corriendo-por-mis-venas/",
+    "fecha": "2021-03-31"
+   },
+   {
+    "hecho": "Mensajes en X con muchos signos de exclamación ('Estamos cansados!! ... Queremos paz y vivir tranquilos').",
+    "url": "https://www.t13.cl/noticia/nacional/alcalde-padre-hurtado-critica-desalojo-tomas-envia-mensaje-boric-error-14-3-2024",
+    "fecha": "2024-03-14"
+   },
+   {
+    "hecho": "No encontré baile viral, disfraz ni meme en prensa (1 búsqueda extra).",
+    "url": "no encontrado",
+    "fecha": "2026-12-03"
+   }
+  ],
+  "rasgo_comico": "[SUPUESTO, basado en sus frases] Alcalde con 'ADN de Padre Hurtado' que todo lo anuncia en X con tres signos de exclamación!!! y además reclama que el tren todavía no llega."
+ },
+ "hoyos": [
+  {
+   "lugar": "Pedro Aguirre Cerda con Lago Llanquihue",
+   "cruce": [
+    "Pedro Aguirre Cerda",
+    "Lago Llanquihue"
+   ],
+   "detalle": "Fatiga del material y baches.",
+   "fuente": "Semanario Local, 20-8-2025",
+   "url": "https://www.semanariolocal.cl/?p=30667"
+  },
+  {
+   "lugar": "Pedro Aguirre Cerda en el Puente O'Higgins",
+   "cruce": [
+    "Pedro Aguirre Cerda",
+    "Puente O'Higgins"
+   ],
+   "detalle": "Baches y paso de cebra desgastado sin repintar.",
+   "fuente": "Semanario Local, 20-8-2025",
+   "url": "https://www.semanariolocal.cl/?p=30667"
+  },
+  {
+   "lugar": "Avenida Padre Alberto Hurtado (reductor de velocidad roto)",
+   "cruce": [
+    "Av. Padre Alberto Hurtado"
+   ],
+   "detalle": "Lomo de toro muy quebrado: pasa un solo vehículo a la vez; vecinos dicen que es el único acceso y salida de la comuna.",
+   "fuente": "Semanario Local, 20-8-2025",
+   "url": "https://www.semanariolocal.cl/?p=30667"
+  },
+  {
+   "lugar": "U-500 a la altura de la Cancha Techada",
+   "cruce": [
+    "U-500"
+   ],
+   "detalle": "Baches.",
+   "fuente": "Semanario Local, 20-8-2025",
+   "url": "https://www.semanariolocal.cl/?p=30667"
+  },
+  {
+   "lugar": "Arturo Prat, cerca del hospital",
+   "cruce": [
+    "Arturo Prat"
+   ],
+   "detalle": "Grietas y pavimento desnivelado.",
+   "fuente": "Semanario Local, 20-8-2025",
+   "url": "https://www.semanariolocal.cl/?p=30667"
+  }
+ ],
+ "obras_y_cierres": [
+  {
+   "lugar": "Obras del Tren Santiago-Melipilla en Padre Hurtado",
+   "cruce": [
+    "Línea férrea / Padre Hurtado"
+   ],
+   "detalle": "Proyecto con 30% de avance (1-9-2026). EFE postergó el tramo soterrado Lo Errázuriz-Alameda (T13, 18-9-2026); las obras en marcha siguen. Calles cortadas en Padre Hurtado: no encontrado.",
+   "fuente": "The Clinic, 1-9-2026",
+   "url": "https://www.theclinic.cl/2026/09/01/de-casi-dos-horas-a-64-minutos-el-tren-a-melipilla-que-acercara-a-siete-comunas-a-santiago-ya-alcanza-30-de-avance/"
+  },
+  {
+   "lugar": "Ruta 78 (Santiago-San Antonio), terceras pistas",
+   "cruce": [
+    "Ruta 78"
+   ],
+   "detalle": "MOP estima inicio de obras en el 2.º semestre de 2026 y puesta en servicio completa en el 1.er semestre de 2029 (ampliación a terceras pistas Talagante-Melipilla y enlaces).",
+   "fuente": "MOP, informe mayo 2026",
+   "url": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/07/Informe-Ejecutivo_Ruta78_stgosanantonio-mayo2026.pdf"
+  },
+  {
+   "lugar": "Conexión Vial Ruta 78 hasta Ruta 68",
+   "cruce": [
+    "Ruta 78",
+    "Ruta 68"
+   ],
+   "detalle": "Seguimiento mensual MOP hasta junio 2026; menciona Callejón Los Perros y La Farfana (en Maipú). Cierres no indicados.",
+   "fuente": "MOP, junio 2026",
+   "url": "https://concesiones.mop.gob.cl/uploads/sites/4/2026/08/Informe-Ejecutivo_Conexion-Vial-Ruta-78-hasta-Ruta-68-junio2026.pdf"
+  },
+  {
+   "lugar": "Desvíos vigentes 2026 en calles de Padre Hurtado",
+   "cruce": [],
+   "detalle": "no encontrado (los desvíos de Red Movilidad de jul-2026 por el tren son en Maipú, Eje Ferrocarril/Esquina Blanca).",
+   "fuente": "Encancha, 24-7-2026",
+   "url": "https://www.encancha.cl/enlahora/movilidad/2026/07/24/red-movilidad-anuncio-desvios-que-duraran-hasta-seis-meses-por-obras-estos-son-los-recorridos-afectados/"
+  }
+ ],
+ "anegamientos": [
+  {
+   "lugar": "Socavón e inundación por muro del tren en un pasaje de Padre Hurtado",
+   "cruce": [
+    "calle exacta no indicada"
+   ],
+   "detalle": "Temporal del sábado 31-1-2026: se hundió el baño de la casa de una adulta mayor y otras casas se inundaron (agua a la cintura); vecinos culpan a la empresa del tren por tapar una acequia con un muro perimetral.",
+   "fuente": "Teletrece, 2-2-2026",
+   "url": "https://www.13.cl/programas/tu-dia/momentos/socavon-destruye-casa-de-adulta-mayor-en-padre-hurtado-acusan-a-empresa"
+  },
+  {
+   "lugar": "Veredas de La Paz y Av. Padre Alberto Hurtado",
+   "cruce": [
+    "La Paz",
+    "Av. Padre Alberto Hurtado"
+   ],
+   "detalle": "En días de lluvia las veredas se anegan y se vuelven barro.",
+   "fuente": "Semanario Local, 20-8-2025",
+   "url": "https://www.semanariolocal.cl/?p=30667"
+  }
+ ],
+ "robos_de_vehiculos": [
+  {
+   "lugar": "Persecución desde Padre Hurtado tras asalto a botillería",
+   "cruce": [
+    "calle exacta no indicada",
+    "Maipú"
+   ],
+   "detalle": "Sept-2026: cinco armados asaltaron una botillería (caja fuerte de ~$10 millones) y en la huida quitaron su auto a una familia; detenidos en Maipú. Nota fechada 3-9-2026 (fecha del hecho no indicada).",
+   "fuente": "24horas, 3-9-2026",
+   "url": "https://www.24horas.cl/actualidad/nacional/detienen-cinco-delincuentes-asalto-botilleria-y-robo-de-auto-padre-hurtado"
+  },
+  {
+   "lugar": "Detective PDI de franco baleado al frustrar un robo",
+   "cruce": [
+    "no indicado"
+   ],
+   "detalle": "Jul-2026: ocupantes de un vehículo aceleraron para atropellarlo al huir (datos de extracto; nota no leída completa).",
+   "fuente": "Emol, 15-7-2026",
+   "url": "https://www.emol.com/noticias/Nacional/2026/07/15/1205806/pdi-baleado-asalto-padre-hurtado.html"
+  }
+ ],
+ "trafico": [
+  {
+   "lugar": "Ruta 78 km 21,3 (Padre Hurtado, hacia la costa)",
+   "cruce": [
+    "Ruta 78 km 21,3"
+   ],
+   "detalle": "Accidente de camión con fuerte congestión (nov-2025 según URL).",
+   "fuente": "Meganoticias, 27-11-2025",
+   "url": "https://www.meganoticias.cl/nacional/507094-taco-ruta-78-accidente-camion-que-paso-27-11-2025.html"
+  },
+  {
+   "lugar": "Ruta 78 km 18 (sentido Santiago)",
+   "cruce": [
+    "Ruta 78 km 18"
+   ],
+   "detalle": "19-3-2026: camión incendiado obligó a suspender el tránsito.",
+   "fuente": "BioBio, 19-3-2026",
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/03/19/video-camion-se-incendia-en-ruta-78-y-provoca-suspension-del-transito.shtml"
+  },
+  {
+   "lugar": "Avenida Padre Alberto Hurtado (único acceso y salida)",
+   "cruce": [
+    "Av. Padre Alberto Hurtado"
+   ],
+   "detalle": "Según vecinos, es la única entrada y salida; el lomo de toro roto reduce a un vehículo por vez.",
+   "fuente": "Semanario Local, 20-8-2025",
+   "url": "https://www.semanariolocal.cl/?p=30667"
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Lechería Santa Cruz",
+   "categoria": "comida",
+   "direccion": "no encontrado",
+   "por_que": "Activa desde 1902; atractivo más citado. https://es.hispanopedia.com/wiki/Padre_Hurtado_(comuna)"
+  },
+  {
+   "nombre": "Parque Las Carboneras",
+   "categoria": "parque",
+   "direccion": "no encontrado",
+   "por_que": "Inaugurado en 2021. https://es.hispanopedia.com/wiki/Padre_Hurtado_(comuna)"
+  },
+  {
+   "nombre": "Estación Las Carboneras",
+   "categoria": "icono",
+   "direccion": "no encontrado",
+   "por_que": "Sitio patrimonial. https://es.hispanopedia.com/wiki/Padre_Hurtado_(comuna)"
+  },
+  {
+   "nombre": "Estación Padre Hurtado (tren)",
+   "categoria": "icono",
+   "direccion": "no encontrado",
+   "por_que": "Estación de la línea férrea, ligada al Tren Santiago-Melipilla. https://es.hispanopedia.com/wiki/Padre_Hurtado_(comuna)"
+  },
+  {
+   "nombre": "Casa Kaplan y piscina municipal",
+   "categoria": "icono",
+   "direccion": "no encontrado",
+   "por_que": "Sitio patrimonial con piscina municipal. https://es.hispanopedia.com/wiki/Padre_Hurtado_(comuna)"
+  },
+  {
+   "nombre": "Casona Marruecos de Santa Cruz",
+   "categoria": "icono",
+   "direccion": "no encontrado",
+   "por_que": "Sitio patrimonial. https://es.hispanopedia.com/wiki/Padre_Hurtado_(comuna)"
+  },
+  {
+   "nombre": "Cuesta Barriga",
+   "categoria": "parque",
+   "direccion": "Ruta que une Padre Hurtado con Curacaví",
+   "por_que": "Mirador natural sobre la comuna. https://es.hispanopedia.com/wiki/Padre_Hurtado_(comuna)"
+  },
+  {
+   "nombre": "Plaza El Manzano",
+   "categoria": "plaza",
+   "direccion": "Av. Primera Transversal",
+   "por_que": "Plaza de la comuna. https://es.hispanopedia.com/wiki/Padre_Hurtado_(comuna)"
+  },
+  {
+   "nombre": "Plaza de Armas de Padre Hurtado",
+   "categoria": "plaza",
+   "direccion": "no encontrado",
+   "por_que": "Plaza central. https://es.hispanopedia.com/wiki/Padre_Hurtado_(comuna)"
+  },
+  {
+   "nombre": "Plaza Esmeralda (Santa Rosa de Chena)",
+   "categoria": "plaza",
+   "direccion": "no encontrado",
+   "por_que": "Plaza del sector Santa Rosa de Chena. https://es.hispanopedia.com/wiki/Padre_Hurtado_(comuna)"
+  },
+  {
+   "nombre": "Centro de Espiritualidad Loyola",
+   "categoria": "icono",
+   "direccion": "no encontrado",
+   "por_que": "En la comuna. https://es.hispanopedia.com/wiki/Padre_Hurtado_(comuna)"
+  },
+  {
+   "nombre": "Avenida Padre Alberto Hurtado",
+   "categoria": "icono",
+   "direccion": "Av. Padre Alberto Hurtado",
+   "por_que": "Único acceso y salida según vecinos. https://www.semanariolocal.cl/?p=30667"
+  },
+  {
+   "nombre": "Puente O'Higgins (Pedro Aguirre Cerda)",
+   "categoria": "icono",
+   "direccion": "Pedro Aguirre Cerda",
+   "por_que": "Punto de baches y cebra gastada. https://www.semanariolocal.cl/?p=30667"
+  },
+  {
+   "nombre": "Metro, mall, estadio, hospital",
+   "categoria": "metro",
+   "direccion": "no encontrado",
+   "por_que": "No hay Metro en la comuna (SIN VERIFICAR); mall/estadio/hospital no encontrados con fuente."
+  }
+ ],
+ "ideas_mision": [
+  "[SUPUESTO, de juego] Llevar leche fresca de la Lechería Santa Cruz hasta la Plaza de Armas sin romperla en el lomo de toro de Av. Padre Alberto Hurtado.",
+  "[SUPUESTO] Salir de la comuna por su único acceso con un lomo de toro quebrado y fila de autos.",
+  "[SUPUESTO] Cruzar Pedro Aguirre Cerda en el Puente O'Higgins esquivando baches con una caja fuerte de botillería.",
+  "[SUPUESTO] Llevar al alcalde un mensaje en X con muchos signos de exclamación hasta la municipalidad antes de que pase el tren.",
+  "[SUPUESTO] Salvar la casa de la abuelita del socavón: llevar sacos de arena al pasaje inundado."
+ ]
+}

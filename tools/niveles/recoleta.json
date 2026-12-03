@@ -1,0 +1,31 @@
+{
+ "levels": [],
+ "cfg": {
+  "comuna": "Recoleta",
+  "alcalde": "Alcalde Farmacius Popular",
+  "prop": "💊",
+  "lema": "¡RECOLETA: TODO ES POPULAR!",
+  "mayor": [
+   "Bacheo popular, vecinos",
+   "Este hoyo ahora es parte del proyecto",
+   "Farmacia popular, óptica popular, ¡hoyo popular!",
+   "Lo planificamos colectivamente"
+  ],
+  "orgullo": [
+   "¡Recoleta: popular hasta en el pavimento!",
+   "Si es popular, es de Recoleta",
+   "La Vega, Patronato y un alcalde popular",
+   "Aquí hasta los semáforos son populares",
+   "Próximo: bacheo popular a domicilio"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+ }
+}

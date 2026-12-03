@@ -1,0 +1,31 @@
+{
+ "levels": [],
+ "cfg": {
+  "comuna": "Independencia",
+  "alcalde": "Alcalde Iglesias-Multón",
+  "prop": "🧾",
+  "lema": "¡INDEPENDENCIA: AQUÍ LA FIESTA TERMINA A LAS 12!",
+  "mayor": [
+   "¡Toc toc! Fiscalización de ruidos molestos",
+   "Este hoyo hace mucho ruido: ¡multa!",
+   "Rompa la multa si quiere, tengo más",
+   "Son las 3 AM, ¿sabe dónde está su parlante?"
+  ],
+  "orgullo": [
+   "¡Independencia: comuna tranquila (por ley)!",
+   "Aquí la música se escucha bajito",
+   "Multa que se rompe, multa que se repone",
+   "La Vega abre temprano, las fiestas cierran temprano",
+   "¡Independientes, pero sin ruido!"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+ }
+}

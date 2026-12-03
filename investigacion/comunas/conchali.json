@@ -1,0 +1,115 @@
+{
+ "comuna": "Conchalí",
+ "consultado": "2026-12-03",
+ "alcalde": {
+  "nombre_real": "René de la Vega",
+  "partido": "no verificado (2021: PPD? SIN VERIFICAR)",
+  "periodo": "2024-2028",
+  "fuente": "https://www.pauta.cl/dato-en-pauta/2024/10/27/resultados-de-las-elecciones-2024-de-alcalde-por-conchali.html",
+  "anecdotas_divertidas": [
+   {
+    "hecho": "Dijo: 'Si yo no me hubiera dedicado a la música, hoy día no sería alcalde de Conchalí'; en 2021 ganó por solo 122 votos.",
+    "url": "https://www.df.cl/economia-y-politica/actualidad/rene-de-la-vega-por-triunfo-en-conchali-si-yo-no-me-hubiera-dedicado-a",
+    "fecha": "2021"
+   }
+  ],
+  "rasgo_comico": "Alcalde-músico que gobierna como si fuera un show: cada misión empieza con un número musical.",
+  "rasgos_publicos": "1) Pasado en la música/entretención (DF 2021). 2) Respondió por un socavón en una multicancha (El Dínamo 27-01-2025 https://www.eldinamo.cl/pais/2025/01/27/fotos-y-video-ante-reclamos-de-vecinos-la-respuesta-del-alcalde-de-conchali-y-como-se-tiene-que-proceder-por-socavon-en-multicancha/)."
+ },
+ "hoyos": [
+  {
+   "lugar": "Multicancha de Conchalí (socavón)",
+   "cruce": [],
+   "detalle": "Socavón en multicancha; vecinos reclamaron (2025). Calle exacta no encontrada.",
+   "fuente": "El Dínamo, 27-01-2025",
+   "url": "https://www.eldinamo.cl/pais/2025/01/27/fotos-y-video-ante-reclamos-de-vecinos-la-respuesta-del-alcalde-de-conchali-y-como-se-tiene-que-proceder-por-socavon-en-multicancha/"
+  },
+  {
+   "lugar": "Conchalí (calles por definir)",
+   "cruce": [],
+   "detalle": "Segunda etapa Chao Baches (Meganoticias y T13 coinciden en Conchalí), sin calles.",
+   "fuente": "Meganoticias, 29-10-2026",
+   "url": "https://www.meganoticias.cl/nacional/535075-plan-chao-baches-ministerio-de-vivienda-y-urbanismo-ivan-poduje-5-comunas-que-tendran-prioridad-29-10-2026.html"
+  }
+ ],
+ "obras_y_cierres": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "anegamientos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró anegamientos con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "robos_de_vehiculos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "trafico": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Metro Conchalí (L3)",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "Estación [SIN VERIFICAR]."
+  },
+  {
+   "nombre": "Metro Vivaceta (L3)",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Metro Dorsal (L2)",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Av. Independencia",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Eje limítrofe [SIN VERIFICAR]."
+  },
+  {
+   "nombre": "Av. Dorsal",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Av. Guanaco",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  }
+ ],
+ "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+ "ideas_mision": [
+  "[IDEA] Llevar una guitarra al alcalde-músico a tiempo para el show",
+  "[IDEA] Rellenar el socavón de la multicancha con empanadas",
+  "[IDEA] Cruzar Independencia al ritmo de la cumbia sin perder el churrasco"
+ ]
+}

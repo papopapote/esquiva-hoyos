@@ -1,0 +1,31 @@
+{
+ "levels": [],
+ "cfg": {
+  "comuna": "La Cisterna",
+  "alcalde": "Alcalde Olmos-Sopaipa",
+  "prop": "🟠",
+  "lema": "¡LA CISTERNA: TIERRA DE SOPAIPILLAS LIBRES!",
+  "mayor": [
+   "¡Nadie decomisa un carro de sopaipillas aquí!",
+   "Una sopaipilla por hoyo tapado",
+   "Con pebre o con mostaza, pero libre",
+   "El carrito de sopaipillas es patrimonio"
+  ],
+  "orgullo": [
+   "¡La Cisterna: la capital de la sopaipilla!",
+   "Aquí el carrito tiene fuero",
+   "Gran Avenida y sopaipilla calientita",
+   "Sopaipilla libre, vecino feliz",
+   "La Cisterna: frita y orgullosa"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+ }
+}

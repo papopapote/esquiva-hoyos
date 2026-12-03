@@ -1,0 +1,31 @@
+{
+ "levels": [],
+ "cfg": {
+  "comuna": "La Florida",
+  "alcalde": "Alcalde Reyes Backstreet",
+  "prop": "🕺",
+  "lema": "¡LA FLORIDA: CUECA Y BACKSTREET BOYS!",
+  "mayor": [
+   "Tell me whyyyy... ¡hay un hoyo aquí!",
+   "Pie de cueca antes de bachear",
+   "¡I want it that way! (el pavimento)",
+   "Cien cuecas por cien hoyos"
+  ],
+  "orgullo": [
+   "¡La Florida: la comuna que más baila!",
+   "Vicuña Mackenna al ritmo de la cueca",
+   "Somos los Backstreet Boys municipales",
+   "Mall, metro y zapateo",
+   "¡Everybody, rock your body!"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+ }
+}

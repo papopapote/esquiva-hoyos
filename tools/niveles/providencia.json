@@ -1,0 +1,31 @@
+{
+ "levels": [],
+ "cfg": {
+  "comuna": "Providencia",
+  "alcalde": "Alcalde Bellolio-Pincho",
+  "prop": "🍢",
+  "lema": "¡PROVIDENCIA: CAPITAL DEL ANTICUCHO!",
+  "mayor": [
+   "Este anticucho tiene nota 6,5",
+   "Al hoyo le falta sal",
+   "Jurado oficial de la Batalla del Anticucho",
+   "Un pincho más y firmo el decreto"
+  ],
+  "orgullo": [
+   "¡Providencia: la comuna mejor evaluada (por mí)!",
+   "Aquí todo pasa por el jurado",
+   "Costanera, Providencia y un buen pincho",
+   "El anticucho perfecto existe",
+   "Nota 7 al que no pise el hoyo"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+ }
+}

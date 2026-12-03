@@ -1,0 +1,31 @@
+{
+ "levels": [],
+ "cfg": {
+  "comuna": "Peñalolén",
+  "alcalde": "Alcalde Concha-123",
+  "prop": "🗳️",
+  "lema": "¡PEÑALOLÉN: CADA VOTO CUENTA (123 VECES)!",
+  "mayor": [
+   "Ganamos por 123 votos... déjenme contarlos de nuevo",
+   "Este hoyo se decide por un voto",
+   "¿Recuento? ¡Recuento!",
+   "Uno, dos, tres... ciento veintitrés"
+  ],
+  "orgullo": [
+   "¡Peñalolén: la democracia más ajustada!",
+   "Aquí cada vecino vale oro",
+   "Del cerro a la cordillera, voto a voto",
+   "Peñalolén: comuna de recuentos",
+   "Gracias a los 123, ¡ustedes saben quiénes son!"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+ }
+}

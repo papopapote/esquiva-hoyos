@@ -1,0 +1,118 @@
+{
+ "comuna": "San Joaquín",
+ "consultado": "2026-12-03",
+ "alcalde": {
+  "nombre_real": "Cristóbal Labra",
+  "partido": "Ind. (según buscador)",
+  "periodo": "2024-2028",
+  "fuente": "https://www.t13.cl/noticia/nacional/estado-intervenga-fuerza-desesperado-llamado-alcalde-san-joaquin-droga-zombie-5-11-2026",
+  "anecdotas_divertidas": [
+   {
+    "hecho": "[SUPUESTO] Sin anécdota divertida (3 búsquedas). Dato público: la municipalidad lo muestra en ferias, cumpleaños y shows de magia y circo en el Parque La Castrina.",
+    "url": "https://www.tiktok.com/@munisanjoaquin",
+    "fecha": "sin fecha visible"
+   }
+  ],
+  "rasgo_comico": "[SUPUESTO] Alcalde de feria y circo: inaugura todo con show de magia.",
+  "rasgos_publicos": "1) Alarma por 'droga zombie' en Santa Rosa (T13 05-11-2026). 2) Pelea por nombre del estadio. 3) Querella contra concejal PS por correos falsos."
+ },
+ "hoyos": [
+  {
+   "lugar": "Comercio entre Las Industrias y Padre Mariano",
+   "cruce": [
+    "Comercio",
+    "Las Industrias",
+    "Padre Mariano"
+   ],
+   "detalle": "Primera etapa Chao Baches.",
+   "fuente": "Meganoticias, 29-10-2026",
+   "url": "https://www.meganoticias.cl/nacional/535075-plan-chao-baches-ministerio-de-vivienda-y-urbanismo-ivan-poduje-5-comunas-que-tendran-prioridad-29-10-2026.html"
+  }
+ ],
+ "obras_y_cierres": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "anegamientos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró anegamientos con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "robos_de_vehiculos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "trafico": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Estadio de San Joaquín",
+   "categoria": "estadio",
+   "direccion": "",
+   "por_que": "Disputa por el nombre."
+  },
+  {
+   "nombre": "Av. Santa Rosa",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Av. Departamental",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Metro Franklin / Rondizzoni (límite)",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Mall Plaza Vespucio (límite)",
+   "categoria": "mall",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Barrio Franklin",
+   "categoria": "feria",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Cementerio Parque del Recuerdo (límite)",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  }
+ ],
+ "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+ "ideas_mision": [
+  "[IDEA] Llevar un balón al estadio sin nombre",
+  "[IDEA] Pasar por Santa Rosa a las 17:00 con las sopaipillas",
+  "[IDEA] Evitar el mal paso en calle Comercio con un chancho de Franklin"
+ ]
+}

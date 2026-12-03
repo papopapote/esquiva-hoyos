@@ -1,0 +1,120 @@
+{
+ "comuna": "Quilicura",
+ "consultado": "2026-12-03",
+ "alcalde": {
+  "nombre_real": "Paulina Bobadilla",
+  "partido": "Ind.-FA (según Emol, sep-2026)",
+  "periodo": "2024-2028",
+  "fuente": "https://redgol.cl/tendencias/elecciones-todos-los-alcaldes-electos-en-la-region-metropolitana",
+  "anecdotas_divertidas": [
+   {
+    "hecho": "Tras viralizarse un video de intento de encerrona en la autopista, emplazó al entonces presidente electo Kast a cumplir sus promesas de seguridad para Quilicura.",
+    "url": "https://eldesconcierto.cl/2026/02/10/no-podemos-hacer-falsas-promesas-alcaldesa-de-quilicura-exigira-a-kast-prioridad-para-comuna-tras-video-de-encerrona",
+    "fecha": "2026-02-10"
+   }
+  ],
+  "rasgo_comico": "Alcaldesa que sale en cada video viral de encerrona reclamándole al Presidente con la autopista al fondo [SUPUESTO sobre el tono].",
+  "rasgos_publicos": "1) Pide prioridad de seguridad para Quilicura (El Desconcierto). 2) Denunció amenazas tras incidentes en un velorio (Emol 16-09-2026 https://www.emol.com/noticias/Nacional/2026/09/16/1211621/alcaldesa-quilicura-amenazas-funeral-riesgo.html)."
+ },
+ "hoyos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "obras_y_cierres": [
+  {
+   "lugar": "Túnel Lo Ruiz / Nudo Quilicura",
+   "cruce": [
+    "Lo Ruiz",
+    "Américo Vespucio"
+   ],
+   "detalle": "Obra en curso (20% jul-2026).",
+   "fuente": "g5noticias, 29-07-2026",
+   "url": "https://g5noticias.cl/2026/07/29/a-un-ano-de-su-inicio-de-obras-tunel-lo-ruiz-alcanza-20-de-avance-y-sella-acuerdo-clave-con-proveedores-de-tecnologia-y-gestion-de-transito/"
+  }
+ ],
+ "anegamientos": [
+  {
+   "lugar": "Los Benedictinos con Jesús Obrero",
+   "cruce": [
+    "Los Benedictinos",
+    "Jesús Obrero"
+   ],
+   "detalle": "Punto crítico Minvu.",
+   "fuente": "CNN Chile, jul-2026",
+   "url": "https://www.cnnchile.com/pais/los-22-puntos-criticos-que-resguarda-el-minvu-por-el-temporal-que-afectara-a-la-region-metropolitana-hay-riesgo-de-inundaciones-en-calles/"
+  },
+  {
+   "lugar": "Caletera Américo Vespucio hasta Lo Boza",
+   "cruce": [
+    "Américo Vespucio",
+    "Lo Boza"
+   ],
+   "detalle": "Corte de tránsito por desborde de alcantarillado con lluvias (17-07-2026).",
+   "fuente": "24horas, jul-2026",
+   "url": "https://www.24horas.cl/actualidad/nacional/alcantarillado-se-desbordo-en-quilicura-por-lluvias"
+  }
+ ],
+ "robos_de_vehiculos": [
+  {
+   "lugar": "Autopista Américo Vespucio, Quilicura",
+   "cruce": [
+    "Américo Vespucio"
+   ],
+   "detalle": "Video viral de intento de encerrona (feb-2026). Fiscalía: encerronas ocurren en tréboles de autopistas.",
+   "fuente": "El Desconcierto, 10-02-2026 / Meganoticias 01-09-2025",
+   "url": "https://eldesconcierto.cl/2026/02/10/no-podemos-hacer-falsas-promesas-alcaldesa-de-quilicura-exigira-a-kast-prioridad-para-comuna-tras-video-de-encerrona"
+  }
+ ],
+ "trafico": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Autopista Vespucio Norte",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Escena de encerronas virales."
+  },
+  {
+   "nombre": "Nudo Quilicura",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Cuello de botella (Túnel Lo Ruiz)."
+  },
+  {
+   "nombre": "Lo Boza",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Sector anegable."
+  },
+  {
+   "nombre": "Av. Lo Echevers",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Eje industrial [SIN VERIFICAR]."
+  },
+  {
+   "nombre": "Parque Lo Echevers",
+   "categoria": "parque",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  }
+ ],
+ "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+ "ideas_mision": [
+  "[IDEA] Escapar de una encerrona con una torta de cumpleaños intacta",
+  "[IDEA] Pasar el nudo Quilicura en hora punta con el pan amasado caliente",
+  "[IDEA] Llevar un paraguas a Lo Boza cuando rebase el alcantarillado"
+ ]
+}

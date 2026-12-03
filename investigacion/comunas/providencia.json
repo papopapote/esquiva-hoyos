@@ -1,0 +1,151 @@
+{
+ "comuna": "Providencia",
+ "consultado": "2026-12-03",
+ "alcalde": {
+  "nombre_real": "Jaime Bellolio",
+  "partido": "no verificado (delfín de Matthei según DF)",
+  "periodo": "2024-2028",
+  "fuente": "https://www.t13.cl/noticia/elecciones-2024/politica/jaime-bellolio-fue-electo-como-alcalde-providencia-27-10-2024",
+  "anecdotas_divertidas": [
+   {
+    "hecho": "Fue jurado de 'La Batalla del Anticucho' en las Fiestas Patrias 2026 de Providencia (fonda del Parque Inés de Suárez, clases de cueca).",
+    "url": "https://www.cnnchile.com/tendencias/fiestas-patrias-2026-quien-obtuvo-el-primer-lugar-en-la-batalla-del-anticucho-en-providencia-revisa-aqui-a-los-ganadores/",
+    "fecha": "2026-09"
+   }
+  ],
+  "rasgo_comico": "Alcalde juez de anticuchos: prueba y multa cada pincho que le pasan.",
+  "rasgos_publicos": "1) Campaña contra comercio ilegal con multa a compradores. 2) Rechazo a violencia en liceos emblemáticos (Emol 21-04-2026 https://www.emol.com/noticias/Nacional/2026/04/21/1197879/bellolio-estudiante-detenido-bengala-providencia.html). 3) Proyecto 18 obras en Av. Providencia por 130 años (Pauta 03-02-2025)."
+ },
+ "hoyos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "obras_y_cierres": [
+  {
+   "lugar": "Nudo Baquedano / Plaza Baquedano",
+   "cruce": [
+    "Plaza Baquedano",
+    "Av. Providencia"
+   ],
+   "detalle": "Obras y desvíos del Nudo Baquedano; teleférico Bicentenario y futuro del eje Baquedano.",
+   "fuente": "Transporte Informa / infraestructurapublica",
+   "url": "https://www.infraestructurapublica.cl/?p=98345"
+  },
+  {
+   "lugar": "Avenida Tobalaba (Providencia-Las Condes-Ñuñoa)",
+   "cruce": [
+    "Tobalaba"
+   ],
+   "detalle": "Repavimentación con desvíos de buses Red hasta febrero 2026 [comuna exacta SIN VERIFICAR].",
+   "fuente": "En Cancha, 15-10-2025",
+   "url": "https://www.encancha.cl/enlahora/movilidad/2025/10/15/anuncian-desvios-en-importante-avenida-de-la-region-metropolitana-estos-recorridos-de-red-se-veran-afectados-hasta-febrero/"
+  },
+  {
+   "lugar": "Costanera Center / Av. Andrés Bello",
+   "cruce": [],
+   "detalle": "Desvíos de micros por obras cercanas [fecha SIN VERIFICAR].",
+   "fuente": "CNN Chile",
+   "url": "https://www.cnnchile.com/servicios/desvios-recorridos-micros-obras-cercanias-costanera-center-revisa-cuales-son/"
+  }
+ ],
+ "anegamientos": [
+  {
+   "lugar": "Calles de Providencia por tormenta",
+   "cruce": [],
+   "detalle": "Tormenta del 14-10-2026 afectó Providencia y Las Condes (sin calles específicas).",
+   "fuente": "Emol, 14-10-2026",
+   "url": "https://www.emol.com/noticias/Nacional/2026/10/14/1214067/tormenta-santiago-providencia-las-condes.html"
+  }
+ ],
+ "robos_de_vehiculos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. Oriente ya no encabeza ranking de encerronas (Fiscalía, 2025).",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "trafico": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Plaza Baquedano (Plaza Italia)",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Nudo de obras y manifestaciones."
+  },
+  {
+   "nombre": "Costanera Center / Gran Torre",
+   "categoria": "mall",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Metro Los Leones",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Metro Tobalaba",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Parque Bustamante",
+   "categoria": "parque",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Barrio Italia",
+   "categoria": "comida",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Cerro San Cristóbal (Pío Nono)",
+   "categoria": "parque",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Teleférico Bicentenario",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Obra 2026"
+  },
+  {
+   "nombre": "Café Literario Parque Bustamante",
+   "categoria": "comida",
+   "direccion": "",
+   "por_que": "Reabierto tras seis años (CNN Chile)."
+  },
+  {
+   "nombre": "Av. Providencia",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Eje renovado con 18 obras."
+  }
+ ],
+ "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+ "ideas_mision": [
+  "[IDEA] Llevar un completo italiano de Barrio Italia a la Gran Torre sin comprarle a un ambulante",
+  "[IDEA] Cruzar Plaza Baquedano en obras con la bandera de la U",
+  "[IDEA] Subir el cerro con helados en la hora punta"
+ ]
+}

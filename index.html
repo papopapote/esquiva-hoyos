@@ -20,13 +20,22 @@
 <body>
 <div id="safe"></div>
 <canvas id="c"></canvas>
-<script src="data.js"></script>
+<script src="comunas.js"></script>
+<script>
+// Comuna elegida (?c=slug o la última jugada). Maipú usa data.js; el resto data/<slug>.js
+(function(){ var q = new URLSearchParams(location.search).get('c'), last = null; try { last = JSON.parse(localStorage.getItem('eh2_comuna')); } catch(e){}
+  var ok = function(c){ return c && window.COMUNAS.some(function(x){ return x.s === c && x.ok; }); };
+  var c = ok(q) ? q : ok(last) ? last : 'maipu'; window.COMUNA = c;
+  try { localStorage.setItem('eh2_comuna', JSON.stringify(c)); } catch(e){}
+  document.write('<script src="' + (c === 'maipu' ? 'data.js' : 'data/' + c + '.js') + '"><\/script>'); })();
+</script>
 <script>
 'use strict';
 // ====== ESQUIVA HOYOS 2 — Maipú real (OpenStreetMap, sentidos reales), misiones y pacos despistados ======
 const cv = document.getElementById('c'), ctx = cv.getContext('2d');
-const TAU = Math.PI * 2, LW = 3.3;
-const D = window.MAIPU;
+const TAU = Math.PI * 2, LW = 4.4;   // ancho de pista (m): más ancho que la realidad para que se juegue cómodo
+const D = window.MAIPU, CFG = D.cfg || {}, CNAME = CFG.comuna || 'Maipú';
+const ALC = CFG.alcalde || 'Alcalde Todonovic';
 const rnd = (a, b) => a + Math.random() * (b - a);
 const pick = a => a[Math.floor(Math.random() * a.length)];
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
@@ -166,8 +175,10 @@ const STORY = {
   abrazo: '5 de abril de 1818 (más o menos). O’Higgins viene herido de Cancha Rayada y no quiere perderse el Abrazo con San Martín. Llévalo al Monumento al Abrazo. Los "realistas" se modernizaron y andan en patrulla.',
   noche: 'De noche, otro michi sin churu. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón. Quítale sus 3 medallas haciéndolo caer en hoyos y trampas.',
 };
+Object.assign(STORY, CFG.story || {});
 const LV = D.levels;
-const L5 = ['Metro Plaza de Maipú', 'Metro Santiago Bueras', 'Metro Del Sol', 'Metro Monte Tabor', 'Metro Las Parcelas'];
+const L5 = CFG.metro || ['Metro Plaza de Maipú', 'Metro Santiago Bueras', 'Metro Del Sol', 'Metro Monte Tabor', 'Metro Las Parcelas'];
+const METRO_LINEA = CFG.metroLinea || 'Metro L5';
 let METRO = null;
 function metroInit(){ if (METRO) return; METRO = L5.map(n => D.pois.find(p => p.n === n)).filter(Boolean).map(p => {
   let best = 0, bd = 1e9; for (let k = 0; k < NN; k++){ if (!OUT[k].length || OUT[k].every(o => ED[o[0]].cls >= 6)) continue; const d = Math.hypot(NX[k] - p.x, NY[k] - p.y); if (d < bd){ bd = d; best = k; } }
@@ -370,7 +381,7 @@ const NPC_T = [
 
 // ---------- Estado ----------
 let scene = 'title', G = { time:0 }, menuT = 0;
-const SAVE = store.get('prog', {});
+const PKEY = window.COMUNA === 'maipu' ? 'prog' : 'prog_' + window.COMUNA, SAVE = store.get(PKEY, {});
 function unlocked(i){ return i === 0 || !!SAVE[LV[i - 1].id]; }
 
 const HZ = new Map(), DECO = new Map();
@@ -511,7 +522,8 @@ function setupRevuelta(i, st, r){
   for (const f of G.foes){ const e = ED[f.e]; f.side = 1; f.reach = e.hw * 2 + 1; f.spray = 0; f.bub = ''; f.bubT = 0; }
   G.dog = null; G.clouds = []; G.gasT = 0; G.flash = 0; G.paint = 0; G.stalls = [];
   if (LV[i].feria){
-    for (const o of path){ const e = ED[o.e]; if (!/El Descanso|Longitudinal/.test(e.name) || e.len < 30) continue; const list = populate(o.e);
+    let acc = 0;   // Maipú: Av. El Descanso / Longitudinal; otras comunas: los primeros ~450 m de la ruta (la feria está en la partida)
+    for (const o of path){ const e = ED[o.e]; acc += e.len; if ((CFG.comuna ? acc > 480 || e.cls > 5 : !/El Descanso|Longitudinal/.test(e.name)) || e.len < 30) continue; const list = populate(o.e);
       for (let ss = 12; ss < e.len - 12; ss += 9){ if (Math.random() < 0.3) continue; const side = (Math.floor(ss / 60) % 2 ? 1 : -1) * o.dir, off = side * (e.hw - 1.4), pp = pointAt(e, ss, off);
         const h = { t:'puesto', s:ss, off, r:1.4, x:pp.x, y:pp.y, a:Math.atan2(pp.dy, pp.dx), e:o.e, fruta:pick(['🥑', '🍅', '🍋', '🥬', '🍉', '🧅', '🥚']), col:pick(['#e8414c', '#3a7bd5', '#2ecc71', '#f39c12', '#8e44ad']) };
         list.push(h); G.stalls.push(h);
@@ -563,6 +575,9 @@ const ORGULLO = ['¡Maipú: el mejor país de Chile!', 'Somos el mejor país de 
   'Si tuviéramos mar, seríamos Viña', 'Más hoyos que quesos en Suiza... ¡pero los tapo yo!', 'Maipú: capital mundial del michi sin churu',
   'Próxima obra: metro a la Luna con paradero en Pajaritos', 'Atiendo a cada vecino personalmente. A TODOS.', '¡Maipú no es comuna, es estilo de vida!',
   'Aquí se dio el Abrazo... yo abrazo a todos los vecinos', 'Maipú tiene de todo: hasta un alcalde que hace de todo'];
+if (CFG.orgullo) ORGULLO.splice(0, ORGULLO.length, ...CFG.orgullo);
+if (CFG.mayor) for (const k in MAYOR) MAYOR[k] = MAYOR[k].map(t => t.replace(/Maipú/g, CNAME)).concat(CFG.mayor);
+if (CFG.ordenes) ORDENES.splice(0, ORDENES.length, ...CFG.ordenes);
 function metroTarget(st){
   const gx = G.goal.x, gy = G.goal.y, here = Math.hypot(st.x - gx, st.y - gy);
   let best = null; for (const o of METRO){ if (o === st) continue; const d = Math.hypot(o.x - gx, o.y - gy); if (d < here - 150 && (!best || d < best.d)) best = { st:o, d }; }
@@ -621,7 +636,7 @@ function updateMayor(dt, run){
     const d = Math.hypot(m.x - P.x, m.y - P.y);
     if (!m.seen && d < 70){ m.seen = true; G.mayorSeen = (G.mayorSeen || 0) + 1;
       m.bub = Math.random() < 0.5 ? pick(ORGULLO) : pick(MAYOR[m.t]); m.bubT = Math.max(4, m.bub.length / 8);
-      comic({ who:'alcalde', tool:m.t, name:'ALCALDE TODONOVIC', col:'#ff9f43', line:m.bub, snd:'coin',
+      comic({ who:'alcalde', tool:m.t, name:ALC.toUpperCase(), col:'#ff9f43', line:m.bub, snd:'coin',
         title:G.mayorSeen === 1 ? '¡APARECIÓ EL ALCALDE!' : pick(['¿OTRA VEZ EL ALCALDE?', '¿¡CÓMO LLEGÓ ANTES QUE YO!?', '¡EL ALCALDE ESTÁ EN TODAS!']),
         sub:G.mayorSeen === 1 ? 'Hace todas las pegas de la muni él mismo. Y entrena todas las mañanas.' : null }); }
     if (m.bubT <= -3 && d < 70){ m.bub = Math.random() < 0.45 ? pick(ORGULLO) : pick(MAYOR[m.t]); m.bubT = Math.max(4, m.bub.length / 8); }
@@ -721,7 +736,7 @@ function stepComic(dt){
 }
 function comicFig(who, x, y, sc, c){
   ctx.save(); ctx.translate(x, y); ctx.scale(sc, sc);
-  if (who === 'alcalde') mayorFig(0, 0, c.tool || 'pala', false);
+  if (who === 'alcalde'){ mayorFig(0, 0, c.tool || 'pala', false); if (CFG.prop) emoji(CFG.prop, 26, -10, 26); }
   else if (who === 'paco') pacoFig(0, 0, 1);
   else if (who === 'general') generalFig(0, 0, 1, c.hp ?? 3);
   else if (who === 'ministro') ministroFig(0, 0, 1, !!c.tool);
@@ -1121,7 +1136,7 @@ function finish(ok, why){
     G.stars = 1 + (G.total <= G.par ? 1 : 0) + (G.meter >= 50 ? 1 : 0);
     const prev = SAVE[G.L.id];
     if (!prev || G.stars > prev.stars || (G.stars === prev.stars && G.total < prev.time)) SAVE[G.L.id] = { stars:Math.max(G.stars, prev ? prev.stars : 0), time:Math.min(G.total, prev ? prev.time : 1e9) };
-    store.set('prog', SAVE); SFX.win();
+    store.set(PKEY, SAVE); SFX.win();
   } else SFX.lose();
   const tok = G; setTimeout(() => { if (G === tok && scene === 'play'){ scene = 'end'; menuT = 0; } }, ok ? 900 : 1300);
 }
@@ -1287,7 +1302,7 @@ function drawWorld(cx, cy, ang, z, sy, opt = {}){
   ctx.fill('nonzero');
   // ruta GPS
   if (opt.gps && G.gps){
-    const P = G.P; ctx.strokeStyle = 'rgba(60,170,255,.42)'; ctx.lineWidth = 1.8; ctx.lineCap = 'round'; ctx.setLineDash([2.5, 2.5]); ctx.beginPath();
+    const P = G.P; ctx.strokeStyle = 'rgba(60,170,255,.55)'; ctx.lineWidth = 3.2; ctx.lineCap = 'round'; ctx.setLineDash([3.5, 3]); ctx.beginPath();
     const e = ED[P.e]; if (P.dir > 0) pathEdge(e, 0, P.s, e.len); else pathEdge(e, 0, 0, P.s);
     let acc = 0; for (const o of G.gps){ pathEdge(ED[o.e], 0); acc += ED[o.e].len; if (acc > R * 2.2) break; }
     ctx.stroke(); ctx.setLineDash([]);
@@ -1451,7 +1466,7 @@ function drawPlay(){
   for (const f of G.foes){ const [x, y] = toScreen(f.x, f.y); if (y < -60 || y > H + 60) continue; tag(f.t === 'guanaco' ? 'GUANACO' : 'ZORRILLO', x, y + 34, CARAB, '#fff'); if (f.bubT > 0) bubble(f.bub, x, y - 34); }
   if (G.dog){ const [x, y] = toScreen(G.dog.x, G.dog.y); dogFig(x, y, 1.2); }
   for (const m of G.mayor){ const [x, y] = toScreen(m.x, m.y); if (x < -60 || x > W + 60 || y < -80 || y > H + 60) continue;
-    mayorFig(x, y, m.t, m.lit); tag('ALCALDE TODONOVIC', x, y + 44, '#ff8c1a', '#1a1a1a'); if (m.bubT > 0) bubble(m.bub, x, y - 58, '#fff4e0'); }
+    mayorFig(x, y, m.t, m.lit); if (CFG.prop) emoji(CFG.prop, x + 22, y - 6 + Math.sin(G.time * 5) * 3, 22); tag(ALC.toUpperCase(), x, y + 44, '#ff8c1a', '#1a1a1a'); if (m.bubT > 0) bubble(m.bub, x, y - 58, '#fff4e0'); }
   if (G.inaug){ const I = G.inaug, [x, y] = toScreen(I.mx, I.my);
     if (x > -60 && x < W + 60 && y > -80 && y < H + 60){ pacoFig(x + 34, y + 2, 0.7); ministroFig(x, y, 1.3, I.state === 'speech'); tag('MINISTRO BAGATELA', x, y + 30, '#111', '#ffd23f');
       ctx.font = '700 9px Arial'; ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.fillText('de Temas Poco Importantes', x, y + 42);
@@ -1773,25 +1788,40 @@ function drawTitle(){
   const t = menuT, y0 = SAFE_T + H * 0.13;
   ctx.save(); ctx.translate(W / 2, y0); ctx.rotate(Math.sin(t * 2) * 0.03);
   txt('ESQUIVA', 0, 0, 52, '#ffd23f'); txt('HOYOS', 0, 54, 64, '#ff6b4a'); ctx.restore();
-  streetSign('MAIPÚ · CALLES REALES', W / 2, y0 + 108, 15);
-  txt('¡EL MEJOR PAÍS DE CHILE!', W / 2, y0 + 140, 16, '#ffe14d');
+  streetSign(CNAME.toUpperCase() + ' · CALLES REALES', W / 2, y0 + 108, 15);
+  txt(CFG.lema || '¡EL MEJOR PAÍS DE CHILE!', W / 2, y0 + 140, 16, '#ffe14d', 'center', true, W - 40);
   // escena: auto con michi, pacos detrás cayendo en un hoyo
   const cy = y0 + 230; ctx.save(); ctx.translate(W / 2 + Math.sin(t * 1.5) * 30, cy); ctx.scale(13, 13); ctx.rotate(Math.PI / 2); drawCar(4.8, 2.4, '#ffcf3f', { kind:'player' }); ctx.restore();
   emoji('😺', W / 2 + Math.sin(t * 1.5) * 30, cy, 30);
   const px = W / 2 - 150 + Math.sin(t * 1.5 - 0.6) * 20; ctx.save(); ctx.translate(px, cy + 8 + Math.sin(t * 12) * 3); ctx.scale(12, 12); ctx.rotate(Math.PI / 2 + Math.sin(t * 9) * 0.15); drawCar(4.8, 2.3, '#f4f4f4', { kind:'paco' }); ctx.restore();
   emoji('💫', px, cy - 28, 24); bubble(BUB.hoyo[Math.floor(t / 2.5) % BUB.hoyo.length], px + 40, cy - 40);
-  const lines = ['Rescata michis, reparte tortas y completos', 'por las calles reales de Maipú (con sus sentidos).', 'Esquiva hoyos de verdad... ¡y arráncate de los pacos!'];
+  const lines = ['Rescata michis, reparte tortas y completos', 'por las calles reales de ' + CNAME + ' (con sus sentidos).', 'Esquiva hoyos de verdad... ¡y arráncate de los pacos!'];
   lines.forEach((l, i) => { ctx.font = '700 14px Arial'; ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.fillText(l, W / 2, cy + 80 + i * 21); });
-  button('JUGAR', W / 2, H - SAFE_B - 150, 240, 64, '#7dff8a', () => { scene = 'levels'; menuT = 0; }, true);
+  button('JUGAR', W / 2, H - SAFE_B - 168, 240, 60, '#7dff8a', () => { scene = 'levels'; menuT = 0; }, true);
+  button('📍 CAMBIAR COMUNA', W / 2, H - SAFE_B - 112, 240, 40, '#9fd8ff', () => { scene = 'comunas'; menuT = 0; });
   ctx.font = '600 10px Arial'; ctx.fillStyle = 'rgba(255,255,255,.65)'; ctx.textAlign = 'center';
-  ctx.fillText('Calles © colaboradores de OpenStreetMap (ODbL) · Hoyos: La Batalla de Maipú', W / 2, H - SAFE_B - 70);
-  ctx.fillText('Anegamientos: Senapred · Obras: MTT, Red, Municipalidad · Juego de humor, sin fines oficiales', W / 2, H - SAFE_B - 55);
+  ctx.fillText('Calles © colaboradores de OpenStreetMap (ODbL) · ' + (CFG.creditos || 'Hoyos: La Batalla de Maipú'), W / 2, H - SAFE_B - 70, W - 16);
+  ctx.fillText('Anegamientos: Senapred · Obras: MTT, Red, Municipalidad · Juego de humor, sin fines oficiales', W / 2, H - SAFE_B - 55, W - 16);
   ctx.fillText('Parodia. Personajes y nombres ficticios: cualquier similitud con personas reales es no intencional.', W / 2, H - SAFE_B - 40);
   UI.push({ x:W - 56, y:SAFE_T + 8, w:48, h:44, fn:() => SFX.toggle() }); emoji(SFX.on ? '🔊' : '🔇', W - 32, SAFE_T + 30, 22);
 }
+function drawComunas(){
+  UI = []; menuBg();
+  txt('ELIGE TU COMUNA', W / 2, SAFE_T + 40, 28, '#ffd23f');
+  const L = window.COMUNAS, cols = 2, top = SAFE_T + 72, bh = Math.min(40, (H - top - SAFE_B - 90) / Math.ceil(L.length / cols) - 6), bw = (W - 40) / cols;
+  L.forEach((c, i) => {
+    const x = 16 + (i % cols) * (bw + 8), y = top + Math.floor(i / cols) * (bh + 6), cur = c.s === window.COMUNA;
+    ctx.fillStyle = c.ok ? (cur ? '#2f5d3a' : 'rgba(30,36,46,.92)') : 'rgba(30,36,46,.45)'; ctx.strokeStyle = c.ok ? (cur ? '#7dff8a' : '#ffd23f') : '#444'; ctx.lineWidth = 2;
+    rr(x, y, bw, bh, 9); ctx.fill(); ctx.stroke();
+    ctx.font = '800 ' + Math.min(15, bh * 0.42) + 'px Arial'; ctx.fillStyle = c.ok ? '#fff' : '#777'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText(c.ok ? c.n : c.n + ' · pronto', x + bw / 2, y + bh / 2, bw - 10); ctx.textBaseline = 'alphabetic';
+    if (c.ok) UI.push({ x, y, w:bw, h:bh, fn:() => { if (c.s === window.COMUNA){ scene = 'levels'; menuT = 0; return; } store.set('comuna', c.s); location.href = location.pathname + '?c=' + c.s; } });
+  });
+  button('VOLVER', W / 2, H - SAFE_B - 44, 180, 44, '#9fd8ff', () => { scene = 'title'; menuT = 0; });
+}
 function drawLevels(){
   UI = []; menuBg();
-  txt('NIVELES', W / 2, SAFE_T + 40, 32, '#ffd23f');
+  txt('NIVELES · ' + CNAME.toUpperCase(), W / 2, SAFE_T + 40, 26, '#ffd23f', 'center', true, W - 30);
   { const V = VEH[VSEL], y = SAFE_T + 70; ctx.fillStyle = 'rgba(30,36,46,.92)'; ctx.strokeStyle = '#9fd8ff'; ctx.lineWidth = 2; rr(16, y, W - 32, 62, 14); ctx.fill(); ctx.stroke();
     ctx.save(); ctx.translate(82, y + 31); ctx.scale(7, 7); ctx.rotate(Math.PI / 2); drawCar(Math.min(V.len, 7), V.wid, V.col, { kind:V.kind }); ctx.restore();
     txt(V.n, 140, y + 20, 16, '#fff', 'left', true, W - 230); ctx.font = '700 11px Arial'; ctx.fillStyle = '#bcd'; ctx.textAlign = 'left'; ctx.fillText(V.d, 140, y + 44, W - 230);
@@ -1823,8 +1853,8 @@ function drawIntro(){
   y += 12;
   const tips = [`${C.ico === '🟠' ? '🍩' : C.ico}  Cuida la barra "${C.lab}": hoyos, charcos, conos y choques la bajan.`,
     '⬅ ⬆ ➡  Elige en cada cruce (si no, sigue el GPS). 👆 Arrastra para cambiar de pista. ⛔ Sentidos reales.',
-    '🚨  Controles policiales: pasas y te persiguen. 🚇 Junto al Metro L5 puedes tomar el metro como atajo (+3 s por estación).',
-    '🦺  Alcalde Todonovic hace todas las pegas. 🎩 Ministro Bagatela: decretos absurdos y ¡frena en su inauguración!',
+    '🚨  Controles policiales: pasas y te persiguen. 🚇 Junto al ' + METRO_LINEA + ' puedes tomar el metro como atajo (+3 s por estación).',
+    '🦺  ' + ALC + ' hace todas las pegas. 🎩 Ministro Bagatela: decretos absurdos y ¡frena en su inauguración!',
     '🐕  Negro Matapacos, Tía Pikachu, Pareman y la Primera Línea te ayudan.'].concat(
     ['compl', 'sopa', 'abrazo', 'noche'].includes(L.id) ? ['💨  Zorrillo: su gas te marea.'] : [], ['novia', 'feria', 'noche'].includes(L.id) ? ['💦  Guanaco: pasa cuando no esté disparando.'] : [], L.feria ? ['🧺  Feria libre: esquiva los puestos y los carros.'] : [], L.id === 'noche' ? ['🎖️  JEFE FINAL: General Bigotón. Cada hoyo, charco o trampa le bota una medalla. Si te pilla: +12 s.'] : []);
   const yMax = y0 + ch - 8;
@@ -1846,9 +1876,9 @@ function drawEnd(){
     if (G.L.cargo === 'gato' && G.escaped) lines.push(`El michi se arrancó ${G.escaped} ${G.escaped > 1 ? 'veces' : 'vez'}`);
     for (const l of lines){ ctx.font = '800 15px Arial'; ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.fillText(l, W / 2, y); y += 26; }
     if (!G.orgullo) G.orgullo = pick(ORGULLO);
-    const fin = { feria:'🥚 ¡Huevos sanos para la abuela!', abrazo:'🤝 ¡Abrazo de Maipú! «¡Gloria al salvador de Chile!»', michi:'😻 ¡El michi tiene su churu!', torta:'🎂 ¡Feliz cumpleaños, tía!', compl:'🌭 ¡La galería feliz!', novia:'💒 ¡Sí, acepto!', sopa:'🟠 ¡Sopaipillas crocantes!', noche:'😼 Michi rescatado y pacos perdidos' }[G.L.id];
+    const fin = Object.assign({ feria:'🥚 ¡Huevos sanos para la abuela!', abrazo:'🤝 ¡Abrazo de Maipú! «¡Gloria al salvador de Chile!»', michi:'😻 ¡El michi tiene su churu!', torta:'🎂 ¡Feliz cumpleaños, tía!', compl:'🌭 ¡La galería feliz!', novia:'💒 ¡Sí, acepto!', sopa:'🟠 ¡Sopaipillas crocantes!', noche:'😼 Michi rescatado y pacos perdidos' }, CFG.fin || {})[G.L.id];
     y += 8; txt(fin, W / 2, y, 18, '#ffd23f', 'center', true, W - 60);
-    y += 34; ctx.font = '800 13px Arial'; ctx.fillStyle = '#ffb347'; ctx.textAlign = 'center'; ctx.fillText('Alcalde Todonovic: "' + G.orgullo + '"', W / 2, y, W - 60);
+    y += 34; ctx.font = '800 13px Arial'; ctx.fillStyle = '#ffb347'; ctx.textAlign = 'center'; ctx.fillText(ALC + ': "' + G.orgullo + '"', W / 2, y, W - 60);
   } else {
     for (const l of wrap(G.why || '', W - 80, 18, 800)){ txt(l, W / 2, y, 18, '#fff', 'center', true); y += 28; }
     ctx.font = '700 13px Arial'; ctx.fillStyle = '#cde'; ctx.textAlign = 'center'; ctx.fillText('Tip: frena antes de las curvas y esquiva los hoyos (los pacos no).', W / 2, y + 16, W - 60);
@@ -1868,6 +1898,7 @@ function frame(dt){
   ctx.setTransform(KPX, 0, 0, KPX, 0, 0); ctx.globalAlpha = 1;
   if (scene === 'title') drawTitle();
   else if (scene === 'levels') drawLevels();
+  else if (scene === 'comunas') drawComunas();
   else if (scene === 'intro') drawIntro();
   else if (scene === 'play') drawPlay();
   else if (scene === 'end') drawEnd();

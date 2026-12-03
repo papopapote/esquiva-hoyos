@@ -1,0 +1,66 @@
+{
+ "levels": [
+  {
+   "id": "torta",
+   "name": "La torta licitada",
+   "frm": "Ilustre Municipalidad Quinta Normal",
+   "to": "Parque de la Familia",
+   "cargo": "torta"
+  },
+  {
+   "id": "sopa",
+   "name": "Sopaipillas de la Gruta",
+   "frm": "Metro Gruta de Lourdes",
+   "to": "Parque Lo Franco",
+   "cargo": "sopaipillas",
+   "rain": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi animalista",
+   "frm": "Estadio Esparta",
+   "to": "Metro Gruta de Lourdes",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
+ "cfg": {
+  "comuna": "Quinta Normal",
+  "alcalde": "Alcaldesa Licitino",
+  "lema": "¡QUINTA NORMAL: DE NORMAL NO TIENE NADA!",
+  "creditos": "Hoyos y obras: Chao Baches y prensa (ver investigacion/comunas/quinta-normal.json)",
+  "mayor": [
+   "¿Ese hoyo? Tranquilo: ¡hay una licitación!",
+   "Lo arreglamos después... después de la licitación",
+   "Municipio animalista: el hoyo es hogar de un sapito",
+   "Firmé las bases, falta el oferente"
+  ],
+  "orgullo": [
+   "¡Quinta Normal: la quinta más normal del mundo!",
+   "Aquí está el parque con más museos por metro cuadrado",
+   "Radal se arregla... en la próxima licitación",
+   "Hay un dinosaurio en el Museo: lo licitamos",
+   "Línea 7 llegando... licitación mediante",
+   "¡Somos verdes, animalistas y licitadores!"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la Plaza de Armas!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "prop": "📄",
+  "story": {
+   "torta": "La torta del cumpleaños del Parque de la Familia se licitó, se adjudicó y por fin salió de la Muni. Llévala entera: cada hoyo de Radal la desarma (\"hay una licitación para eso\").",
+   "sopa": "Llueve en Quinta Normal: tiempo de sopaipillas. Llévalas crocantes del Metro Gruta de Lourdes al Parque Lo Franco. Ojo con los charcos y las obras de la Línea 7.",
+   "noche": "De noche, el michi del municipio animalista se escapó al Estadio Esparta. Llévalo al Metro Gruta de Lourdes. Pacos, guanaco... y el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "torta": "🎂 ¡Torta entregada! (sin licitación)",
+   "sopa": "🟠 ¡Sopaipillas crocantes! Licitación aprobada",
+   "noche": "😼 ¡Michi animalista rescatado!"
+  }
+ }
+}

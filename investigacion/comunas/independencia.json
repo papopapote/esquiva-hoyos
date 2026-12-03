@@ -1,0 +1,138 @@
+{
+ "comuna": "Independencia",
+ "consultado": "2026-12-03",
+ "alcalde": {
+  "nombre_real": "Agustín Iglesias",
+  "partido": "no verificado",
+  "periodo": "2024-2028",
+  "fuente": "https://redgol.cl/tendencias/elecciones-todos-los-alcaldes-electos-en-la-region-metropolitana",
+  "anecdotas_divertidas": [
+   {
+    "hecho": "Un sujeto rompió la multa frente a inspectores y el alcalde lo confrontó por una fiesta ruidosa en un edificio.",
+    "url": "https://www.meganoticias.cl/nacional/526349-denuncia-sujeto-ruidos-molestos-edificio-independencia-alcalde-video-07-07-2026.html",
+    "fecha": "2026-07-07"
+   }
+  ],
+  "rasgo_comico": "Alcalde fiscalizador de fiestas: llega a las 3 AM a tocar la puerta con la multa en la mano.",
+  "rasgos_publicos": "1) Cruzada contra ruidos molestos en edificios (24horas https://www.24horas.cl/actualidad/nacional/alcalde-independencia-vecinos-ruidosa-fiesta-edificio). 2) Inauguración de obras de $7 mil millones en espacios públicos (Radio Agricultura 21-11-2026)."
+ },
+ "hoyos": [
+  {
+   "lugar": "Eje Lastra entre Barnechea y Picarte",
+   "cruce": [
+    "Lastra",
+    "Barnechea",
+    "Picarte"
+   ],
+   "detalle": "Primera etapa Chao Baches: fresado y recapado.",
+   "fuente": "Meganoticias, 29-10-2026",
+   "url": "https://www.meganoticias.cl/nacional/535075-plan-chao-baches-ministerio-de-vivienda-y-urbanismo-ivan-poduje-5-comunas-que-tendran-prioridad-29-10-2026.html"
+  },
+  {
+   "lugar": "Avenida La Paz (varios puntos; Independencia-Recoleta)",
+   "cruce": [],
+   "detalle": "Operativo conjunto de bacheo Independencia+Recoleta en Av. La Paz; calles sin cruce exacto. Fecha ambigua (nota del 24-11-2025 según cuerpo).",
+   "fuente": "Mediabanco",
+   "url": "https://www.mediabanco.com/municipalidades-de-independencia-y-recoleta-inician-operativo-conjunto-de-bacheo-en-avenida-la-paz/"
+  }
+ ],
+ "obras_y_cierres": [
+  {
+   "lugar": "Obras de recuperación de espacios públicos y patrimonio de Independencia",
+   "cruce": [],
+   "detalle": "Inauguración de obras por más de $7 mil millones (nov-2026).",
+   "fuente": "Radio Agricultura, 21-11-2026",
+   "url": "https://www.radioagricultura.cl/noticias/nacional/inauguran-obras-por-mas-de-7-mil-millones-para-recuperar-espacios-en-independencia_20261121/"
+  },
+  {
+   "lugar": "Semáforos apagados Recoleta/Independencia",
+   "cruce": [],
+   "detalle": "Alerta de tránsito por semáforos apagados (18-06-2026).",
+   "fuente": "Radio Agricultura, 18-06-2026",
+   "url": "https://www.radioagricultura.cl/noticias/nacional/semaforos-apagados-en-recoleta-e-independencia-generan-alerta-de-transito-en-santiago_20260618/"
+  }
+ ],
+ "anegamientos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró anegamientos con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "robos_de_vehiculos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "trafico": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Av. Independencia",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Eje principal."
+  },
+  {
+   "nombre": "Metro Hospitales (L3)",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Metro Plaza Chacabuco (L3)",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Hospital San José",
+   "categoria": "hospital",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Hospital Roberto del Río",
+   "categoria": "hospital",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Metro Cementerios",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "La Vega Chica / barrio Patronato",
+   "categoria": "feria",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Eje Lastra",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Chao Baches 2026."
+  }
+ ],
+ "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+ "ideas_mision": [
+  "[IDEA] Llevar una empanada a un enfermo del Hospital San José esquivando el eje Lastra",
+  "[IDEA] Hacer que la fiesta de depto baje el volumen antes de que llegue el alcalde",
+  "[IDEA] Reparto de sopaipillas pasadas por agua con semáforos apagados"
+ ]
+}

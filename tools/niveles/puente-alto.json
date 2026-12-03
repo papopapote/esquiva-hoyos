@@ -1,0 +1,31 @@
+{
+ "levels": [],
+ "cfg": {
+  "comuna": "Puente Alto",
+  "alcalde": "Alcalde Toledo-Plata",
+  "prop": "💸",
+  "lema": "¡PUENTE ALTO: LA COMUNA MÁS GRANDE (Y CON MÁS HOYOS)!",
+  "mayor": [
+   "¿¡Y de dónde más saco plata!?",
+   "Este hoyo lo grabo para el video",
+   "Somos más que una región, ¡necesitamos más plata!",
+   "Contraloría, mire este bache"
+  ],
+  "orgullo": [
+   "¡Puente Alto: más grande que varias regiones!",
+   "La comuna más poblada y más apasionada",
+   "Plaza de Puente Alto: centro del universo",
+   "Aquí la plata no alcanza, pero el cariño sí",
+   "Puente Alto: grande en todo"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+ }
+}

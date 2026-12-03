@@ -1,0 +1,65 @@
+{
+ "levels": [
+  {
+   "id": "torta",
+   "name": "La torta de Conchalí",
+   "frm": "Ilustre Municipalidad de Conchalí",
+   "to": "Parque Las Industrias",
+   "cargo": "torta"
+  },
+  {
+   "id": "sopa",
+   "name": "Sopaipillas con lluvia en Conchalí",
+   "frm": "Metro Cardenal Caro",
+   "to": "Parque Pedro Fontova",
+   "cargo": "sopaipillas",
+   "rain": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en Conchalí",
+   "frm": "Metro Vivaceta",
+   "to": "Parque Villa Oherens",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
+ "cfg": {
+  "comuna": "Conchalí",
+  "alcalde": "Alcalde De la Veguitarra",
+  "prop": "🎸",
+  "lema": "¡CONCHALÍ: GOBERNAR ES UN SHOW!",
+  "mayor": [
+   "Uno, dos, probando... ¡bacheo en vivo!",
+   "Si no fuera músico, no sería alcalde",
+   "Este hoyo tiene mucho groove",
+   "Gané por 122 votos... ¡y 122 acordes!"
+  ],
+  "orgullo": [
+   "¡Conchalí: la comuna con mejor sonido!",
+   "Cada inauguración con banda en vivo",
+   "Ganamos por poquito, pero con estilo",
+   "Aquí hasta los semáforos van a tempo",
+   "¡Otra, otra, otra!"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "story": {
+   "torta": "La tía cumple 80 en Parque Las Industrias y tú llevas la torta de 3 pisos desde Ilustre Municipalidad de Conchalí. Cada hoyo y cada choque la desarman. Alcalde De la Veguitarra prometió tapar los baches... él mismo.",
+   "sopa": "Llueve en Conchalí: tiempo de sopaipillas. Llévalas crocantes de Metro Cardenal Caro a Parque Pedro Fontova sin que se pongan aguachentas. Ojo con las calles que se anegan.",
+   "noche": "De noche, un michi sin churu se escapó a Metro Vivaceta y su dueña lo espera en Parque Villa Oherens. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "torta": "🎂 ¡Feliz cumpleaños, tía! 🎸",
+   "sopa": "🟠 ¡Sopaipillas crocantes! 🎸",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🎸"
+  }
+ }
+}

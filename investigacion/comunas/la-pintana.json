@@ -1,0 +1,108 @@
+{
+ "comuna": "La Pintana",
+ "consultado": "2026-12-03",
+ "alcalde": {
+  "nombre_real": "Claudia Pizarro",
+  "partido": "DC (fuente 2022; SIN VERIFICAR vigente)",
+  "periodo": "2024-2028",
+  "fuente": "https://www.chilevision.cl/noticias/nacional/preocupese-de-la-indignidad-duro-cruce-twittero-entre-claudia-pizarro-y-javier-olivares-por-el-plebiscito/",
+  "anecdotas_divertidas": [
+   {
+    "hecho": "Su tuit defendiendo 'La Pintana Aprueba' hizo que 'Koleston' fuera tendencia en redes.",
+    "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2022/07/18/koleston-es-viral-por-discusion-tuitera-de-la-alcaldesa-de-la-pintana-con-adherente-del-rechazo.shtml",
+    "fecha": "2022-07-18"
+   }
+  ],
+  "rasgo_comico": "Alcaldesa del tuit 'Koleston': todo problema lo resuelve con un tuit que se hace viral.",
+  "rasgos_publicos": "1) Tuiteó 'Koleston' (BioBio 2022). 2) Cruce con Javier Olivares (Chilevisión 2022). 3) Alcaldesa desde 2016; enfrentó cáncer (CNN/24horas)."
+ },
+ "hoyos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "obras_y_cierres": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "anegamientos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró anegamientos con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "robos_de_vehiculos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "trafico": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Av. Santa Rosa",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Av. Observatorio",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Av. Gabriela",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Parque Mahuida (La Pintana)",
+   "categoria": "parque",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Hospital Padre Hurtado (límite)",
+   "categoria": "hospital",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Metro Plaza de Puente Alto (límite)",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  }
+ ],
+ "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+ "ideas_mision": [
+  "[IDEA] Llevar un tarro de Koleston a un municipio sin que nadie tuitee",
+  "[IDEA] Cruzar Santa Rosa a hora punta con la bolsa del pan",
+  "[IDEA] Entregar una carta con #LaPintanaAprueba"
+ ]
+}

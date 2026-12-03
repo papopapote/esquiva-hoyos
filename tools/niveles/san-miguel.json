@@ -1,0 +1,31 @@
+{
+ "levels": [],
+ "cfg": {
+  "comuna": "San Miguel",
+  "alcalde": "Alcaldesa Bown-Letreros",
+  "prop": "🪧",
+  "lema": "¡SAN MIGUEL: CAMBIAMOS EL LETRERO!",
+  "mayor": [
+   "Este hoyo ahora se llama \"Salesianos\"",
+   "Votamos 5 a 4 el nombre del bache",
+   "Cambio de letrero en curso",
+   "¿Cómo se llamaba esta calle ayer?"
+  ],
+  "orgullo": [
+   "¡San Miguel: cada calle con nombre nuevo!",
+   "Gran Avenida, la más larga de Chile",
+   "Aquí el GPS se actualiza cada semana",
+   "San Miguel: tradición y letreros nuevos",
+   "Votación dirimente, vecinos"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+ }
+}

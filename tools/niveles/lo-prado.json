@@ -1,0 +1,66 @@
+{
+ "levels": [
+  {
+   "id": "feria",
+   "name": "Huevos de Feria Nº 1 Las Torres",
+   "frm": "Feria Nº 1 Las Torres",
+   "to": "Parque Neptuno",
+   "cargo": "huevos",
+   "feria": true
+  },
+  {
+   "id": "sopa",
+   "name": "Sopaipillas con lluvia en Lo Prado",
+   "frm": "Metro San Pablo",
+   "to": "Parque Santiago Bueras",
+   "cargo": "sopaipillas",
+   "rain": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en Lo Prado",
+   "frm": "Metro Pajaritos",
+   "to": "Parque de los Niños",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
+ "cfg": {
+  "comuna": "Lo Prado",
+  "alcalde": "Alcalde Guaudo Ríos",
+  "prop": "🐶",
+  "lema": "¡LO PRADO: TERRITORIO GUAU!",
+  "mayor": [
+   "¡Me querello contra este hoyo por maltrato animal!",
+   "Ningún perrito pisa un bache en mi comuna",
+   "Guau guau, vecinos",
+   "Este bache asustó a un quiltro: ¡querella!"
+  ],
+  "orgullo": [
+   "¡Lo Prado: la comuna más perruna!",
+   "Aquí hasta el túnel es pet friendly",
+   "Un quiltro feliz es un vecino feliz",
+   "Querella para el que no recoja",
+   "Lo Prado: más guaus por metro cuadrado"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "story": {
+   "feria": "La abuela necesita una docena de huevos de Feria Nº 1 Las Torres y los espera en Parque Neptuno. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Guaudo Ríos anda por ahí haciendo de todo.",
+   "sopa": "Llueve en Lo Prado: tiempo de sopaipillas. Llévalas crocantes de Metro San Pablo a Parque Santiago Bueras sin que se pongan aguachentas. Ojo con las calles que se anegan.",
+   "noche": "De noche, un michi sin churu se escapó a Metro Pajaritos y su dueña lo espera en Parque de los Niños. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "feria": "🥚 ¡Huevos sanos para la abuela! 🐶",
+   "sopa": "🟠 ¡Sopaipillas crocantes! 🐶",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🐶"
+  }
+ }
+}

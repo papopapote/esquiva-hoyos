@@ -1,0 +1,31 @@
+{
+ "levels": [],
+ "cfg": {
+  "comuna": "Huechuraba",
+  "alcalde": "Alcalde Luksic-Títere",
+  "prop": "🧸",
+  "lema": "¡HUECHURABA: NOTICIAS DESDE EL CERRO!",
+  "mayor": [
+   "¡Atención, noticia urgente: un hoyo!",
+   "Este video lo grabé con títeres (sin permiso)",
+   "Lamentamos que no les gustara el sketch",
+   "Aquí el reportero de la Muni"
+  ],
+  "orgullo": [
+   "¡Huechuraba: el noticiero más divertido!",
+   "Cada obra, un video con muñecos",
+   "Ciudad Empresarial y títeres municipales",
+   "Noticias frescas desde el cerro",
+   "¡Y ahora, el tiempo!"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+ }
+}

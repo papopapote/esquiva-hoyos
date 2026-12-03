@@ -1,0 +1,31 @@
+{
+ "levels": [],
+ "cfg": {
+  "comuna": "Las Condes",
+  "alcalde": "Alcaldesa San Martín-Salgan",
+  "prop": "🚪",
+  "lema": "¡LAS CONDES: SI QUIEREN PELEAR, SALGAN!",
+  "mayor": [
+   "Si quieren pelear, ¡salgan de Las Condes!",
+   "Este hoyo no es de aquí, ¡que salga!",
+   "Aquí no se discute: se bachea",
+   "Por favor, a pelear a otra comuna"
+  ],
+  "orgullo": [
+   "¡Las Condes: zona libre de peleas!",
+   "Aquí hasta los hoyos tienen modales",
+   "Sanhattan: rascacielos y orden",
+   "Las peleas, en otra comuna, gracias",
+   "Las Condes: tranquilita y con estilo"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+ }
+}

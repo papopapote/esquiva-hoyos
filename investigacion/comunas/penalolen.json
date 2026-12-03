@@ -1,0 +1,127 @@
+{
+ "comuna": "Peñalolén",
+ "consultado": "2026-12-03",
+ "alcalde": {
+  "nombre_real": "Miguel Concha",
+  "partido": "FA (Frente Amplio)",
+  "periodo": "2024-2028",
+  "fuente": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2024/10/28/candidato-del-fa-triunfa-en-penalolen-por-solo-123-votos-de-diferencia-su-rival-pedira-revision.shtml",
+  "anecdotas_divertidas": [
+   {
+    "hecho": "Ganó la alcaldía por solo 123 votos de diferencia y su rival pidió recuento.",
+    "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2024/10/28/candidato-del-fa-triunfa-en-penalolen-por-solo-123-votos-de-diferencia-su-rival-pedira-revision.shtml",
+    "fecha": "2024-10-28"
+   }
+  ],
+  "rasgo_comico": "Alcalde de los 123 votos: cada misión se decide por un voto y lo cuenta tres veces.",
+  "rasgos_publicos": "1) Amenazas por demolición de narcocasas (Pauta 17-03-2026). 2) Viaje a México criticado (The Clinic 25-11-2026). 3) Querella tras video viral de intento de incendio en Quebrada de Macul (Meganoticias 15-02-2025)."
+ },
+ "hoyos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "obras_y_cierres": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "anegamientos": [
+  {
+   "lugar": "General Balmaceda con Los Carteros",
+   "cruce": [
+    "General Balmaceda",
+    "Los Carteros"
+   ],
+   "detalle": "Punto crítico Minvu.",
+   "fuente": "CNN Chile, jul-2026",
+   "url": "https://www.cnnchile.com/pais/los-22-puntos-criticos-que-resguarda-el-minvu-por-el-temporal-que-afectara-a-la-region-metropolitana-hay-riesgo-de-inundaciones-en-calles/"
+  },
+  {
+   "lugar": "Álvaro Casanova con Las Vertientes",
+   "cruce": [
+    "Álvaro Casanova",
+    "Las Vertientes"
+   ],
+   "detalle": "Quebrada Nido de Águilas; el agua bajó a Diagonal Las Torres y José Arrieta (21-10-2026).",
+   "fuente": "El Desconcierto, 21-10-2026",
+   "url": "https://eldesconcierto.cl/actualidad/lluvias-santiago-dejan-anegamientos-y-evacuaciones-personas-cinco-comunas-suspenden-clases-n5463311"
+  }
+ ],
+ "robos_de_vehiculos": [
+  {
+   "lugar": "Peñalolén (encerronas)",
+   "cruce": [],
+   "detalle": "PDI 2024: Peñalolén entre las comunas que lideraban encerronas (dato 2024).",
+   "fuente": "T13, 03-02-2025",
+   "url": "https://www.t13.cl/noticia/nacional/informe-pdi-revela-las-comunas-rm-mas-afectadas-por-las-encerronas-3-2-2025"
+  }
+ ],
+ "trafico": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Parque Quebrada de Macul",
+   "categoria": "parque",
+   "direccion": "",
+   "por_que": "Video viral de intento de incendio (2025)."
+  },
+  {
+   "nombre": "Av. Grecia",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Av. José Arrieta",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Anegable."
+  },
+  {
+   "nombre": "Diagonal Las Torres",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Anegable."
+  },
+  {
+   "nombre": "Mall Plaza Tobalaba (límite)",
+   "categoria": "mall",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Metro Los Presidentes / Quilín (L4)",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Quebrada Nido de Águilas",
+   "categoria": "parque",
+   "direccion": "",
+   "por_que": "Quebrada de crecidas."
+  }
+ ],
+ "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+ "ideas_mision": [
+  "[IDEA] Contar 123 votos en un tarro de empanadas sin que se mojen con el desborde",
+  "[IDEA] Cruzar Diagonal Las Torres cuando baja el agua de la quebrada",
+  "[IDEA] Entregar un sobre al alcalde sin amenazas"
+ ]
+}

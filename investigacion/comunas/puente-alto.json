@@ -1,0 +1,145 @@
+{
+ "comuna": "Puente Alto",
+ "consultado": "2026-12-03",
+ "alcalde": {
+  "nombre_real": "Matías Toledo",
+  "partido": "no verificado (ex ShishiGang, youtuber)",
+  "periodo": "2024-2028",
+  "fuente": "https://www.cnnchile.com/pais/matias-toledo-logra-romper-hegemonia-de-25-anos-de-la-derecha-y-se-queda-con-la-alcaldia-de-puente-alto/",
+  "anecdotas_divertidas": [
+   {
+    "hecho": "Marzo 2026: tenso diálogo viral con un hombre en situación de calle en operativo.",
+    "url": "https://www.24horas.cl/actualidad/nacional/tenso-cruce-alcalde-toledo-situacion-calle",
+    "fecha": "2026-03"
+   },
+   {
+    "hecho": "Junio 2026: gritó e interrumpió al Presidente Kast en La Serena; luego pidió disculpas: '¿De dónde más saco plata?'.",
+    "url": "https://www.chilevision.cl/noticias/nacional/de-donde-mas-saco-plata-matias-toledo-reconocio-gritos-contra-pdte-kast-en-reunion-de-alcaldes/amp/",
+    "fecha": "2026-06"
+   },
+   {
+    "hecho": "Agosto 2026: cruce con el delegado Codina, que dijo que era una 'encerrona' para un video viral.",
+    "url": "https://www.meganoticias.cl/nacional/528711-german-codina-responde-matias-toledo-encerrona-puente-alto-seguridad-05-08-2026.html",
+    "fecha": "2026-08-05"
+   }
+  ],
+  "rasgo_comico": "Alcalde-youtuber de los videos virales: graba todo y grita '¿de dónde más saco plata?' ante cada hoyo.",
+  "rasgos_publicos": "1) Ex ShishiGang / youtuber (CNN 2021). 2) Rompió hegemonía de 25 años de la derecha. 3) Reclama que el Gobierno 'nos escucha pero no nos toma en cuenta' (La Tercera)."
+ },
+ "hoyos": [
+  {
+   "lugar": "Av. Concha y Toro (cerca del límite con Pirque)",
+   "cruce": [
+    "Av. Concha y Toro"
+   ],
+   "detalle": "Se desprendió una capa de asfalto con la lluvia (21-10-2026); el alcalde culpó la calidad del asfalto.",
+   "fuente": "El Desconcierto, 21-10-2026",
+   "url": "https://eldesconcierto.cl/actualidad/lluvias-santiago-dejan-anegamientos-y-evacuaciones-personas-cinco-comunas-suspenden-clases-n5463311"
+  },
+  {
+   "lugar": "Puente Alto (calles por definir)",
+   "cruce": [],
+   "detalle": "Chao Baches 2a etapa incluye Puente Alto (Meganoticias), sin calles.",
+   "fuente": "Meganoticias, 29-10-2026",
+   "url": "https://www.meganoticias.cl/nacional/535075-plan-chao-baches-ministerio-de-vivienda-y-urbanismo-ivan-poduje-5-comunas-que-tendran-prioridad-29-10-2026.html"
+  }
+ ],
+ "obras_y_cierres": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "anegamientos": [
+  {
+   "lugar": "Peñalolén/Puente Alto, comuna crítica 21-10-2026",
+   "cruce": [],
+   "detalle": "Puente Alto entre los puntos más complejos; clases suspendidas.",
+   "fuente": "El Desconcierto, 21-10-2026",
+   "url": "https://eldesconcierto.cl/actualidad/lluvias-santiago-dejan-anegamientos-y-evacuaciones-personas-cinco-comunas-suspenden-clases-n5463311"
+  }
+ ],
+ "robos_de_vehiculos": [
+  {
+   "lugar": "Puente Alto (portonazos/encerronas)",
+   "cruce": [],
+   "detalle": "Puente Alto: 691 casos en 2024 (3º); 4.700 denuncias de robo violento de vehículos en 2025 (2º).",
+   "fuente": "Meganoticias 01-09-2025 / La Tercera",
+   "url": "https://www.meganoticias.cl/nacional/497389-comunas-con-mas-encerronas-de-la-region-metropolitana-pdp-01-09-2025.html"
+  }
+ ],
+ "trafico": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Plaza de Puente Alto",
+   "categoria": "plaza",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Metro Plaza de Puente Alto (L4)",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Av. Concha y Toro",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Asfalto desprendido."
+  },
+  {
+   "nombre": "Mall Plaza Tobalaba",
+   "categoria": "mall",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Av. Camilo Henríquez",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Cajón del Maipo (entrada)",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Hospital Sótero del Río",
+   "categoria": "hospital",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Av. Gabriela",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Parque Juan Pablo II",
+   "categoria": "parque",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  }
+ ],
+ "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+ "ideas_mision": [
+  "[IDEA] Grabar un hoyo de Concha y Toro y subirlo antes de que el alcalde lo vea",
+  "[IDEA] Pasar una encerrona con un queque de cumpleaños",
+  "[IDEA] Llevar un ShishiGang sticker a la municipalidad"
+ ]
+}

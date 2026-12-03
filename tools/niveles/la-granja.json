@@ -1,0 +1,31 @@
+{
+ "levels": [],
+ "cfg": {
+  "comuna": "La Granja",
+  "alcalde": "Alcalde Arriagada-Volví",
+  "prop": "🔁",
+  "lema": "¡LA GRANJA: EL ALCALDE SIEMPRE VUELVE!",
+  "mayor": [
+   "Yo ya estuve aquí... en 1992",
+   "Este hoyo lo conozco hace 30 años",
+   "Volví, y traje la pala",
+   "Como les decía en el siglo pasado..."
+  ],
+  "orgullo": [
+   "¡La Granja: experiencia garantizada!",
+   "Alcalde de antes, de ahora y de siempre",
+   "Aquí volvemos como el boomerang",
+   "La Granja: tradición municipal",
+   "El que sabe, sabe (y vuelve)"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+ }
+}

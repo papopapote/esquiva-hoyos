@@ -1,0 +1,112 @@
+{
+ "comuna": "Renca",
+ "consultado": "2026-12-03",
+ "alcalde": {
+  "nombre_real": "Claudio Castro",
+  "partido": "no verificado",
+  "periodo": "2024-2028",
+  "fuente": "https://redgol.cl/tendencias/elecciones-todos-los-alcaldes-electos-en-la-region-metropolitana",
+  "anecdotas_divertidas": [
+   {
+    "hecho": "Al asumir en 2016 mandó quitar 'la lleva' del famoso cartel 'Renca la lleva' del cerro ('No más estigmatización'); el cartel quedó solo como 'Renca'.",
+    "url": "https://www.24horas.cl/nacional/letrero-renca-la-lleva-sufre-modificaciones-para-abaratar-costos-municipales-2231741",
+    "fecha": "2016-12"
+   },
+   {
+    "hecho": "Entrevista CNN Íntimo: dijo que 'Renca la lleva' fue un invento que estigmatizó la comuna.",
+    "url": "https://www.cnnchile.com/programas-completos/cnn-intimo-claudio-castro-renca-la-lleva/",
+    "fecha": "sin fecha visible"
+   }
+  ],
+  "rasgo_comico": "Alcalde del cartel: le saca letras a todo letrero que diga algo (Renca la lleva... pero ya no).",
+  "rasgos_publicos": "1) Reelecto 2021 con 92,77% (SIN VERIFICAR). 2) Cuenta pública 2022 menciona renovación Estadio Sarmiento. 3) Obras Túnel Lo Ruiz en su comuna."
+ },
+ "hoyos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "obras_y_cierres": [
+  {
+   "lugar": "Túnel Lo Ruiz (Renca-Quilicura, Nudo Quilicura)",
+   "cruce": [
+    "Lo Ruiz"
+   ],
+   "detalle": "20% de avance a julio 2026, término esperado 2029.",
+   "fuente": "g5noticias, 29-07-2026",
+   "url": "https://g5noticias.cl/2026/07/29/a-un-ano-de-su-inicio-de-obras-tunel-lo-ruiz-alcanza-20-de-avance-y-sella-acuerdo-clave-con-proveedores-de-tecnologia-y-gestion-de-transito/"
+  }
+ ],
+ "anegamientos": [
+  {
+   "lugar": "La Rambla con Antonio Gaudí",
+   "cruce": [
+    "La Rambla",
+    "Antonio Gaudí"
+   ],
+   "detalle": "Punto crítico Minvu por anegamiento.",
+   "fuente": "CNN Chile, jul-2026",
+   "url": "https://www.cnnchile.com/pais/los-22-puntos-criticos-que-resguarda-el-minvu-por-el-temporal-que-afectara-a-la-region-metropolitana-hay-riesgo-de-inundaciones-en-calles/"
+  }
+ ],
+ "robos_de_vehiculos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "trafico": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Estadio Sarmiento",
+   "categoria": "estadio",
+   "direccion": "",
+   "por_que": "Renovación citada en cuenta pública 2022."
+  },
+  {
+   "nombre": "Parque Palmeras",
+   "categoria": "parque",
+   "direccion": "",
+   "por_que": "Cierre perimetral inaugurado con Túnel Lo Ruiz (diarioestrategia)."
+  },
+  {
+   "nombre": "Cerro Renca",
+   "categoria": "parque",
+   "direccion": "",
+   "por_que": "Parque Metropolitano Cerro Renca [SIN VERIFICAR]."
+  },
+  {
+   "nombre": "Av. General Velásquez",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Eje con terceras pistas de Autopista Central."
+  },
+  {
+   "nombre": "Av. Dorsal",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Eje norte-sur [SIN VERIFICAR]."
+  }
+ ],
+ "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+ "ideas_mision": [
+  "[IDEA] Llevar una sandía fría al Estadio Sarmiento antes del partido",
+  "[IDEA] Cruzar La Rambla inundada sin mojar el cuaderno de votos",
+  "[IDEA] Entregar urna con 92% de votos al municipio"
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "comuna": "Las Condes",
+ "consultado": "2026-12-03",
+ "alcalde": {
+  "nombre_real": "Catalina San Martín",
+  "partido": "Ind. (candidatura 'transversal', The Clinic 16-10-2024)",
+  "periodo": "2024-2028",
+  "fuente": "https://www.theclinic.cl/2024/10/16/catalina-san-martin-postulante-independiente-por-las-condes-estoy-contenta-con-que-esta-candidatura-sea-transversal/",
+  "anecdotas_divertidas": [
+   {
+    "hecho": "Tras el aluvión de San Carlos de Apoquindo le dijo al gobernador Orrego 'Si quieren pelear, salgan de Las Condes, por favor' y se enredó en una pugna de fotos con barro 'hasta la rodilla'.",
+    "url": "https://www.cooperativa.cl/noticias/pais/desastres-naturales/inundaciones/financiar-ideas-sacarse-fotos-la-pugna-entre-gobernador-y-alcaldesa/2026-10-13/110746.html",
+    "fecha": "2026-10-13"
+   }
+  ],
+  "rasgo_comico": "Alcaldesa del 'salgan de Las Condes': echa a todos los que vienen a pelear.",
+  "rasgos_publicos": "1) Ganó a Cubillos en 2024 (La Tercera). 2) Farmacia comunal con rechazo de concejales RN (Emol 19-11-2026). 3) Choque con Orrego por aluvión y Cogrid (The Clinic 13-10-2026). 4) Gallito por contribuciones (La Tercera)."
+ },
+ "hoyos": [
+  {
+   "lugar": "Av. Américo Vespucio, pista de buses (tramo AVO)",
+   "cruce": [
+    "Américo Vespucio"
+   ],
+   "detalle": "Municipio acusa MOP por baches y pavimento deteriorado, sin licitación activa (nov-2025 según buscador).",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/avo-ha-sido-un-dolor-de-cabeza-las-condes-apunta-al-mop-por-mal-estado-de-un-tramo-de-avenida-americo-vespucio/"
+  }
+ ],
+ "obras_y_cierres": [
+  {
+   "lugar": "Av. Tobalaba",
+   "cruce": [
+    "Tobalaba"
+   ],
+   "detalle": "Repavimentación hasta feb-2026 [comuna SIN VERIFICAR].",
+   "fuente": "En Cancha, 15-10-2025",
+   "url": "https://www.encancha.cl/enlahora/movilidad/2025/10/15/anuncian-desvios-en-importante-avenida-de-la-region-metropolitana-estos-recorridos-de-red-se-veran-afectados-hasta-febrero/"
+  }
+ ],
+ "anegamientos": [
+  {
+   "lugar": "Aluvión / tormenta en Las Condes",
+   "cruce": [],
+   "detalle": "Aluvión en Las Condes oct-2026; polémica Orrego-San Martín. Sin calles específicas.",
+   "fuente": "Emol / The Clinic, 13 y 14-10-2026",
+   "url": "https://www.emol.com/noticias/Nacional/2026/10/14/1214067/tormenta-santiago-providencia-las-condes.html"
+  }
+ ],
+ "robos_de_vehiculos": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "trafico": [
+  {
+   "lugar": "no encontrado",
+   "cruce": [],
+   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+   "fuente": "-",
+   "url": ""
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "Parque Arauco",
+   "categoria": "mall",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Metro Escuela Militar",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Metro Manquehue",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Metro Alcántara",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Metro Tobalaba",
+   "categoria": "metro",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Sanhattan (El Golf)",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Parque Padre Hurtado",
+   "categoria": "parque",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Av. Apoquindo",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  },
+  {
+   "nombre": "Farmacia Comunal",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "Proyecto 2026 de la alcaldesa (Emol)."
+  },
+  {
+   "nombre": "Av. Kennedy",
+   "categoria": "icono",
+   "direccion": "",
+   "por_que": "[SIN VERIFICAR]"
+  }
+ ],
+ "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+ "ideas_mision": [
+  "[IDEA] Llevar un remedio de la farmacia comunal a Apoquindo sin que el concejal RN lo rechace",
+  "[IDEA] Cruzar Av. Vespucio con baches en la pista de buses",
+  "[IDEA] Evitar el aluvión con un cafecito de Sanhattan"
+ ]
+}

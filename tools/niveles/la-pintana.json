@@ -1,0 +1,31 @@
+{
+ "levels": [],
+ "cfg": {
+  "comuna": "La Pintana",
+  "alcalde": "Alcaldesa Pizarro-Koleston",
+  "prop": "🐦",
+  "lema": "¡LA PINTANA: TENDENCIA EN REDES!",
+  "mayor": [
+   "Lo tuiteo y es tendencia",
+   "Este hoyo va a ser trending topic",
+   "Un tuit y se arregla todo",
+   "#LaPintanaAprueba el bacheo"
+  ],
+  "orgullo": [
+   "¡La Pintana: siempre en tendencia!",
+   "Aquí un tuit vale más que mil decretos",
+   "Comuna verde y viral",
+   "La Pintana: la más comentada",
+   "Retuitea si te gusta el pavimento"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+ }
+}
