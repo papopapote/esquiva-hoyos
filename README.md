@@ -61,6 +61,17 @@ Decisión del usuario: las 34 comunas del Gran Santiago (32 de la provincia de S
 - Pedido 2026-12-03: calles más anchas (pista 3,3 → 4,4 m) y línea del GPS más gruesa (1,8 → 3,2). Afecta también a Maipú; bot OK en Maipú (3 niveles).
 - Hallazgo: casi no se publican hoyos con calle y cruce fuera de Maipú; donde no hay fuente, los hoyos son simulados (igual que en Maipú).
 
+
+### Cierre 2026-12-03: Gran Santiago completo (35 comunas)
+- **En línea:** Maipú + 34 comunas (32 de la provincia de Santiago + Puente Alto, San Bernardo, Padre Hurtado), 3 niveles cada una, todas probadas con el bot (`tools/run_bot.sh <slug>`).
+- **Multiverso de SHILE:** portada y aviso dejan claro que son caricaturas ficticias. **Contador:** GoatCounter `esquivahoyos` (sin cookies, ruta por comuna).
+- **Alcaldes:** solo Todonovic (Maipú) es musculoso y hace todas las pegas. Los demás tienen terno/banda, una escena literal de su comuna (Caperucita en El Bosque, granjero en La Granja, sopaipillas en Santiago, toldo azul en Estación Central, conde en Las Condes, ñuñoíno con suéter en Ñuñoa...), una sola acción (en vivo / detiene pacos / anula partes) y 2 apariciones por nivel. Datos en `tools/niveles/alcaldes_rasgo.py`.
+- **Memes reales** de 12 alcaldes en `investigacion/comunas/<slug>.json` → `alcalde.memes` (con URL; los vistos solo en resumen del buscador van [SIN VERIFICAR]); 10 usados como frase. Excluidos: físico, sexual, salud, personas en situación de calle.
+- **Niveles automáticos** (`AUTO=1` en `tools/build_comuna.py`) para la tanda 2: puntos de partida y meta elegidos de los lugares OSM a 1,6–3,2 km. Para cambiar solo textos/parodias sin regenerar el mapa: `python3 -I tools/patch_cfg.py <slug>`.
+- **Calles más anchas** (LW 4.4) y línea GPS más gruesa.
+
+**Próximos pasos:** revisar a mano los puntos de partida y meta automáticos para usar lugares más emblemáticos; buscar hoyos reales fuera de Maipú (hoy la mayoría son simulados); monetización opcional (botón de donación, espacio para auspiciador), pendiente de confirmar.
+
 ## Controles
 - **Táctil:** el auto acelera solo. Arrastra el dedo para moverte de pista. En cada cruce aparecen ⬅ ⬆ ➡ con el nombre de la calle; si no eliges, sigue el GPS (que respeta los sentidos). Botón **FRENO** (o dos dedos).
 - **Teclado:** ← → pista · ↑ acelerar · ↓ / Espacio frenar · A / W / D girar en el cruce · P pausa · M sonido.
