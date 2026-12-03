@@ -232,6 +232,7 @@ if os.environ.get('AUTO') and not LEVELS:
         k = kind(p)
         if k not in ('metro', 'muni') and len(p['nombre'].split()) < 2: k = None   # nombres genéricos ('Tren', 'Lincoln')
         if p.get('osm', {}).get('historic') == 'memorial' or p.get('osm', {}).get('memorial'): k = None
+        if re.search(r'(?i)cementerio|recuerdo|memorial|sitio de memoria|cárcel|penitenciari|hospital|cesfam|cuartel|comisar', p['nombre']): k = None
         if k and inBB(p['lat'], p['lon']) and p['nombre'] not in C and len(p['nombre']) < 48: C[p['nombre']] = (k, p)
     munis = sorted((n for n, v in C.items() if v[0] == 'muni'), key=lambda n: (not n.startswith('Ilustre'), len(n)))
     for n in munis[1:]: del C[n]

@@ -1,5 +1,30 @@
 {
- "levels": [],
+ "levels": [
+  {
+   "id": "feria",
+   "name": "Huevos de Feria Artesanal",
+   "frm": "Feria Artesanal",
+   "to": "Parque Urbano Bicentenario de la Infancia",
+   "cargo": "huevos",
+   "feria": true
+  },
+  {
+   "id": "sopa",
+   "name": "Sopaipillas con lluvia en Recoleta",
+   "frm": "Metro Einstein",
+   "to": "Parque Mahuidahue",
+   "cargo": "sopaipillas",
+   "rain": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en Recoleta",
+   "frm": "Ilustre Municipalidad de Recoleta",
+   "to": "Estadio Chacabuco",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
  "cfg": {
   "comuna": "Recoleta",
   "alcalde": "Alcalde Farmacius Popular",
@@ -26,6 +51,16 @@
    "¡Escolten mi maletín, quedó solito!",
    "Necesito un informe sobre el color de las micros"
   ],
-  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "story": {
+   "feria": "La abuela necesita una docena de huevos de Feria Artesanal y los espera en Parque Urbano Bicentenario de la Infancia. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Farmacius Popular anda por ahí haciendo de todo.",
+   "sopa": "Llueve en Recoleta: tiempo de sopaipillas. Llévalas crocantes de Metro Einstein a Parque Mahuidahue sin que se pongan aguachentas. Ojo con las calles que se anegan.",
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Recoleta y su dueña lo espera en Estadio Chacabuco. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "feria": "🥚 ¡Huevos sanos para la abuela! 💊",
+   "sopa": "🟠 ¡Sopaipillas crocantes! 💊",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 💊"
+  }
  }
 }

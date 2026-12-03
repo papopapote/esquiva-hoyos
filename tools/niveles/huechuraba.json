@@ -1,5 +1,30 @@
 {
- "levels": [],
+ "levels": [
+  {
+   "id": "feria",
+   "name": "Huevos de Feria Pablo Neruda",
+   "frm": "Feria Pablo Neruda",
+   "to": "Parque Noruega",
+   "cargo": "huevos",
+   "feria": true
+  },
+  {
+   "id": "sopa",
+   "name": "Sopaipillas con lluvia en Huechuraba",
+   "frm": "Mall Plaza Norte",
+   "to": "Parque Avenida Pedro Fontova",
+   "cargo": "sopaipillas",
+   "rain": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en Huechuraba",
+   "frm": "Ilustre Municipalidad de Huechuraba",
+   "to": "Parque Huechuraba",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
  "cfg": {
   "comuna": "Huechuraba",
   "alcalde": "Alcalde Luksic-Títere",
@@ -26,6 +51,16 @@
    "¡Escolten mi maletín, quedó solito!",
    "Necesito un informe sobre el color de las micros"
   ],
-  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "story": {
+   "feria": "La abuela necesita una docena de huevos de Feria Pablo Neruda y los espera en Parque Noruega. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Luksic-Títere anda por ahí haciendo de todo.",
+   "sopa": "Llueve en Huechuraba: tiempo de sopaipillas. Llévalas crocantes de Mall Plaza Norte a Parque Avenida Pedro Fontova sin que se pongan aguachentas. Ojo con las calles que se anegan.",
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Huechuraba y su dueña lo espera en Parque Huechuraba. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "feria": "🥚 ¡Huevos sanos para la abuela! 🧸",
+   "sopa": "🟠 ¡Sopaipillas crocantes! 🧸",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🧸"
+  }
  }
 }

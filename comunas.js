@@ -3,7 +3,7 @@ window.COMUNAS = [
  {s:'maipu', n:'Maipú', ok:1}, {s:'cerrillos', n:'Cerrillos', ok:1}, {s:'estacion-central', n:'Estación Central', ok:1}, {s:'santiago', n:'Santiago', ok:1},
  {s:'quinta-normal', n:'Quinta Normal', ok:1}, {s:'pudahuel', n:'Pudahuel', ok:1}, {s:'padre-hurtado', n:'Padre Hurtado', ok:1}, {s:'lo-espejo', n:'Lo Espejo', ok:1},
  {s:'pedro-aguirre-cerda', n:'Pedro Aguirre Cerda', ok:1},
- {s:'cerro-navia', n:'Cerro Navia'}, {s:'lo-prado', n:'Lo Prado'}, {s:'renca', n:'Renca'}, {s:'quilicura', n:'Quilicura'}, {s:'conchali', n:'Conchalí'},
+ {s:'cerro-navia', n:'Cerro Navia', ok:1}, {s:'lo-prado', n:'Lo Prado', ok:1}, {s:'renca', n:'Renca', ok:1}, {s:'quilicura', n:'Quilicura', ok:1}, {s:'conchali', n:'Conchalí', ok:1},
  {s:'independencia', n:'Independencia'}, {s:'recoleta', n:'Recoleta'}, {s:'huechuraba', n:'Huechuraba'}, {s:'providencia', n:'Providencia'},
  {s:'nunoa', n:'Ñuñoa'}, {s:'las-condes', n:'Las Condes'}, {s:'vitacura', n:'Vitacura'}, {s:'lo-barnechea', n:'Lo Barnechea'}, {s:'la-reina', n:'La Reina'},
  {s:'penalolen', n:'Peñalolén'}, {s:'macul', n:'Macul'}, {s:'san-miguel', n:'San Miguel'}, {s:'san-joaquin', n:'San Joaquín'}, {s:'la-cisterna', n:'La Cisterna'},
