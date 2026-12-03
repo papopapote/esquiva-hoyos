@@ -30,6 +30,10 @@
   "prop": "🪧",
   "lema": "¡SAN MIGUEL: CAMBIAMOS EL LETRERO!",
   "mayor": [
+   "¡Derroto al dragón del bache!",
+   "¡Derroto al dragón del bache!",
+   "¡Le cambio el nombre a su calle, a luca!",
+   "¡Le cambio el nombre a su calle, a luca!",
    "Este hoyo ahora se llama \"Salesianos\"",
    "Votamos 5 a 4 el nombre del bache",
    "Cambio de letrero en curso",
@@ -60,6 +64,15 @@
    "torta": "🎂 ¡Feliz cumpleaños, tía! 🪧",
    "novia": "💒 ¡Sí, acepto! 🪧",
    "noche": "😼 ¡Michi rescatado y General sin medallas! 🪧"
+  },
+  "efecto": "escritorio",
+  "color": "#e17055",
+  "sub": "Le cambia el nombre a todo: tu parte ahora se llama \"Salesianos\".",
+  "escena": {
+   "toldo": "#e17055",
+   "items": "🐉⚔️🛡️",
+   "cartel": "SAN MIGUEL VS. EL DRAGÓN",
+   "gorro": "🪖"
   }
  }
 }

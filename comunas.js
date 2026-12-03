@@ -4,9 +4,9 @@ window.COMUNAS = [
  {s:'quinta-normal', n:'Quinta Normal', ok:1}, {s:'pudahuel', n:'Pudahuel', ok:1}, {s:'padre-hurtado', n:'Padre Hurtado', ok:1}, {s:'lo-espejo', n:'Lo Espejo', ok:1},
  {s:'pedro-aguirre-cerda', n:'Pedro Aguirre Cerda', ok:1},
  {s:'cerro-navia', n:'Cerro Navia', ok:1}, {s:'lo-prado', n:'Lo Prado', ok:1}, {s:'renca', n:'Renca', ok:1}, {s:'quilicura', n:'Quilicura', ok:1}, {s:'conchali', n:'Conchalí', ok:1},
- {s:'independencia', n:'Independencia'}, {s:'recoleta', n:'Recoleta', ok:1}, {s:'huechuraba', n:'Huechuraba', ok:1}, {s:'providencia', n:'Providencia'},
+ {s:'independencia', n:'Independencia', ok:1}, {s:'recoleta', n:'Recoleta', ok:1}, {s:'huechuraba', n:'Huechuraba', ok:1}, {s:'providencia', n:'Providencia', ok:1},
  {s:'nunoa', n:'Ñuñoa', ok:1}, {s:'las-condes', n:'Las Condes', ok:1}, {s:'vitacura', n:'Vitacura'}, {s:'lo-barnechea', n:'Lo Barnechea'}, {s:'la-reina', n:'La Reina', ok:1},
  {s:'penalolen', n:'Peñalolén', ok:1}, {s:'macul', n:'Macul', ok:1}, {s:'san-miguel', n:'San Miguel', ok:1}, {s:'san-joaquin', n:'San Joaquín', ok:1}, {s:'la-cisterna', n:'La Cisterna'},
- {s:'la-granja', n:'La Granja'}, {s:'san-ramon', n:'San Ramón'}, {s:'el-bosque', n:'El Bosque'}, {s:'la-pintana', n:'La Pintana'}, {s:'la-florida', n:'La Florida'},
+ {s:'la-granja', n:'La Granja', ok:1}, {s:'san-ramon', n:'San Ramón', ok:1}, {s:'el-bosque', n:'El Bosque', ok:1}, {s:'la-pintana', n:'La Pintana', ok:1}, {s:'la-florida', n:'La Florida', ok:1},
  {s:'puente-alto', n:'Puente Alto'}, {s:'san-bernardo', n:'San Bernardo'}
 ];

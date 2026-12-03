@@ -31,6 +31,10 @@
   "prop": "🤳",
   "lema": "¡ÑUÑOA: LA REJA QUEDÓ PEOR!",
   "mayor": [
+   "¡Ñoquis con doble Ñ, solo en Ñuñoa!",
+   "¡Ñoquis con doble Ñ, solo en Ñuñoa!",
+   "¡Café, poesía y cuidado con la reja!",
+   "¡Café, poesía y cuidado con la reja!",
    "No saben cómo quedó la reja...",
    "Grabando la fiscalización con mi propio celu",
    "Este hoyo me lo autotrolleo",
@@ -61,6 +65,15 @@
    "feria": "🥚 ¡Huevos sanos para la abuela! 🤳",
    "novia": "💒 ¡Sí, acepto! 🤳",
    "noche": "😼 ¡Michi rescatado y General sin medallas! 🤳"
+  },
+  "efecto": "selfie",
+  "color": "#0984e3",
+  "sub": "Fiscaliza con su propio celular. Ojo con las rejas.",
+  "escena": {
+   "toldo": "#0984e3",
+   "items": "🥟🥟🔠",
+   "cartel": "ÑOQUIS DEL 29 (CON Ñ)",
+   "gorro": "👨‍🍳"
   }
  }
 }

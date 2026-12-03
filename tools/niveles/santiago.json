@@ -30,6 +30,8 @@
   "lema": "¡SANTIAGO: EL CENTRO DE TODO (Y DE LOS TACOS)!",
   "creditos": "Hoyos, obras y anegamientos: prensa (ver investigacion/comunas/santiago.json)",
   "mayor": [
+   "¡Sopaipillas calientitas, casera!",
+   "¡Sopaipillas calientitas, casera!",
    "¡Un, dos, tres... y vuelta! Ensayando la cueca",
    "Mi perro Morochito es jefe de seguridad",
    "¡Fuera los toldos azules! ...menos el de Morochito",
@@ -61,6 +63,15 @@
    "novia": "💒 ¡Sí, acepto! (y pie de cueca a la salida)",
    "noche": "😼 ¡Michi en el cerro y General sin medallas!"
   },
-  "prop": "🐕"
+  "prop": "🐕",
+  "efecto": "selfie",
+  "color": "#2c3e50",
+  "sub": "Ensaya cueca en redes con Morochito, su perro jefe de Seguridad.",
+  "escena": {
+   "toldo": "#d63031",
+   "items": "🟠🟠🌶️",
+   "cartel": "SOPAIPILLAS $300",
+   "gorro": ""
+  }
  }
 }

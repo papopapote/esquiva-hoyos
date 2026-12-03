@@ -31,6 +31,8 @@
   "prop": "🎩",
   "lema": "¡SAN JOAQUÍN: AQUÍ HASTA LOS HOYOS DESAPARECEN!",
   "mayor": [
+   "¡Damas y caballeros, el hoyo invisible!",
+   "¡Damas y caballeros, el hoyo invisible!",
    "¡Abracadabra! ...el hoyo sigue ahí",
    "Del sombrero saco una cuadrilla",
    "Show de magia y circo en el parque",
@@ -61,6 +63,15 @@
    "feria": "🥚 ¡Huevos sanos para la abuela! 🎩",
    "novia": "💒 ¡Sí, acepto! 🎩",
    "noche": "😼 ¡Michi rescatado y General sin medallas! 🎩"
+  },
+  "efecto": "selfie",
+  "color": "#fd79a8",
+  "sub": "Alcalde mago: ¡ta-dá! aparecen churus del sombrero.",
+  "escena": {
+   "toldo": "#fd79a8",
+   "items": "🎪🐇🎩",
+   "cartel": "CIRCO MUNICIPAL",
+   "gorro": "🎩"
   }
  }
 }

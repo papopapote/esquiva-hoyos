@@ -30,6 +30,10 @@
   "lema": "¡PUDAHUEL: LA PUERTA DE CHILE AL MUNDO!",
   "creditos": "Obras, anegamientos y encerronas: prensa local (ver investigacion/comunas/pudahuel.json)",
   "mayor": [
+   "¡Adopte un pudú, es el emblema!",
+   "¡Adopte un pudú, es el emblema!",
+   "¡Pasajeros con destino al Audax, embarquen!",
+   "¡Pasajeros con destino al Audax, embarquen!",
    "¿Ese fichaje lo pidió el técnico o los representantes?",
    "¡Golazo de bacheo!",
    "Con este charco, el Audax entrena natación",
@@ -61,6 +65,15 @@
    "sopa": "🟠 ¡Sopaipillas crocantes en el parque inundable!",
    "noche": "😼 ¡Michi en casa y General sin medallas!"
   },
-  "prop": "⚽"
+  "prop": "⚽",
+  "efecto": "transito",
+  "color": "#27ae60",
+  "sub": "Hincha del Audax: le cobra fuera de juego hasta a los pacos.",
+  "escena": {
+   "toldo": "#27ae60",
+   "items": "🦌🦌🌿",
+   "cartel": "PUDÚ-AHUEL",
+   "gorro": ""
+  }
  }
 }

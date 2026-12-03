@@ -1,11 +1,40 @@
 {
- "levels": [],
+ "levels": [
+  {
+   "id": "feria",
+   "name": "Huevos de Feria El Pino",
+   "frm": "Feria El Pino",
+   "to": "Estadio Santa Laura-Universidad SEK",
+   "cargo": "huevos",
+   "feria": true
+  },
+  {
+   "id": "sopa",
+   "name": "Sopaipillas con lluvia en Independencia",
+   "frm": "Metro Plaza Chacabuco",
+   "to": "Parque de la Sustentabilidad Juan Antonio Ríos",
+   "cargo": "sopaipillas",
+   "rain": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en Independencia",
+   "frm": "Ilustre Municipalidad de Independencia",
+   "to": "Hipódromo Chile",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
  "cfg": {
   "comuna": "Independencia",
   "alcalde": "Alcalde Iglesias-Multón",
   "prop": "🧾",
   "lema": "¡INDEPENDENCIA: AQUÍ LA FIESTA TERMINA A LAS 12!",
   "mayor": [
+   "¡Viva la independencia... de los hoyos!",
+   "¡Viva la independencia... de los hoyos!",
+   "¡Silencio, que corren los caballos!",
+   "¡Silencio, que corren los caballos!",
    "¡Toc toc! Fiscalización de ruidos molestos",
    "Este hoyo hace mucho ruido: ¡multa!",
    "Rompa la multa si quiere, tengo más",
@@ -26,6 +55,25 @@
    "¡Escolten mi maletín, quedó solito!",
    "Necesito un informe sobre el color de las micros"
   ],
-  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "story": {
+   "feria": "La abuela necesita una docena de huevos de Feria El Pino y los espera en Estadio Santa Laura-Universidad SEK. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Iglesias-Multón anda por ahí haciendo de todo.",
+   "sopa": "Llueve en Independencia: tiempo de sopaipillas. Llévalas crocantes de Metro Plaza Chacabuco a Parque de la Sustentabilidad Juan Antonio Ríos sin que se pongan aguachentas. Ojo con las calles que se anegan.",
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Independencia y su dueña lo espera en Hipódromo Chile. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "feria": "🥚 ¡Huevos sanos para la abuela! 🧾",
+   "sopa": "🟠 ¡Sopaipillas crocantes! 🧾",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🧾"
+  },
+  "efecto": "transito",
+  "color": "#2d3436",
+  "sub": "Fiscalizador de fiestas: a los pacos también les cursa multa.",
+  "escena": {
+   "toldo": "#d52b1e",
+   "items": "🎆🇨🇱🥁",
+   "cartel": "¡INDEPENDÍZATE!",
+   "gorro": ""
+  }
  }
 }

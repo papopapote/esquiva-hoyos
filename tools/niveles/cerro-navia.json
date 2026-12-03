@@ -31,6 +31,10 @@
   "prop": "📸",
   "lema": "¡CERRO NAVIA: SALUDOS PROTOCOLARES A TODO EL MUNDO!",
   "mayor": [
+   "¡Despegamos desde el cerro, vecinos!",
+   "¡Despegamos desde el cerro, vecinos!",
+   "¡Saludos protocolares desde la feria!",
+   "¡Saludos protocolares desde la feria!",
    "¡Saludo protocolar a este hoyo!",
    "Esto lo discuto en vivo en la tele",
    "¿Quién se estacionó en MI estacionamiento?",
@@ -61,6 +65,15 @@
    "feria": "🥚 ¡Huevos sanos para la abuela! 📸",
    "novia": "💒 ¡Sí, acepto! 📸",
    "noche": "😼 ¡Michi rescatado y General sin medallas! 📸"
+  },
+  "efecto": "selfie",
+  "color": "#d35400",
+  "sub": "Discute en vivo en la tele y manda saludos protocolares a todo el mundo.",
+  "escena": {
+   "toldo": "#d35400",
+   "items": "🚀🛸🌌",
+   "cartel": "CERRO NAVE-ESPACIAL",
+   "gorro": "👨‍🚀"
   }
  }
 }

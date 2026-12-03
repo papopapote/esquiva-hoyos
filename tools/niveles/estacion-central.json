@@ -30,6 +30,8 @@
   "lema": "¡ESTACIÓN CENTRAL: AQUÍ PARAN TODOS LOS TRENES!",
   "creditos": "Hoyos, obras y anegamientos: prensa local (ver investigacion/comunas/estacion-central.json)",
   "mayor": [
+   "¡A luca, a luca, llévelo!",
+   "¡A luca, a luca, llévelo!",
    "¡Ese cartel NO me representa en absoluto!",
    "¡Corte de cadenas gratis!",
    "Peluquería canina municipal: ¡pase con su quiltro!",
@@ -61,6 +63,15 @@
    "michi": "😻 ¡Michi a bordo! «Ese cartel no me representa»",
    "sopa": "🟠 ¡Sopaipillas crocantes en el Artequin!",
    "noche": "😼 ¡Michi universitario rescatado!"
+  },
+  "efecto": "escritorio",
+  "color": "#8e44ad",
+  "sub": "Corta cadenas, corrige los carteles de la tele y tiene peluquería canina.",
+  "escena": {
+   "toldo": "#1e6fd9",
+   "items": "🧦📱🕶️",
+   "cartel": "TODO A LUCA",
+   "gorro": ""
   }
  }
 }

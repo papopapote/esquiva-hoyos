@@ -31,6 +31,10 @@
   "prop": "🐶",
   "lema": "¡LO PRADO: TERRITORIO GUAU!",
   "mayor": [
+   "¡Aquí pastan las vacas, como debe ser!",
+   "¡Aquí pastan las vacas, como debe ser!",
+   "¡Baño y corte para su quiltro!",
+   "¡Baño y corte para su quiltro!",
    "¡Me querello contra este hoyo por maltrato animal!",
    "Ningún perrito pisa un bache en mi comuna",
    "Guau guau, vecinos",
@@ -61,6 +65,15 @@
    "feria": "🥚 ¡Huevos sanos para la abuela! 🐶",
    "sopa": "🟠 ¡Sopaipillas crocantes! 🐶",
    "noche": "😼 ¡Michi rescatado y General sin medallas! 🐶"
+  },
+  "efecto": "transito",
+  "color": "#a0522d",
+  "sub": "Defensor de los perritos: se querella contra los pacos que asusten a un quiltro.",
+  "escena": {
+   "toldo": "#7cb342",
+   "items": "🐄🌼🐑",
+   "cartel": "UN PRADO DE VERDAD",
+   "gorro": "👒"
   }
  }
 }

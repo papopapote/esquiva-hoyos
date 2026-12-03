@@ -1,11 +1,40 @@
 {
- "levels": [],
+ "levels": [
+  {
+   "id": "feria",
+   "name": "Huevos de Feria Parque Bustamante",
+   "frm": "Feria Parque Bustamante",
+   "to": "Parque Inés de Suárez",
+   "cargo": "huevos",
+   "feria": true
+  },
+  {
+   "id": "sopa",
+   "name": "Sopaipillas con lluvia en Providencia",
+   "frm": "Metro Inés de Suárez",
+   "to": "Parque Uruguay",
+   "cargo": "sopaipillas",
+   "rain": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en Providencia",
+   "frm": "Ilustre Municipalidad de Providencia",
+   "to": "Parque Canal San Carlos",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
  "cfg": {
   "comuna": "Providencia",
   "alcalde": "Alcalde Bellolio-Pincho",
   "prop": "🍢",
   "lema": "¡PROVIDENCIA: CAPITAL DEL ANTICUCHO!",
   "mayor": [
+   "¡Que la Providencia tape este hoyo!",
+   "¡Que la Providencia tape este hoyo!",
+   "¡Anticucho con nota 7!",
+   "¡Anticucho con nota 7!",
    "Este anticucho tiene nota 6,5",
    "Al hoyo le falta sal",
    "Jurado oficial de la Batalla del Anticucho",
@@ -26,6 +55,25 @@
    "¡Escolten mi maletín, quedó solito!",
    "Necesito un informe sobre el color de las micros"
   ],
-  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "story": {
+   "feria": "La abuela necesita una docena de huevos de Feria Parque Bustamante y los espera en Parque Inés de Suárez. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Bellolio-Pincho anda por ahí haciendo de todo.",
+   "sopa": "Llueve en Providencia: tiempo de sopaipillas. Llévalas crocantes de Metro Inés de Suárez a Parque Uruguay sin que se pongan aguachentas. Ojo con las calles que se anegan.",
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Providencia y su dueña lo espera en Parque Canal San Carlos. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "feria": "🥚 ¡Huevos sanos para la abuela! 🍢",
+   "sopa": "🟠 ¡Sopaipillas crocantes! 🍢",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🍢"
+  },
+  "efecto": "escritorio",
+  "color": "#5f27cd",
+  "sub": "Jurado de la Batalla del Anticucho: evalúa pinchos y anula partes.",
+  "escena": {
+   "toldo": "#bbdefb",
+   "items": "😇☁️🌈",
+   "cartel": "DIVINA PROVIDENCIA",
+   "gorro": "😇"
+  }
  }
 }

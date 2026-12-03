@@ -1,11 +1,38 @@
 {
- "levels": [],
+ "levels": [
+  {
+   "id": "feria",
+   "name": "Huevos de Feria Mayo",
+   "frm": "Feria Mayo",
+   "to": "Parque La Bandera",
+   "cargo": "huevos",
+   "feria": true
+  },
+  {
+   "id": "sopa",
+   "name": "Sopaipillas con lluvia en San Ramón",
+   "frm": "Metro San Ramón",
+   "to": "Parque El Crepúsculo",
+   "cargo": "sopaipillas",
+   "rain": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en San Ramón",
+   "frm": "Ilustre Municipalidad de San Ramón",
+   "to": "Parque Fernández Albano",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
  "cfg": {
   "comuna": "San Ramón",
   "alcalde": "Alcalde Toro (¿el verdadero?)",
   "prop": "🎭",
   "lema": "¡SAN RAMÓN: AQUÍ HAY UN SOLO ALCALDE (CREO)!",
   "mayor": [
+   "¡Yo soy el original, el del espejo es el otro!",
+   "¡Yo soy el original, el del espejo es el otro!",
    "¡Yo soy el verdadero!",
    "No le crea al del WhatsApp",
    "Mi foto de perfil es auténtica",
@@ -26,6 +53,25 @@
    "¡Escolten mi maletín, quedó solito!",
    "Necesito un informe sobre el color de las micros"
   ],
-  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "efecto": "transito",
+  "color": "#2c2c54",
+  "sub": "¿Es el verdadero o el impostor? Los pacos no saben a quién obedecer.",
+  "escena": {
+   "toldo": "#2c2c54",
+   "items": "🪞🎭🪞",
+   "cartel": "¿CUÁL SOY YO?",
+   "gorro": ""
+  },
+  "story": {
+   "feria": "La abuela necesita una docena de huevos de Feria Mayo y los espera en Parque La Bandera. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Toro (¿el verdadero?) anda por ahí haciendo de todo.",
+   "sopa": "Llueve en San Ramón: tiempo de sopaipillas. Llévalas crocantes de Metro San Ramón a Parque El Crepúsculo sin que se pongan aguachentas. Ojo con las calles que se anegan.",
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de San Ramón y su dueña lo espera en Parque Fernández Albano. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "feria": "🥚 ¡Huevos sanos para la abuela! 🎭",
+   "sopa": "🟠 ¡Sopaipillas crocantes! 🎭",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🎭"
+  }
  }
 }

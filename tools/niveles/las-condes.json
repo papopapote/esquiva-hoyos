@@ -31,6 +31,10 @@
   "prop": "🚪",
   "lema": "¡LAS CONDES: SI QUIEREN PELEAR, SALGAN!",
   "mayor": [
+   "¡Bienvenidos a mi castillo... salgan de mi castillo!",
+   "¡Bienvenidos a mi castillo... salgan de mi castillo!",
+   "¡Si quieren pelear, salgan de la fila!",
+   "¡Si quieren pelear, salgan de la fila!",
    "Si quieren pelear, ¡salgan de Las Condes!",
    "Este hoyo no es de aquí, ¡que salga!",
    "Aquí no se discute: se bachea",
@@ -61,6 +65,15 @@
    "feria": "🥚 ¡Huevos sanos para la abuela! 🚪",
    "sopa": "🟠 ¡Sopaipillas crocantes! 🚪",
    "noche": "😼 ¡Michi rescatado y General sin medallas! 🚪"
+  },
+  "efecto": "transito",
+  "color": "#1e3799",
+  "sub": "\"Si quieren pelear, salgan de Las Condes\": echa a los pacos.",
+  "escena": {
+   "toldo": "#4a148c",
+   "items": "🏰🦇🍷",
+   "cartel": "CASTILLO DEL CONDE",
+   "gorro": "🧛"
   }
  }
 }

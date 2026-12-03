@@ -30,6 +30,10 @@
   "prop": "🗳️",
   "lema": "¡PEÑALOLÉN: CADA VOTO CUENTA (123 VECES)!",
   "mayor": [
+   "¡Una peña con empanadas y guitarreo!",
+   "¡Una peña con empanadas y guitarreo!",
+   "¡Parapente desde el cerro y recuento abajo!",
+   "¡Parapente desde el cerro y recuento abajo!",
    "Ganamos por 123 votos... déjenme contarlos de nuevo",
    "Este hoyo se decide por un voto",
    "¿Recuento? ¡Recuento!",
@@ -60,6 +64,15 @@
    "torta": "🎂 ¡Feliz cumpleaños, tía! 🗳️",
    "novia": "💒 ¡Sí, acepto! 🗳️",
    "noche": "😼 ¡Michi rescatado y General sin medallas! 🗳️"
+  },
+  "efecto": "escritorio",
+  "color": "#00b894",
+  "sub": "Ganó por 123 votos: recuenta tus partes hasta que den cero.",
+  "escena": {
+   "toldo": "#8d6e63",
+   "items": "🎸🥟🪕",
+   "cartel": "PEÑA-LOLÉN FOLCLÓRICA",
+   "gorro": ""
   }
  }
 }

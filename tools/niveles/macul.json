@@ -31,6 +31,8 @@
   "prop": "📋",
   "lema": "¡MACUL: LA COMUNA MÁS ALBA!",
   "mayor": [
+   "¡Pásala, pásala! ¡Táctica!",
+   "¡Pásala, pásala! ¡Táctica!",
    "¡Formación 4-4-2 contra los baches!",
    "Pizarra táctica: el hoyo va por la izquierda",
    "¡Pita, pita!",
@@ -61,6 +63,15 @@
    "feria": "🥚 ¡Huevos sanos para la abuela! 📋",
    "sopa": "🟠 ¡Sopaipillas crocantes! 📋",
    "noche": "😼 ¡Michi rescatado y General sin medallas! 📋"
+  },
+  "efecto": "transito",
+  "color": "#ffffff",
+  "sub": "Alcalde-DT: pita y los pacos se quedan quietos en la pizarra táctica.",
+  "escena": {
+   "toldo": "#dfe6e9",
+   "items": "⚽🥅📋",
+   "cartel": "ESCUELA DE FÚTBOL",
+   "gorro": ""
   }
  }
 }

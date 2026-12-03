@@ -31,6 +31,10 @@
   "prop": "💊",
   "lema": "¡RECOLETA: TODO ES POPULAR!",
   "mayor": [
+   "¡Recolecto todo, hasta los hoyos!",
+   "¡Recolecto todo, hasta los hoyos!",
+   "¡Fruta popular, a precio popular!",
+   "¡Fruta popular, a precio popular!",
    "Bacheo popular, vecinos",
    "Este hoyo ahora es parte del proyecto",
    "Farmacia popular, óptica popular, ¡hoyo popular!",
@@ -61,6 +65,15 @@
    "feria": "🥚 ¡Huevos sanos para la abuela! 💊",
    "sopa": "🟠 ¡Sopaipillas crocantes! 💊",
    "noche": "😼 ¡Michi rescatado y General sin medallas! 💊"
+  },
+  "efecto": "escritorio",
+  "color": "#b71540",
+  "sub": "Todo es popular: farmacia popular, óptica popular, anulación de partes popular.",
+  "escena": {
+   "toldo": "#43a047",
+   "items": "♻️🗑️📦",
+   "cartel": "RECOLETA RECOLECTA",
+   "gorro": "🧢"
   }
  }
 }

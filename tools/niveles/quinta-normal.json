@@ -30,6 +30,10 @@
   "lema": "¡QUINTA NORMAL: DE NORMAL NO TIENE NADA!",
   "creditos": "Hoyos y obras: Chao Baches y prensa (ver investigacion/comunas/quinta-normal.json)",
   "mayor": [
+   "¡Circule, circule, aquí todo normal!",
+   "¡Circule, circule, aquí todo normal!",
+   "¡Pase a ver el dinosaurio... después de la licitación!",
+   "¡Pase a ver el dinosaurio... después de la licitación!",
    "¿Ese hoyo? Tranquilo: ¡hay una licitación!",
    "Lo arreglamos después... después de la licitación",
    "Municipio animalista: el hoyo es hogar de un sapito",
@@ -61,6 +65,15 @@
    "torta": "🎂 ¡Torta entregada! (sin licitación)",
    "sopa": "🟠 ¡Sopaipillas crocantes! Licitación aprobada",
    "noche": "😼 ¡Michi animalista rescatado!"
+  },
+  "efecto": "escritorio",
+  "color": "#16a085",
+  "sub": "A todo responde \"hay una licitación\". Pero los partes también se licitan.",
+  "escena": {
+   "toldo": "#16a085",
+   "items": "🦕👽🐙",
+   "cartel": "AQUÍ TODO NORMAL",
+   "gorro": ""
   }
  }
 }

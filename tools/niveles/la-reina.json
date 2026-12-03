@@ -31,6 +31,10 @@
   "prop": "🎖️",
   "lema": "¡LA REINA: AQUÍ TODO TIENE PRESIDENTE!",
   "mayor": [
+   "¡Que les corten la... cinta inaugural!",
+   "¡Que les corten la... cinta inaugural!",
+   "¡Se abre la sesión de la feria!",
+   "¡Se abre la sesión de la feria!",
    "Declaro abierta la sesión de este hoyo",
    "Lo voy a presidir personalmente",
    "Presidente de la Amuch y de este bache",
@@ -61,6 +65,15 @@
    "feria": "🥚 ¡Huevos sanos para la abuela! 🎖️",
    "sopa": "🟠 ¡Sopaipillas crocantes! 🎖️",
    "noche": "😼 ¡Michi rescatado y General sin medallas! 🎖️"
+  },
+  "efecto": "escritorio",
+  "color": "#9b59b6",
+  "sub": "Preside todo: abre sesión, vota y anula partes por unanimidad.",
+  "escena": {
+   "toldo": "#9b59b6",
+   "items": "👑🏰💎",
+   "cartel": "SU MAJESTAD LA REINA",
+   "gorro": "👑"
   }
  }
 }

@@ -6,6 +6,10 @@
   "prop": "🧹",
   "lema": "¡VITACURA: TODO EN SU LUGAR!",
   "mayor": [
+   "¡Vitamina C para la calle!",
+   "¡Vitamina C para la calle!",
+   "¡Sáquela de aquí... la tarjeta, digo!",
+   "¡Sáquela de aquí... la tarjeta, digo!",
    "¡Saquen este hoyo de aquí!",
    "Este cono no es del barrio",
    "Orden, orden y más orden",
@@ -26,6 +30,15 @@
    "¡Escolten mi maletín, quedó solito!",
    "Necesito un informe sobre el color de las micros"
   ],
-  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "efecto": "transito",
+  "color": "#7bed9f",
+  "sub": "\"¡Sáquela de aquí!\": saca de la calle hasta a los pacos.",
+  "escena": {
+   "toldo": "#ffa726",
+   "items": "🍊💊🥤",
+   "cartel": "VITA-CURA: VITAMINAS",
+   "gorro": ""
+  }
  }
 }

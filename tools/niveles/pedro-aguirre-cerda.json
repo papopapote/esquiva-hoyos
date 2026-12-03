@@ -31,6 +31,10 @@
   "lema": "¡PAC: GOBERNAR ES BACHEAR!",
   "creditos": "Obras, anegamientos y robos: prensa (ver investigacion/comunas/pedro-aguirre-cerda.json)",
   "mayor": [
+   "¡Gobernar es educar... y bachear!",
+   "¡Gobernar es educar... y bachear!",
+   "¡Palta Hass, receta del doctor!",
+   "¡Palta Hass, receta del doctor!",
    "Tome dos cuadrillas cada ocho horas",
    "Diagnóstico: bache crónico. Receta: asfalto",
    "Abra la boca y diga \"¡bacheo!\"",
@@ -62,6 +66,15 @@
    "feria": "🥚 ¡Receta cumplida: huevos sanos!",
    "sopa": "🟠 ¡Sopaipillas crocantes! Receta: dos cada ocho horas",
    "noche": "😼 ¡Michi rescatado y dado de alta!"
+  },
+  "efecto": "escritorio",
+  "color": "#ecf0f1",
+  "sub": "El doctor-alcalde: te receta, te da licencia y te anula el parte.",
+  "escena": {
+   "toldo": "#27ae60",
+   "items": "📚✏️🍎",
+   "cartel": "GOBERNAR ES BACHEAR",
+   "gorro": "🎓"
   }
  }
 }

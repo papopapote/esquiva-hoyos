@@ -6,6 +6,10 @@
   "prop": "💸",
   "lema": "¡PUENTE ALTO: LA COMUNA MÁS GRANDE (Y CON MÁS HOYOS)!",
   "mayor": [
+   "¡Súbase al puente, se ve hasta la Luna!",
+   "¡Súbase al puente, se ve hasta la Luna!",
+   "¡Una monedita para el bacheo!",
+   "¡Una monedita para el bacheo!",
    "¿¡Y de dónde más saco plata!?",
    "Este hoyo lo grabo para el video",
    "Somos más que una región, ¡necesitamos más plata!",
@@ -26,6 +30,15 @@
    "¡Escolten mi maletín, quedó solito!",
    "Necesito un informe sobre el color de las micros"
   ],
-  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "efecto": "escritorio",
+  "color": "#eb3b5a",
+  "sub": "\"¿De dónde más saco plata?\": te descuenta el parte para ahorrar.",
+  "escena": {
+   "toldo": "#eb3b5a",
+   "items": "🌉🪜🌉",
+   "cartel": "EL PUENTE MÁS ALTO",
+   "gorro": "⛑️"
+  }
  }
 }

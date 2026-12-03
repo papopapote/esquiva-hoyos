@@ -31,6 +31,10 @@
   "lema": "¡LO ESPEJO: REFLEJO DE CHILE (CON PLANILLA)!",
   "creditos": "Obras, anegamientos y robos: prensa (ver investigacion/comunas/lo-espejo.json)",
   "mayor": [
+   "¡Espejito, espejito: ¿quién tiene menos hoyos?",
+   "¡Espejito, espejito: ¿quién tiene menos hoyos?",
+   "¡Reineta fresquita del Terminal Pesquero!",
+   "¡Reineta fresquita del Terminal Pesquero!",
    "Según mi planilla, este hoyo cuesta 3 lucas",
    "Fila 14, columna B: ¡hoyo tapado!",
    "El bache tiene retorno social positivo",
@@ -62,6 +66,15 @@
    "feria": "🥚 ¡12 huevos, 0 quebrados: la planilla cuadra!",
    "sopa": "🟠 ¡Sopaipillas crocantes, retorno social positivo!",
    "noche": "😼 ¡Michi en casa! (anotado en la planilla)"
+  },
+  "efecto": "escritorio",
+  "color": "#2980b9",
+  "sub": "Economista: todo pasa por su planilla, hasta tus partes.",
+  "escena": {
+   "toldo": "#90caf9",
+   "items": "🪞🪞✨",
+   "cartel": "ESPEJITO, ESPEJITO",
+   "gorro": ""
   }
  }
 }

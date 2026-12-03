@@ -1,11 +1,40 @@
 {
- "levels": [],
+ "levels": [
+  {
+   "id": "feria",
+   "name": "Huevos de Espacio Vicente Valdés",
+   "frm": "Espacio Vicente Valdés",
+   "to": "Parque Paraíso",
+   "cargo": "huevos",
+   "feria": true
+  },
+  {
+   "id": "novia",
+   "name": "La novia atrasada de La Florida",
+   "frm": "Metro Vicuña Mackenna",
+   "to": "Iglesia del Seminario Pontificio Mayor",
+   "cargo": "novia",
+   "rush": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en La Florida",
+   "frm": "Metro San José de la Estrella",
+   "to": "Estadio Bicentenario Municipal de La Florida",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
  "cfg": {
   "comuna": "La Florida",
   "alcalde": "Alcalde Reyes Backstreet",
   "prop": "🕺",
   "lema": "¡LA FLORIDA: CUECA Y BACKSTREET BOYS!",
   "mayor": [
+   "¡Florcitas para cada bache!",
+   "¡Florcitas para cada bache!",
+   "¡Tell me whyyy... ¡y vuelta!",
+   "¡Tell me whyyy... ¡y vuelta!",
    "Tell me whyyyy... ¡hay un hoyo aquí!",
    "Pie de cueca antes de bachear",
    "¡I want it that way! (el pavimento)",
@@ -26,6 +55,25 @@
    "¡Escolten mi maletín, quedó solito!",
    "Necesito un informe sobre el color de las micros"
   ],
-  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "efecto": "selfie",
+  "color": "#45aaf2",
+  "sub": "Cueca y Backstreet Boys en vivo desde Vicuña Mackenna.",
+  "escena": {
+   "toldo": "#f48fb1",
+   "items": "🌸🌻🌷",
+   "cartel": "LA FLORIDA FLORECE",
+   "gorro": "🌼"
+  },
+  "story": {
+   "feria": "La abuela necesita una docena de huevos de Espacio Vicente Valdés y los espera en Parque Paraíso. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Reyes Backstreet anda por ahí haciendo de todo.",
+   "novia": "La novia se quedó dormida en Metro Vicuña Mackenna. El novio espera en Iglesia del Seminario Pontificio Mayor y se le acaba la paciencia. Hora punta en La Florida: ¡suerte!",
+   "noche": "De noche, un michi sin churu se escapó a Metro San José de la Estrella y su dueña lo espera en Estadio Bicentenario Municipal de La Florida. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "feria": "🥚 ¡Huevos sanos para la abuela! 🕺",
+   "novia": "💒 ¡Sí, acepto! 🕺",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🕺"
+  }
  }
 }

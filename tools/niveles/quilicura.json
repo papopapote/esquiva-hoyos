@@ -30,6 +30,10 @@
   "prop": "📱",
   "lema": "¡QUILICURA: LA AUTOPISTA PASA POR LA PUERTA!",
   "mayor": [
+   "¡Le pongo una curita a cada hoyo!",
+   "¡Le pongo una curita a cada hoyo!",
+   "¡Foto con la autopista de fondo, a luca!",
+   "¡Foto con la autopista de fondo, a luca!",
    "¡Señor Presidente, mire este hoyo! (lo grabé)",
    "Esto va directo a las redes",
    "Con la autopista de fondo queda mejor el video",
@@ -60,6 +64,15 @@
    "torta": "🎂 ¡Feliz cumpleaños, tía! 📱",
    "novia": "💒 ¡Sí, acepto! 📱",
    "noche": "😼 ¡Michi rescatado y General sin medallas! 📱"
+  },
+  "efecto": "selfie",
+  "color": "#e84393",
+  "sub": "Cada reclamo, un video viral con la autopista de fondo.",
+  "escena": {
+   "toldo": "#e84393",
+   "items": "🩹🩹🩹",
+   "cartel": "QUILI-CURITAS",
+   "gorro": "👩‍⚕️"
   }
  }
 }

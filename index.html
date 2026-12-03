@@ -545,8 +545,8 @@ function setupRevuelta(i, st, r){
   G.decT = 16; G.decree = null; G.ordT = 14; G.cumT = 0;
   // Alcalde Todonovic (personaje ficticio): hace TODAS las pegas de la muni él mismo
   const tasks = ['pala', 'pintura', 'pasto', 'selfie', 'ampolleta', 'transito', 'escritorio', 'barrer'];
-  G.mayor = [0.14, 0.36, 0.62, 0.86].map((f, k) => {
-    const t = tasks[(i * 3 + k * (i % 2 ? 3 : 5)) % tasks.length], p = at(f, 1), m = Object.assign(p, { t, seen:false, used:false, bub:MAYOR[t][0], bubT:0 });
+  G.mayor = (CFG.comuna ? [0.3, 0.68] : [0.14, 0.36, 0.62, 0.86]).map((f, k) => {
+    const t = CFG.comuna ? (CFG.efecto || 'selfie') : tasks[(i * 3 + k * (i % 2 ? 3 : 5)) % tasks.length], p = at(f, 1), m = Object.assign(p, { t, seen:false, used:false, bub:MAYOR[t][0], bubT:0 });
     if (t === 'pala' || t === 'pintura'){
       const e = ED[p.e], q = at(f, 0), sp = projectS(e, q.x, q.y);
       const h = t === 'pala' ? { t:'hoyo', s:sp, off:q.dir * LW * 0.5 * (e.ow ? 0 : 1), r:1.5, mayor:true } : { t:'pintura', s:sp + q.dir * 6, off:0, r:4 };
@@ -584,7 +584,7 @@ const ORGULLO = ['¡Maipú: el mejor país de Chile!', 'Somos el mejor país de 
   'Próxima obra: metro a la Luna con paradero en Pajaritos', 'Atiendo a cada vecino personalmente. A TODOS.', '¡Maipú no es comuna, es estilo de vida!',
   'Aquí se dio el Abrazo... yo abrazo a todos los vecinos', 'Maipú tiene de todo: hasta un alcalde que hace de todo'];
 if (CFG.orgullo) ORGULLO.splice(0, ORGULLO.length, ...CFG.orgullo);
-if (CFG.mayor) for (const k in MAYOR) MAYOR[k] = MAYOR[k].map(t => t.replace(/Maipú/g, CNAME)).concat(CFG.mayor);
+if (CFG.mayor) for (const k in MAYOR) MAYOR[k] = CFG.mayor.slice();   // fuera de Maipú: solo su rasgo cómico
 if (CFG.ordenes) ORDENES.splice(0, ORDENES.length, ...CFG.ordenes);
 function metroTarget(st){
   const gx = G.goal.x, gy = G.goal.y, here = Math.hypot(st.x - gx, st.y - gy);
@@ -646,7 +646,7 @@ function updateMayor(dt, run){
       m.bub = Math.random() < 0.5 ? pick(ORGULLO) : pick(MAYOR[m.t]); m.bubT = Math.max(4, m.bub.length / 8);
       comic({ who:'alcalde', tool:m.t, name:ALC.toUpperCase(), col:'#ff9f43', line:m.bub, snd:'coin',
         title:G.mayorSeen === 1 ? '¡APARECIÓ EL ALCALDE!' : pick(['¿OTRA VEZ EL ALCALDE?', '¿¡CÓMO LLEGÓ ANTES QUE YO!?', '¡EL ALCALDE ESTÁ EN TODAS!']),
-        sub:G.mayorSeen === 1 ? 'Hace todas las pegas de la muni él mismo. Y entrena todas las mañanas.' : null }); }
+        sub:G.mayorSeen === 1 ? (CFG.sub || 'Hace todas las pegas de la muni él mismo. Y entrena todas las mañanas.') : null }); }
     if (m.bubT <= -3 && d < 70){ m.bub = Math.random() < 0.45 ? pick(ORGULLO) : pick(MAYOR[m.t]); m.bubT = Math.max(4, m.bub.length / 8); }
     if (!run || m.used) continue;
     if (m.t === 'pala' && d < 30 && m.h && !m.h.cool){ m.used = true; m.h.gone = true; G.churus += 3; SFX.boing(); G.fx.push({ k:'dust', x:m.h.x, y:m.h.y, t:0, life:1 }); msg('¡HOYO TAPADO EN VIVO!', 1.4, 20, '#7dff8a', 100, 'El alcalde lo tapó con su propia pala. +3 churus'); }
@@ -744,7 +744,7 @@ function stepComic(dt){
 }
 function comicFig(who, x, y, sc, c){
   ctx.save(); ctx.translate(x, y); ctx.scale(sc, sc);
-  if (who === 'alcalde'){ mayorFig(0, 0, c.tool || 'pala', false); if (CFG.prop) emoji(CFG.prop, 26, -10, 26); }
+  if (who === 'alcalde'){ if (CFG.comuna) alcaldeFig(0, 0); else mayorFig(0, 0, c.tool || 'pala', false); }
   else if (who === 'paco') pacoFig(0, 0, 1);
   else if (who === 'general') generalFig(0, 0, 1, c.hp ?? 3);
   else if (who === 'ministro') ministroFig(0, 0, 1, !!c.tool);
@@ -1474,7 +1474,7 @@ function drawPlay(){
   for (const f of G.foes){ const [x, y] = toScreen(f.x, f.y); if (y < -60 || y > H + 60) continue; tag(f.t === 'guanaco' ? 'GUANACO' : 'ZORRILLO', x, y + 34, CARAB, '#fff'); if (f.bubT > 0) bubble(f.bub, x, y - 34); }
   if (G.dog){ const [x, y] = toScreen(G.dog.x, G.dog.y); dogFig(x, y, 1.2); }
   for (const m of G.mayor){ const [x, y] = toScreen(m.x, m.y); if (x < -60 || x > W + 60 || y < -80 || y > H + 60) continue;
-    mayorFig(x, y, m.t, m.lit); if (CFG.prop) emoji(CFG.prop, x + 22, y - 6 + Math.sin(G.time * 5) * 3, 22); tag(ALC.toUpperCase(), x, y + 44, '#ff8c1a', '#1a1a1a'); if (m.bubT > 0) bubble(m.bub, x, y - 58, '#fff4e0'); }
+    if (CFG.comuna) alcaldeFig(x, y); else mayorFig(x, y, m.t, m.lit); tag(ALC.toUpperCase(), x, y + 44, CFG.color || '#ff8c1a', txtOn(CFG.color || '#ff8c1a')); if (m.bubT > 0) bubble(m.bub, x, y - 58, '#fff4e0'); }
   if (G.inaug){ const I = G.inaug, [x, y] = toScreen(I.mx, I.my);
     if (x > -60 && x < W + 60 && y > -80 && y < H + 60){ pacoFig(x + 34, y + 2, 0.7); ministroFig(x, y, 1.3, I.state === 'speech'); tag('MINISTRO BAGATELA', x, y + 30, '#111', '#ffd23f');
       ctx.font = '700 9px Arial'; ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.fillText('de Temas Poco Importantes', x, y + 42);
@@ -1547,6 +1547,52 @@ function lineaFig(x, y, k){
   ctx.fillStyle = 'rgba(255,255,255,.5)'; ctx.fillRect(-6, -6, 12, 2); ctx.restore();
 }
 // Alcalde Todonovic (ficticio): cabezón, chaleco reflectante de la muni, con la herramienta de turno
+// Alcaldes de las otras comunas: terno del color de la comuna, banda tricolor y su accesorio (Maipú es el único musculoso)
+const txtOn = c => { const n = parseInt(c.slice(1), 16); return ((n >> 16) * 0.299 + ((n >> 8) & 255) * 0.587 + (n & 255) * 0.114) > 140 ? '#1a1a1a' : '#fff'; };
+function puestoFig(x, y, E){   // puesto/toldo característico de la comuna: toldo, mesón con productos y cartel
+  const T = G.time || menuT;
+  ctx.save(); ctx.translate(x, y); ctx.scale(1.3, 1.3); ctx.strokeStyle = '#1a1a1a'; ctx.lineWidth = 1.5;
+  ctx.fillStyle = 'rgba(0,0,0,.22)'; ctx.beginPath(); ctx.ellipse(0, 34, 38, 7, 0, 0, TAU); ctx.fill();
+  ctx.fillStyle = '#555'; ctx.fillRect(-33, -30, 3, 64); ctx.fillRect(30, -30, 3, 64);                       // palos
+  ctx.fillStyle = '#8b5a2b'; rr(-36, 8, 72, 18, 3); ctx.fill(); ctx.stroke();                                 // mesón
+  for (let k = 0; k < 6; k++){ ctx.fillStyle = k % 2 ? '#fff' : E.toldo; ctx.beginPath(); ctx.moveTo(-40 + k * 13.3, -34); ctx.lineTo(-40 + (k + 1) * 13.3, -34);
+    ctx.lineTo(-40 + (k + 1) * 13.3 + 1, -20 + Math.sin(T * 3 + k) * 1.2); ctx.lineTo(-40 + k * 13.3 + 1, -20 + Math.sin(T * 3 + k) * 1.2); ctx.closePath(); ctx.fill(); }
+  ctx.strokeRect(-40, -34, 80, 14);
+  const it = Array.from(E.items || ''); it.forEach((e, k) => emoji(e, -22 + k * 22, 4 + Math.sin(T * 4 + k) * 1.5, 20));
+  ctx.restore();
+  ctx.font = '900 10px Arial'; const w = Math.min(130, ctx.measureText(E.cartel).width + 12);
+  ctx.fillStyle = '#fffbe6'; ctx.strokeStyle = '#1a1a1a'; ctx.lineWidth = 1.5; rr(x - w / 2, y - 64, w, 14, 3); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = '#c0392b'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(E.cartel, x, y - 56.5, w - 6); ctx.textBaseline = 'alphabetic';
+}
+function alcaldeFig(x, y){
+  if (CFG.escena) puestoFig(x - 54, y - 2, CFG.escena);
+  const T = G.time || menuT, bob = Math.sin(T * 5) * 1.2, col = CFG.color || '#2c3e50', ella = /^Alcaldesa/.test(ALC), dark = /^#(?:[0-4]|[0-9a-f][0-4])/i.test(col) ? '#fff' : '#1a1a1a';
+  ctx.save(); ctx.translate(x, y); ctx.scale(1.45, 1.45); ctx.strokeStyle = '#1a1a1a'; ctx.lineWidth = 1.5;
+  ctx.fillStyle = 'rgba(0,0,0,.25)'; ctx.beginPath(); ctx.ellipse(0, 22, 13, 4, 0, 0, TAU); ctx.fill();
+  ctx.fillStyle = '#222'; rr(-6, 14, 5, 8, 1.5); ctx.fill(); rr(1, 14, 5, 8, 1.5); ctx.fill();                       // piernas
+  ctx.fillStyle = col; rr(-9, -3 + bob, 18, 19, 4); ctx.fill(); ctx.stroke();                                         // terno
+  ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.moveTo(-3, -3 + bob); ctx.lineTo(0, 4 + bob); ctx.lineTo(3, -3 + bob); ctx.fill();   // camisa
+  ctx.fillStyle = '#d63031'; ctx.beginPath(); ctx.moveTo(-1, -1 + bob); ctx.lineTo(1, -1 + bob); ctx.lineTo(0, 6 + bob); ctx.fill(); // corbata
+  // banda tricolor de alcalde
+  for (const [k, c] of [[0, '#0039a6'], [1, '#fff'], [2, '#d52b1e']]){ ctx.strokeStyle = c; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(-8 + k * 1.5, -2 + bob); ctx.lineTo(7 + k * 1.5 - 4, 14 + bob); ctx.stroke(); }
+  ctx.strokeStyle = '#1a1a1a'; ctx.lineWidth = 1.5;
+  ctx.fillStyle = dark; ctx.font = '900 2.4px Arial'; ctx.textAlign = 'center'; ctx.fillText(ella ? 'ALCALDESA' : 'ALCALDE', 0, 12 + bob);
+  // brazo que saluda y brazo con el accesorio
+  ctx.strokeStyle = col; ctx.lineWidth = 3.5; ctx.beginPath(); ctx.moveTo(-8, 0 + bob); ctx.lineTo(-15, -9 + Math.sin(T * 8) * 3); ctx.moveTo(8, 1 + bob); ctx.lineTo(15, 6 + bob); ctx.stroke();
+  ctx.strokeStyle = '#1a1a1a'; ctx.lineWidth = 1.5;
+  ctx.fillStyle = '#f1c27d'; ctx.beginPath(); ctx.arc(-15, -10 + Math.sin(T * 8) * 3, 2.2, 0, TAU); ctx.fill();
+  // cabeza grande de caricatura
+  ctx.fillStyle = '#f1c27d'; ctx.beginPath(); ctx.arc(0, -13 + bob, 10, 0, TAU); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = ella ? '#5b3a1e' : '#3b2a1a'; ctx.beginPath(); ctx.arc(0, -16 + bob, 10.5, Math.PI * 1.02, Math.PI * 1.98); ctx.fill();
+  if (ella){ ctx.beginPath(); ctx.ellipse(-9, -9 + bob, 3, 8, 0.2, 0, TAU); ctx.ellipse(9, -9 + bob, 3, 8, -0.2, 0, TAU); ctx.fill(); }
+  ctx.fillStyle = '#1a1a1a'; ctx.beginPath(); ctx.arc(-3.5, -13 + bob, 1.4, 0, TAU); ctx.arc(3.5, -13 + bob, 1.4, 0, TAU); ctx.fill();
+  ctx.beginPath(); ctx.arc(0, -9 + bob, 3.6, 0.15 * Math.PI, 0.85 * Math.PI); ctx.stroke();
+  const gorro = CFG.escena && CFG.escena.gorro;
+  if (gorro === '🔴'){ ctx.fillStyle = '#d32f2f'; ctx.beginPath(); ctx.arc(0, -15 + bob, 13, Math.PI * 0.95, Math.PI * 2.05); ctx.lineTo(11, -4 + bob); ctx.lineTo(8, -6 + bob); ctx.arc(0, -13 + bob, 9, 0, Math.PI, true); ctx.lineTo(-11, -4 + bob); ctx.closePath(); ctx.fill(); ctx.stroke(); }   // capucha de Caperucita
+  ctx.restore();
+  if (gorro && gorro !== '🔴') emoji(gorro, x, y - 36 + bob * 1.45, 24);
+  if (CFG.prop) emoji(CFG.prop, x + 24, y + 6 + bob, 26);   // su accesorio (perro, pelota, planilla, estetoscopio...)
+}
 function mayorFig(x, y, t, lit){
   ctx.save(); ctx.translate(x, y); ctx.scale(1.45, 1.45); ctx.strokeStyle = '#1a1a1a'; ctx.lineWidth = 1.5; const T = G.time, bob = Math.sin(T * 6) * 1.5;
   if (t === 'escritorio'){ ctx.fillStyle = '#8b5a2b'; rr(-22, 4, 44, 14, 2); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#fff'; for (let k = 0; k < 3; k++){ ctx.fillRect(-18 + k * 5, 0 - k * 2, 12, 4); } ctx.fillStyle = '#c0392b'; ctx.fillRect(10, -2 + (Math.sin(T * 10) > 0 ? -4 : 0), 6, 6); }
@@ -1864,7 +1910,7 @@ function drawIntro(){
   const tips = ['🌀  Estás en SHILE, un multiverso parecido a Chile: todos son caricaturas.', `${C.ico === '🟠' ? '🍩' : C.ico}  Cuida la barra "${C.lab}": hoyos, charcos, conos y choques la bajan.`,
     '⬅ ⬆ ➡  Elige en cada cruce (si no, sigue el GPS). 👆 Arrastra para cambiar de pista. ⛔ Sentidos reales.',
     '🚨  Controles policiales: pasas y te persiguen. 🚇 Junto al ' + METRO_LINEA + ' puedes tomar el metro como atajo (+3 s por estación).',
-    '🦺  ' + ALC + ' hace todas las pegas. 🎩 Ministro Bagatela: decretos absurdos y ¡frena en su inauguración!',
+    (CFG.comuna ? (CFG.prop || '🎖️') + '  ' + ALC + ': ' + (CFG.sub || '') + ' ' : '🦺  ' + ALC + ' hace todas las pegas. ') + ' 🎩 Ministro Bagatela: decretos absurdos y ¡frena en su inauguración!',
     '🐕  Negro Matapacos, Tía Pikachu, Pareman y la Primera Línea te ayudan.'].concat(
     ['compl', 'sopa', 'abrazo', 'noche'].includes(L.id) ? ['💨  Zorrillo: su gas te marea.'] : [], ['novia', 'feria', 'noche'].includes(L.id) ? ['💦  Guanaco: pasa cuando no esté disparando.'] : [], L.feria ? ['🧺  Feria libre: esquiva los puestos y los carros.'] : [], L.id === 'noche' ? ['🎖️  JEFE FINAL: General Bigotón. Cada hoyo, charco o trampa le bota una medalla. Si te pilla: +12 s.'] : []);
   const yMax = y0 + ch - 8;

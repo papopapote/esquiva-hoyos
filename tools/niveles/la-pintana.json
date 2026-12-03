@@ -1,11 +1,39 @@
 {
- "levels": [],
+ "levels": [
+  {
+   "id": "torta",
+   "name": "La torta de La Pintana",
+   "frm": "Ilustre Municipalidad de La Pintana",
+   "to": "Parque Pablo de Rokha",
+   "cargo": "torta"
+  },
+  {
+   "id": "sopa",
+   "name": "Sopaipillas con lluvia en La Pintana",
+   "frm": "Estación Experimental",
+   "to": "Parque Avenida Observatorio",
+   "cargo": "sopaipillas",
+   "rain": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en La Pintana",
+   "frm": "Parque La Platina",
+   "to": "Parque Las Magdalenas de La Pintana",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
  "cfg": {
   "comuna": "La Pintana",
   "alcalde": "Alcaldesa Pizarro-Koleston",
   "prop": "🐦",
   "lema": "¡LA PINTANA: TENDENCIA EN REDES!",
   "mayor": [
+   "¡Pinto hasta los hoyos de colores!",
+   "¡Pinto hasta los hoyos de colores!",
+   "¡Lechuga orgánica, recién tuiteada!",
+   "¡Lechuga orgánica, recién tuiteada!",
    "Lo tuiteo y es tendencia",
    "Este hoyo va a ser trending topic",
    "Un tuit y se arregla todo",
@@ -26,6 +54,25 @@
    "¡Escolten mi maletín, quedó solito!",
    "Necesito un informe sobre el color de las micros"
   ],
-  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "efecto": "selfie",
+  "color": "#20bf6b",
+  "sub": "Un tuit y es tendencia: te hace viral (+churus).",
+  "escena": {
+   "toldo": "#20bf6b",
+   "items": "🎨🖌️🪣",
+   "cartel": "LA PINTANA PINTA",
+   "gorro": ""
+  },
+  "story": {
+   "torta": "La tía cumple 80 en Parque Pablo de Rokha y tú llevas la torta de 3 pisos desde Ilustre Municipalidad de La Pintana. Cada hoyo y cada choque la desarman. Alcaldesa Pizarro-Koleston prometió tapar los baches... él mismo.",
+   "sopa": "Llueve en La Pintana: tiempo de sopaipillas. Llévalas crocantes de Estación Experimental a Parque Avenida Observatorio sin que se pongan aguachentas. Ojo con las calles que se anegan.",
+   "noche": "De noche, un michi sin churu se escapó a Parque La Platina y su dueña lo espera en Parque Las Magdalenas de La Pintana. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "torta": "🎂 ¡Feliz cumpleaños, tía! 🐦",
+   "sopa": "🟠 ¡Sopaipillas crocantes! 🐦",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🐦"
+  }
  }
 }

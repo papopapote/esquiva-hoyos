@@ -1,11 +1,40 @@
 {
- "levels": [],
+ "levels": [
+  {
+   "id": "feria",
+   "name": "Huevos de Feria El Sauce",
+   "frm": "Feria El Sauce",
+   "to": "Parque El Esfuerzo",
+   "cargo": "huevos",
+   "feria": true
+  },
+  {
+   "id": "novia",
+   "name": "La novia atrasada de El Bosque",
+   "frm": "Metro Observatorio",
+   "to": "Iglesia Pueblo de Dios",
+   "cargo": "novia",
+   "rush": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en El Bosque",
+   "frm": "Metro Copa Lo Martínez",
+   "to": "Arauco El Bosque",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
  "cfg": {
   "comuna": "El Bosque",
   "alcalde": "Alcalde Zúñiga-Carnaval",
   "prop": "🎉",
   "lema": "¡EL BOSQUE: TODOS LOS DÍAS ES CARNAVAL!",
   "mayor": [
+   "¡Caperucita, no te vayas por el atajo!",
+   "¡Caperucita, no te vayas por el atajo!",
+   "¡Que suene el bombo, vecinos!",
+   "¡Que suene el bombo, vecinos!",
    "¡Traigan cotillón y tapemos este hoyo!",
    "Disfraz obligatorio para el bacheo",
    "Cada esquina, una comparsa",
@@ -26,6 +55,25 @@
    "¡Escolten mi maletín, quedó solito!",
    "Necesito un informe sobre el color de las micros"
   ],
-  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "efecto": "selfie",
+  "color": "#ff6b81",
+  "sub": "Carnaval permanente: cotillón, disfraz y transmisión en vivo.",
+  "escena": {
+   "toldo": "#2e7d32",
+   "items": "🌲🐺🧺",
+   "cartel": "CUIDADO CON EL LOBO",
+   "gorro": "🔴"
+  },
+  "story": {
+   "feria": "La abuela necesita una docena de huevos de Feria El Sauce y los espera en Parque El Esfuerzo. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Zúñiga-Carnaval anda por ahí haciendo de todo.",
+   "novia": "La novia se quedó dormida en Metro Observatorio. El novio espera en Iglesia Pueblo de Dios y se le acaba la paciencia. Hora punta en El Bosque: ¡suerte!",
+   "noche": "De noche, un michi sin churu se escapó a Metro Copa Lo Martínez y su dueña lo espera en Arauco El Bosque. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "feria": "🥚 ¡Huevos sanos para la abuela! 🎉",
+   "novia": "💒 ¡Sí, acepto! 🎉",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🎉"
+  }
  }
 }

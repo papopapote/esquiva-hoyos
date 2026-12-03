@@ -6,6 +6,10 @@
   "prop": "🟠",
   "lema": "¡LA CISTERNA: TIERRA DE SOPAIPILLAS LIBRES!",
   "mayor": [
+   "¡Llene su bidón, vecino!",
+   "¡Llene su bidón, vecino!",
+   "¡Completo italiano, nadie me decomisa!",
+   "¡Completo italiano, nadie me decomisa!",
    "¡Nadie decomisa un carro de sopaipillas aquí!",
    "Una sopaipilla por hoyo tapado",
    "Con pebre o con mostaza, pero libre",
@@ -26,6 +30,15 @@
    "¡Escolten mi maletín, quedó solito!",
    "Necesito un informe sobre el color de las micros"
   ],
-  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "efecto": "selfie",
+  "color": "#e1b12c",
+  "sub": "Defensor del carrito de sopaipillas: te regala una (+churus).",
+  "escena": {
+   "toldo": "#29b6f6",
+   "items": "💧🚰💦",
+   "cartel": "LA CISTERNA: AGUA PARA TODOS",
+   "gorro": ""
+  }
  }
 }

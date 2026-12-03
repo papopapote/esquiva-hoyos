@@ -30,6 +30,10 @@
   "prop": "🎸",
   "lema": "¡CONCHALÍ: GOBERNAR ES UN SHOW!",
   "mayor": [
+   "¡Hay conchitas pero no hay mar!",
+   "¡Hay conchitas pero no hay mar!",
+   "¡Un aplauso para el bacheo!",
+   "¡Un aplauso para el bacheo!",
    "Uno, dos, probando... ¡bacheo en vivo!",
    "Si no fuera músico, no sería alcalde",
    "Este hoyo tiene mucho groove",
@@ -60,6 +64,15 @@
    "torta": "🎂 ¡Feliz cumpleaños, tía! 🎸",
    "sopa": "🟠 ¡Sopaipillas crocantes! 🎸",
    "noche": "😼 ¡Michi rescatado y General sin medallas! 🎸"
+  },
+  "efecto": "selfie",
+  "color": "#6c5ce7",
+  "sub": "Alcalde-músico: cada aparición es un show en vivo.",
+  "escena": {
+   "toldo": "#ffd54f",
+   "items": "🐚🏖️🦀",
+   "cartel": "PLAYA DE CONCHALÍ",
+   "gorro": "🕶️"
   }
  }
 }

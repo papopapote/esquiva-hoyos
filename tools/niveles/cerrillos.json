@@ -31,6 +31,10 @@
   "lema": "¡CERRILLOS: TIERRA DE AVIONES Y DE GALLITOS!",
   "creditos": "Hoyos, obras y encerronas: prensa local (ver investigacion/comunas/cerrillos.json)",
   "mayor": [
+   "¡Hicimos cumbre en un cerrillo de 2 metros!",
+   "¡Hicimos cumbre en un cerrillo de 2 metros!",
+   "¡Aviones y Lolla, solo en Cerrillos!",
+   "¡Aviones y Lolla, solo en Cerrillos!",
    "¡Que manden refuerzos! ...para tapar este hoyo",
    "Le gané el gallito a Santiago: ¡el Lolla es nuestro!",
    "¿Alguien puede bajarle el volumen a la toma?",
@@ -62,6 +66,15 @@
    "feria": "🥚 ¡Huevos sanos para el Lolla! «¡Gallito ganado!»",
    "sopa": "🟠 ¡Sopaipillas crocantes con aterrizaje perfecto!",
    "noche": "😼 ¡Michi aterrizado y General sin medallas!"
+  },
+  "efecto": "transito",
+  "color": "#7f8c8d",
+  "sub": "Pide refuerzos para todo: los pacos se quedan esperando sus órdenes.",
+  "escena": {
+   "toldo": "#a1887f",
+   "items": "⛰️🧗⛰️",
+   "cartel": "EXPEDICIÓN A LOS CERRILLOS",
+   "gorro": "🪖"
   }
  }
 }

@@ -1,11 +1,40 @@
 {
- "levels": [],
+ "levels": [
+  {
+   "id": "feria",
+   "name": "Huevos de Feria Joao Gulart",
+   "frm": "Feria Joao Gulart",
+   "to": "Parque San Gregorio",
+   "cargo": "huevos",
+   "feria": true
+  },
+  {
+   "id": "novia",
+   "name": "La novia atrasada de La Granja",
+   "frm": "Metro Santa Rosa",
+   "to": "Iglesia Sanita",
+   "cargo": "novia",
+   "rush": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en La Granja",
+   "frm": "Ilustre Municipalidad de La Granja",
+   "to": "Parque Central Combarbalá",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
  "cfg": {
   "comuna": "La Granja",
   "alcalde": "Alcalde Arriagada-Volví",
   "prop": "🔁",
   "lema": "¡LA GRANJA: EL ALCALDE SIEMPRE VUELVE!",
   "mayor": [
+   "¡Huevos de campo y leche al pie de la vaca!",
+   "¡Huevos de campo y leche al pie de la vaca!",
+   "¡Huevos de campo, de La Granja!",
+   "¡Huevos de campo, de La Granja!",
    "Yo ya estuve aquí... en 1992",
    "Este hoyo lo conozco hace 30 años",
    "Volví, y traje la pala",
@@ -26,6 +55,25 @@
    "¡Escolten mi maletín, quedó solito!",
    "Necesito un informe sobre el color de las micros"
   ],
-  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "story": {
+   "feria": "La abuela necesita una docena de huevos de Feria Joao Gulart y los espera en Parque San Gregorio. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Arriagada-Volví anda por ahí haciendo de todo.",
+   "novia": "La novia se quedó dormida en Metro Santa Rosa. El novio espera en Iglesia Sanita y se le acaba la paciencia. Hora punta en La Granja: ¡suerte!",
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de La Granja y su dueña lo espera en Parque Central Combarbalá. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "feria": "🥚 ¡Huevos sanos para la abuela! 🔁",
+   "novia": "💒 ¡Sí, acepto! 🔁",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🔁"
+  },
+  "efecto": "escritorio",
+  "color": "#636e72",
+  "sub": "El alcalde que siempre vuelve: \"yo ya anulé partes en 1992\".",
+  "escena": {
+   "toldo": "#8bc34a",
+   "items": "🐔🐄🚜",
+   "cartel": "LA GRANJA (LITERAL)",
+   "gorro": "👨‍🌾"
+  }
  }
 }

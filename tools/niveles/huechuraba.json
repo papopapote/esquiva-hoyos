@@ -31,6 +31,10 @@
   "prop": "🧸",
   "lema": "¡HUECHURABA: NOTICIAS DESDE EL CERRO!",
   "mayor": [
+   "¡Tenemos el hueco más grande del norte!",
+   "¡Tenemos el hueco más grande del norte!",
+   "¡Últimas noticias desde la Ciudad Empresarial!",
+   "¡Últimas noticias desde la Ciudad Empresarial!",
    "¡Atención, noticia urgente: un hoyo!",
    "Este video lo grabé con títeres (sin permiso)",
    "Lamentamos que no les gustara el sketch",
@@ -61,6 +65,15 @@
    "feria": "🥚 ¡Huevos sanos para la abuela! 🧸",
    "sopa": "🟠 ¡Sopaipillas crocantes! 🧸",
    "noche": "😼 ¡Michi rescatado y General sin medallas! 🧸"
+  },
+  "efecto": "selfie",
+  "color": "#f39c12",
+  "sub": "Graba noticieros con títeres... sin permiso del noticiero.",
+  "escena": {
+   "toldo": "#6d4c41",
+   "items": "🕳️🕳️🕳️",
+   "cartel": "HUECO-RABA: COLECCIÓN DE HUECOS",
+   "gorro": ""
   }
  }
 }

@@ -6,6 +6,10 @@
   "prop": "🅰️",
   "lema": "¡SAN BERNARDO: CAPITAL DEL FOLCLOR!",
   "mayor": [
+   "¡El perro San Bernardo rescata conductores!",
+   "¡El perro San Bernardo rescata conductores!",
+   "¡Cueca y tren, capital del folclor!",
+   "¡Cueca y tren, capital del folclor!",
    "Esta pista es Chile A, la otra es Chile B",
    "Divido el hoyo en dos",
    "A la izquierda: A. A la derecha: B",
@@ -26,6 +30,15 @@
    "¡Escolten mi maletín, quedó solito!",
    "Necesito un informe sobre el color de las micros"
   ],
-  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "efecto": "transito",
+  "color": "#4b6584",
+  "sub": "Divide la calle en Chile A y Chile B: los pacos se quedan en la B.",
+  "escena": {
+   "toldo": "#4b6584",
+   "items": "🐕🛟🍖",
+   "cartel": "RESCATE SAN BERNARDO",
+   "gorro": ""
+  }
  }
 }

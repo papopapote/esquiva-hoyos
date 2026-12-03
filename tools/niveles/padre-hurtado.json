@@ -30,6 +30,10 @@
   "lema": "¡¡¡PADRE HURTADO: CONTENTO, SEÑOR, CONTENTO!!!",
   "creditos": "Hoyos y anegamientos: prensa local (ver investigacion/comunas/padre-hurtado.json)",
   "mayor": [
+   "¡¡¡Soy padre de toda la comuna!!!",
+   "¡¡¡Soy padre de toda la comuna!!!",
+   "¡¡¡Leche de la lechería, recién ordeñada!!!",
+   "¡¡¡Leche de la lechería, recién ordeñada!!!",
    "¡¡¡Estamos cansados de los hoyos!!!",
    "¡¡¡Tengo el ADN de la comuna!!!",
    "¡¡¡¿¿Y el tren cuándo llega??!!!",
@@ -61,6 +65,15 @@
    "novia": "💒 ¡Sí, acepto!!! (el tren sigue sin llegar)",
    "noche": "😼 ¡¡¡Michi rescatado!!!"
   },
-  "prop": "❗"
+  "prop": "❗",
+  "efecto": "selfie",
+  "color": "#c0392b",
+  "sub": "Todo lo anuncia en redes con TRES signos de exclamación!!!",
+  "escena": {
+   "toldo": "#c0392b",
+   "items": "👶🍼🧸",
+   "cartel": "PAPÁ DEL AÑO!!!",
+   "gorro": ""
+  }
  }
 }
