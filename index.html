@@ -12,7 +12,7 @@
 <title>Esquiva Hoyos</title>
 <script>
 // Contador de visitas GoatCounter (gratis, sin cookies). Cuenta cada comuna como una "página": /esquiva-hoyos/<comuna>
-window.GC_CODE = '';   // ← código de la cuenta (https://<código>.goatcounter.com)
+window.GC_CODE = 'esquivahoyos';   // ← código de la cuenta (https://<código>.goatcounter.com)
 if (window.GC_CODE && location.hostname.endsWith('github.io')){
   window.goatcounter = { path: function(){ var c = new URLSearchParams(location.search).get('c'); try { c = c || JSON.parse(localStorage.getItem('eh2_comuna')); } catch(e){} return '/esquiva-hoyos/' + (c || 'maipu'); } };
   var g = document.createElement('script'); g.async = true; g.src = 'https://gc.zgo.at/count.js'; g.setAttribute('data-goatcounter', 'https://' + window.GC_CODE + '.goatcounter.com/count'); document.head.appendChild(g);
