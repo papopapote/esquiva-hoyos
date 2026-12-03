@@ -10,6 +10,14 @@
 <meta name="theme-color" content="#1b2027">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>Esquiva Hoyos</title>
+<script>
+// Contador de visitas GoatCounter (gratis, sin cookies). Cuenta cada comuna como una "página": /esquiva-hoyos/<comuna>
+window.GC_CODE = '';   // ← código de la cuenta (https://<código>.goatcounter.com)
+if (window.GC_CODE && location.hostname.endsWith('github.io')){
+  window.goatcounter = { path: function(){ var c = new URLSearchParams(location.search).get('c'); try { c = c || JSON.parse(localStorage.getItem('eh2_comuna')); } catch(e){} return '/esquiva-hoyos/' + (c || 'maipu'); } };
+  var g = document.createElement('script'); g.async = true; g.src = 'https://gc.zgo.at/count.js'; g.setAttribute('data-goatcounter', 'https://' + window.GC_CODE + '.goatcounter.com/count'); document.head.appendChild(g);
+}
+</script>
 <style>
   html,body{margin:0;height:100%;background:#1b2027;overflow:hidden;touch-action:none;
     -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overscroll-behavior:none}
@@ -1790,6 +1798,7 @@ function drawTitle(){
   txt('ESQUIVA', 0, 0, 52, '#ffd23f'); txt('HOYOS', 0, 54, 64, '#ff6b4a'); ctx.restore();
   streetSign(CNAME.toUpperCase() + ' · CALLES REALES', W / 2, y0 + 108, 15);
   txt(CFG.lema || '¡EL MEJOR PAÍS DE CHILE!', W / 2, y0 + 140, 16, '#ffe14d', 'center', true, W - 40);
+  ctx.font = '800 12px Arial'; ctx.fillStyle = '#9fd8ff'; ctx.textAlign = 'center'; ctx.fillText('🌀 MULTIVERSO DE SHILE · CARICATURAS 🌀', W / 2, y0 + 166, W - 40);
   // escena: auto con michi, pacos detrás cayendo en un hoyo
   const cy = y0 + 230; ctx.save(); ctx.translate(W / 2 + Math.sin(t * 1.5) * 30, cy); ctx.scale(13, 13); ctx.rotate(Math.PI / 2); drawCar(4.8, 2.4, '#ffcf3f', { kind:'player' }); ctx.restore();
   emoji('😺', W / 2 + Math.sin(t * 1.5) * 30, cy, 30);
@@ -1802,7 +1811,8 @@ function drawTitle(){
   ctx.font = '600 10px Arial'; ctx.fillStyle = 'rgba(255,255,255,.65)'; ctx.textAlign = 'center';
   ctx.fillText('Calles © colaboradores de OpenStreetMap (ODbL) · ' + (CFG.creditos || 'Hoyos: La Batalla de Maipú'), W / 2, H - SAFE_B - 70, W - 16);
   ctx.fillText('Anegamientos: Senapred · Obras: MTT, Red, Municipalidad · Juego de humor, sin fines oficiales', W / 2, H - SAFE_B - 55, W - 16);
-  ctx.fillText('Parodia. Personajes y nombres ficticios: cualquier similitud con personas reales es no intencional.', W / 2, H - SAFE_B - 40);
+  ctx.fillText('Caricaturas del multiverso de SHILE: personajes y nombres ficticios.', W / 2, H - SAFE_B - 40, W - 16);
+  ctx.fillText('Cualquier similitud con personas reales (o con Chile) es pura coincidencia.', W / 2, H - SAFE_B - 26, W - 16);
   UI.push({ x:W - 56, y:SAFE_T + 8, w:48, h:44, fn:() => SFX.toggle() }); emoji(SFX.on ? '🔊' : '🔇', W - 32, SAFE_T + 30, 22);
 }
 function drawComunas(){
@@ -1851,7 +1861,7 @@ function drawIntro(){
   let y = y0 + 186; ctx.fillStyle = '#fff'; ctx.textAlign = 'center';
   for (const l of wrap(STORY[L.id], W - 80, 14, 700)){ ctx.font = '700 14px Arial'; ctx.fillStyle = '#fff'; ctx.fillText(l, W / 2, y); y += 19; }
   y += 12;
-  const tips = [`${C.ico === '🟠' ? '🍩' : C.ico}  Cuida la barra "${C.lab}": hoyos, charcos, conos y choques la bajan.`,
+  const tips = ['🌀  Estás en SHILE, un multiverso parecido a Chile: todos son caricaturas.', `${C.ico === '🟠' ? '🍩' : C.ico}  Cuida la barra "${C.lab}": hoyos, charcos, conos y choques la bajan.`,
     '⬅ ⬆ ➡  Elige en cada cruce (si no, sigue el GPS). 👆 Arrastra para cambiar de pista. ⛔ Sentidos reales.',
     '🚨  Controles policiales: pasas y te persiguen. 🚇 Junto al ' + METRO_LINEA + ' puedes tomar el metro como atajo (+3 s por estación).',
     '🦺  ' + ALC + ' hace todas las pegas. 🎩 Ministro Bagatela: decretos absurdos y ¡frena en su inauguración!',

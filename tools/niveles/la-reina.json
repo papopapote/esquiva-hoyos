@@ -1,5 +1,30 @@
 {
- "levels": [],
+ "levels": [
+  {
+   "id": "feria",
+   "name": "Huevos de Feria Tobalaba",
+   "frm": "Feria Tobalaba",
+   "to": "Parque La Reina",
+   "cargo": "huevos",
+   "feria": true
+  },
+  {
+   "id": "sopa",
+   "name": "Sopaipillas con lluvia en La Reina",
+   "frm": "Metro Simón Bolívar",
+   "to": "Parque La Quintrala",
+   "cargo": "sopaipillas",
+   "rain": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en La Reina",
+   "frm": "Ilustre Municipalidad de La Reina",
+   "to": "Parque Padre Hurtado",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
  "cfg": {
   "comuna": "La Reina",
   "alcalde": "Alcalde Palacios-Presidente",
@@ -26,6 +51,16 @@
    "¡Escolten mi maletín, quedó solito!",
    "Necesito un informe sobre el color de las micros"
   ],
-  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "story": {
+   "feria": "La abuela necesita una docena de huevos de Feria Tobalaba y los espera en Parque La Reina. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Palacios-Presidente anda por ahí haciendo de todo.",
+   "sopa": "Llueve en La Reina: tiempo de sopaipillas. Llévalas crocantes de Metro Simón Bolívar a Parque La Quintrala sin que se pongan aguachentas. Ojo con las calles que se anegan.",
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de La Reina y su dueña lo espera en Parque Padre Hurtado. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "feria": "🥚 ¡Huevos sanos para la abuela! 🎖️",
+   "sopa": "🟠 ¡Sopaipillas crocantes! 🎖️",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🎖️"
+  }
  }
 }

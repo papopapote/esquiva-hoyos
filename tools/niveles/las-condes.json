@@ -1,5 +1,30 @@
 {
- "levels": [],
+ "levels": [
+  {
+   "id": "feria",
+   "name": "Huevos de All Food Market",
+   "frm": "All Food Market",
+   "to": "Parque Santa Rosa de Apoquindo",
+   "cargo": "huevos",
+   "feria": true
+  },
+  {
+   "id": "sopa",
+   "name": "Sopaipillas con lluvia en Las Condes",
+   "frm": "Metro Escuela Militar",
+   "to": "Parque Titanium",
+   "cargo": "sopaipillas",
+   "rain": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en Las Condes",
+   "frm": "Ilustre Municipalidad de Las Condes",
+   "to": "Parque Cerro Colorado",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
  "cfg": {
   "comuna": "Las Condes",
   "alcalde": "Alcaldesa San Martín-Salgan",
@@ -26,6 +51,16 @@
    "¡Escolten mi maletín, quedó solito!",
    "Necesito un informe sobre el color de las micros"
   ],
-  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "story": {
+   "feria": "La abuela necesita una docena de huevos de All Food Market y los espera en Parque Santa Rosa de Apoquindo. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcaldesa San Martín-Salgan anda por ahí haciendo de todo.",
+   "sopa": "Llueve en Las Condes: tiempo de sopaipillas. Llévalas crocantes de Metro Escuela Militar a Parque Titanium sin que se pongan aguachentas. Ojo con las calles que se anegan.",
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Las Condes y su dueña lo espera en Parque Cerro Colorado. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "feria": "🥚 ¡Huevos sanos para la abuela! 🚪",
+   "sopa": "🟠 ¡Sopaipillas crocantes! 🚪",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🚪"
+  }
  }
 }

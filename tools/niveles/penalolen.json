@@ -1,5 +1,29 @@
 {
- "levels": [],
+ "levels": [
+  {
+   "id": "torta",
+   "name": "La torta de Peñalolén",
+   "frm": "Ilustre Municipalidad de Peñalolén",
+   "to": "Parque Ciclovía Las Perdices",
+   "cargo": "torta"
+  },
+  {
+   "id": "novia",
+   "name": "La novia atrasada de Peñalolén",
+   "frm": "Metro Quilín",
+   "to": "Iglesia Fuente de Vida",
+   "cargo": "novia",
+   "rush": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en Peñalolén",
+   "frm": "Metro Macul",
+   "to": "Parque Avenida Departamental",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
  "cfg": {
   "comuna": "Peñalolén",
   "alcalde": "Alcalde Concha-123",
@@ -26,6 +50,16 @@
    "¡Escolten mi maletín, quedó solito!",
    "Necesito un informe sobre el color de las micros"
   ],
-  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "story": {
+   "torta": "La tía cumple 80 en Parque Ciclovía Las Perdices y tú llevas la torta de 3 pisos desde Ilustre Municipalidad de Peñalolén. Cada hoyo y cada choque la desarman. Alcalde Concha-123 prometió tapar los baches... él mismo.",
+   "novia": "La novia se quedó dormida en Metro Quilín. El novio espera en Iglesia Fuente de Vida y se le acaba la paciencia. Hora punta en Peñalolén: ¡suerte!",
+   "noche": "De noche, un michi sin churu se escapó a Metro Macul y su dueña lo espera en Parque Avenida Departamental. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "torta": "🎂 ¡Feliz cumpleaños, tía! 🗳️",
+   "novia": "💒 ¡Sí, acepto! 🗳️",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🗳️"
+  }
  }
 }

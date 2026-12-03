@@ -1,5 +1,30 @@
 {
- "levels": [],
+ "levels": [
+  {
+   "id": "feria",
+   "name": "Huevos de Feria La Castrina",
+   "frm": "Feria La Castrina",
+   "to": "Parque Maihue",
+   "cargo": "huevos",
+   "feria": true
+  },
+  {
+   "id": "novia",
+   "name": "La novia atrasada de San Joaquín",
+   "frm": "Metro Carlos Valdovinos",
+   "to": "Iglesia de Dios Voz en el Desierto",
+   "cargo": "novia",
+   "rush": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en San Joaquín",
+   "frm": "Ilustre Municipalidad de San Joaquín",
+   "to": "La Fábrica Patio Outlet",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
  "cfg": {
   "comuna": "San Joaquín",
   "alcalde": "Alcalde Labra-Cadabra",
@@ -26,6 +51,16 @@
    "¡Escolten mi maletín, quedó solito!",
    "Necesito un informe sobre el color de las micros"
   ],
-  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "story": {
+   "feria": "La abuela necesita una docena de huevos de Feria La Castrina y los espera en Parque Maihue. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Labra-Cadabra anda por ahí haciendo de todo.",
+   "novia": "La novia se quedó dormida en Metro Carlos Valdovinos. El novio espera en Iglesia de Dios Voz en el Desierto y se le acaba la paciencia. Hora punta en San Joaquín: ¡suerte!",
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de San Joaquín y su dueña lo espera en La Fábrica Patio Outlet. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "feria": "🥚 ¡Huevos sanos para la abuela! 🎩",
+   "novia": "💒 ¡Sí, acepto! 🎩",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🎩"
+  }
  }
 }

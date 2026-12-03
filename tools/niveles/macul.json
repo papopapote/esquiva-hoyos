@@ -1,5 +1,30 @@
 {
- "levels": [],
+ "levels": [
+  {
+   "id": "feria",
+   "name": "Huevos de Feria Parque Nuestra Señora del Carmen",
+   "frm": "Feria Parque Nuestra Señora del Carmen",
+   "to": "Parque Universitario",
+   "cargo": "huevos",
+   "feria": true
+  },
+  {
+   "id": "sopa",
+   "name": "Sopaipillas con lluvia en Macul",
+   "frm": "Metro Las Torres",
+   "to": "Parque Campus",
+   "cargo": "sopaipillas",
+   "rain": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en Macul",
+   "frm": "Ilustre Municipalidad de Macul",
+   "to": "Estadio Monumental",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
  "cfg": {
   "comuna": "Macul",
   "alcalde": "Profe Espinoza DT",
@@ -26,6 +51,16 @@
    "¡Escolten mi maletín, quedó solito!",
    "Necesito un informe sobre el color de las micros"
   ],
-  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)"
+  "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
+  "story": {
+   "feria": "La abuela necesita una docena de huevos de Feria Parque Nuestra Señora del Carmen y los espera en Parque Universitario. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Profe Espinoza DT anda por ahí haciendo de todo.",
+   "sopa": "Llueve en Macul: tiempo de sopaipillas. Llévalas crocantes de Metro Las Torres a Parque Campus sin que se pongan aguachentas. Ojo con las calles que se anegan.",
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Macul y su dueña lo espera en Estadio Monumental. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "feria": "🥚 ¡Huevos sanos para la abuela! 📋",
+   "sopa": "🟠 ¡Sopaipillas crocantes! 📋",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 📋"
+  }
  }
 }
