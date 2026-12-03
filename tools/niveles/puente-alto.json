@@ -1,5 +1,30 @@
 {
- "levels": [],
+ "levels": [
+  {
+   "id": "feria",
+   "name": "Huevos de Feria Artesanal",
+   "frm": "Feria Artesanal",
+   "to": "Parque Nelson Ríos - Barrio Francés",
+   "cargo": "huevos",
+   "feria": true
+  },
+  {
+   "id": "sopa",
+   "name": "Sopaipillas con lluvia en Puente Alto",
+   "frm": "Metro Protectora de la Infancia",
+   "to": "Parque Monteverde",
+   "cargo": "sopaipillas",
+   "rain": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en Puente Alto",
+   "frm": "Ilustre Municipalidad de Puente Alto",
+   "to": "Estadio Municipal de Puente Alto",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
  "cfg": {
   "comuna": "Puente Alto",
   "alcalde": "Alcalde Toledo-Plata",
@@ -39,6 +64,16 @@
    "items": "🌉🪜🌉",
    "cartel": "EL PUENTE MÁS ALTO",
    "gorro": "⛑️"
+  },
+  "story": {
+   "feria": "La abuela necesita una docena de huevos de Feria Artesanal y los espera en Parque Nelson Ríos - Barrio Francés. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Toledo-Plata anda por ahí haciendo de todo.",
+   "sopa": "Llueve en Puente Alto: tiempo de sopaipillas. Llévalas crocantes de Metro Protectora de la Infancia a Parque Monteverde sin que se pongan aguachentas. Ojo con las calles que se anegan.",
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Puente Alto y su dueña lo espera en Estadio Municipal de Puente Alto. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "feria": "🥚 ¡Huevos sanos para la abuela! 💸",
+   "sopa": "🟠 ¡Sopaipillas crocantes! 💸",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 💸"
   }
  }
 }

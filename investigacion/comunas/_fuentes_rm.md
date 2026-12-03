@@ -18,3 +18,8 @@
 ## Obras
 - Av. Tobalaba repavimentación hasta feb 2026 (En Cancha 15-10-2025): https://www.encancha.cl/enlahora/movilidad/2025/10/15/anuncian-desvios-en-importante-avenida-de-la-region-metropolitana-estos-recorridos-de-red-se-veran-afectados-hasta-febrero/
 - Américo Vespucio Las Condes pista buses baches (La Tercera, sin fecha) [SIN VERIFICAR]: https://www.latercera.com/nacional/noticia/avo-ha-sido-un-dolor-de-cabeza-las-condes-apunta-al-mop-por-mal-estado-de-un-tramo-de-avenida-americo-vespucio/
+
+## Estereotipo "ñuñoíno" (consultado 2026-12-03, WebSearch) — para la escena del alcalde de Ñuñoa
+- Emol, 12-06-2023: "De 'Ñuñork' a 'ñuñoíno' como sinónimo de 'progre'": caricatura hippie/hipster, vegano, lentes, cortavientos, barba, bicicleta; 'Ñuñork' desde los 90. https://www.emol.com/noticias/Nacional/2023/06/12/1097697/caricatura-de-nunoa-y-ninoinos.html
+- Kilómetro Cero: "Radiografía del ñuñoíno en las redes: el meme del estallido social" (Plaza Ñuñoa). https://kilometrocero.cl/radiografia-del-nunoino-en-las-redes-el-meme-del-estallido-social/
+- Vecinos y autoridades rechazan la caricatura (La Hora 05-06-2023; La Cuarta). Suéter de lana: [SUPUESTO] pedido del usuario, no aparece literal en las fuentes.

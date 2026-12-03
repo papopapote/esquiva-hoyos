@@ -67,7 +67,7 @@ E = {  # (toldo, objetos, cartel, grito, gorro): juego literal con el nombre de 
  'recoleta': ('#43a047', '♻️🗑️📦', 'RECOLETA RECOLECTA', '¡Recolecto todo, hasta los hoyos!', '🧢'),
  'huechuraba': ('#6d4c41', '🕳️🕳️🕳️', 'HUECO-RABA: COLECCIÓN DE HUECOS', '¡Tenemos el hueco más grande del norte!', ''),
  'providencia': ('#bbdefb', '😇☁️🌈', 'DIVINA PROVIDENCIA', '¡Que la Providencia tape este hoyo!', '😇'),
- 'nunoa': ('#0984e3', '🥟🥟🔠', 'ÑOQUIS DEL 29 (CON Ñ)', '¡Ñoquis con doble Ñ, solo en Ñuñoa!', '👨‍🍳'),
+ 'nunoa': ('#6d8a5a', '🚲🥑☕', 'ÑUÑORK · CAFÉ VEGANO', '¡Bájate del auto y súbete a la bici, vecino!', ''),
  'las-condes': ('#4a148c', '🏰🦇🍷', 'CASTILLO DEL CONDE', '¡Bienvenidos a mi castillo... salgan de mi castillo!', '🧛'),
  'vitacura': ('#ffa726', '🍊💊🥤', 'VITA-CURA: VITAMINAS', '¡Vitamina C para la calle!', ''),
  'lo-barnechea': ('#576574', '⛷️🏔️🚠', 'A FARELLONES (SIN METRO)', '¡Teleférico al Metro que no existe!', '🎿'),
@@ -91,5 +91,10 @@ for slug, (col, items, cartel, grito, gorro) in E.items():
     d = json.load(open(p, encoding='utf-8')); c = d['cfg']
     c['escena'] = dict(toldo=col, items=items, cartel=cartel, gorro=gorro)
     c['mayor'] = [grito, grito] + [m for m in c.get('mayor', []) if m not in [x[3] for x in E.values()] and m != grito]   # el grito sale más seguido
+    json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+ROPA = {'nunoa': dict(ropa='sweater', lentes=True, barba=True, color='#6d8a5a')}   # ñuñoíno: suéter de lana, lentes y barba (ver _fuentes_rm.md)
+for slug, r in ROPA.items():
+    p = os.path.join(HERE, slug + '.json'); d = json.load(open(p, encoding='utf-8'))
+    d['cfg']['escena'].update({k: v for k, v in r.items() if k != 'color'}); d['cfg']['color'] = r['color']
     json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('escenas', len(E))

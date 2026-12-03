@@ -1570,9 +1570,16 @@ function alcaldeFig(x, y){
   ctx.save(); ctx.translate(x, y); ctx.scale(1.45, 1.45); ctx.strokeStyle = '#1a1a1a'; ctx.lineWidth = 1.5;
   ctx.fillStyle = 'rgba(0,0,0,.25)'; ctx.beginPath(); ctx.ellipse(0, 22, 13, 4, 0, 0, TAU); ctx.fill();
   ctx.fillStyle = '#222'; rr(-6, 14, 5, 8, 1.5); ctx.fill(); rr(1, 14, 5, 8, 1.5); ctx.fill();                       // piernas
-  ctx.fillStyle = col; rr(-9, -3 + bob, 18, 19, 4); ctx.fill(); ctx.stroke();                                         // terno
-  ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.moveTo(-3, -3 + bob); ctx.lineTo(0, 4 + bob); ctx.lineTo(3, -3 + bob); ctx.fill();   // camisa
-  ctx.fillStyle = '#d63031'; ctx.beginPath(); ctx.moveTo(-1, -1 + bob); ctx.lineTo(1, -1 + bob); ctx.lineTo(0, 6 + bob); ctx.fill(); // corbata
+  const ES = CFG.escena || {};
+  ctx.fillStyle = col; rr(-9, -3 + bob, 18, 19, 4); ctx.fill(); ctx.stroke();                                         // terno o suéter
+  if (ES.ropa === 'sweater'){   // suéter de lana con rombos y cuello alto
+    ctx.strokeStyle = 'rgba(255,255,255,.55)'; ctx.lineWidth = 0.8;
+    for (let r = 0; r < 3; r++) for (let k = -1; k <= 1; k++){ const cx = k * 5.5, cy = 1 + r * 5 + bob; ctx.beginPath(); ctx.moveTo(cx, cy - 2); ctx.lineTo(cx + 2, cy); ctx.lineTo(cx, cy + 2); ctx.lineTo(cx - 2, cy); ctx.closePath(); ctx.stroke(); }
+    ctx.strokeStyle = '#1a1a1a'; ctx.lineWidth = 1.5; ctx.fillStyle = col; rr(-5, -5 + bob, 10, 4, 2); ctx.fill(); ctx.stroke();
+  } else {
+    ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.moveTo(-3, -3 + bob); ctx.lineTo(0, 4 + bob); ctx.lineTo(3, -3 + bob); ctx.fill();   // camisa
+    ctx.fillStyle = '#d63031'; ctx.beginPath(); ctx.moveTo(-1, -1 + bob); ctx.lineTo(1, -1 + bob); ctx.lineTo(0, 6 + bob); ctx.fill(); // corbata
+  }
   // banda tricolor de alcalde
   for (const [k, c] of [[0, '#0039a6'], [1, '#fff'], [2, '#d52b1e']]){ ctx.strokeStyle = c; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(-8 + k * 1.5, -2 + bob); ctx.lineTo(7 + k * 1.5 - 4, 14 + bob); ctx.stroke(); }
   ctx.strokeStyle = '#1a1a1a'; ctx.lineWidth = 1.5;
@@ -1587,7 +1594,9 @@ function alcaldeFig(x, y){
   if (ella){ ctx.beginPath(); ctx.ellipse(-9, -9 + bob, 3, 8, 0.2, 0, TAU); ctx.ellipse(9, -9 + bob, 3, 8, -0.2, 0, TAU); ctx.fill(); }
   ctx.fillStyle = '#1a1a1a'; ctx.beginPath(); ctx.arc(-3.5, -13 + bob, 1.4, 0, TAU); ctx.arc(3.5, -13 + bob, 1.4, 0, TAU); ctx.fill();
   ctx.beginPath(); ctx.arc(0, -9 + bob, 3.6, 0.15 * Math.PI, 0.85 * Math.PI); ctx.stroke();
-  const gorro = CFG.escena && CFG.escena.gorro;
+  if (ES.barba){ ctx.fillStyle = '#3b2a1a'; ctx.beginPath(); ctx.arc(0, -9 + bob, 8, 0.05 * Math.PI, 0.95 * Math.PI); ctx.fill(); ctx.fillStyle = '#f1c27d'; ctx.beginPath(); ctx.ellipse(0, -8.5 + bob, 2.6, 1.3, 0, 0, TAU); ctx.fill(); }
+  if (ES.lentes){ ctx.lineWidth = 1.2; ctx.beginPath(); ctx.arc(-3.8, -13 + bob, 2.8, 0, TAU); ctx.moveTo(6.6, -13 + bob); ctx.arc(3.8, -13 + bob, 2.8, 0, TAU); ctx.moveTo(-1, -13 + bob); ctx.lineTo(1, -13 + bob); ctx.stroke(); ctx.lineWidth = 1.5; }
+  const gorro = ES.gorro;
   if (gorro === '🔴'){ ctx.fillStyle = '#d32f2f'; ctx.beginPath(); ctx.arc(0, -15 + bob, 13, Math.PI * 0.95, Math.PI * 2.05); ctx.lineTo(11, -4 + bob); ctx.lineTo(8, -6 + bob); ctx.arc(0, -13 + bob, 9, 0, Math.PI, true); ctx.lineTo(-11, -4 + bob); ctx.closePath(); ctx.fill(); ctx.stroke(); }   // capucha de Caperucita
   ctx.restore();
   if (gorro && gorro !== '🔴') emoji(gorro, x, y - 36 + bob * 1.45, 24);

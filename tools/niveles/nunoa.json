@@ -31,6 +31,8 @@
   "prop": "🤳",
   "lema": "¡ÑUÑOA: LA REJA QUEDÓ PEOR!",
   "mayor": [
+   "¡Bájate del auto y súbete a la bici, vecino!",
+   "¡Bájate del auto y súbete a la bici, vecino!",
    "¡Ñoquis con doble Ñ, solo en Ñuñoa!",
    "¡Ñoquis con doble Ñ, solo en Ñuñoa!",
    "¡Café, poesía y cuidado con la reja!",
@@ -67,13 +69,16 @@
    "noche": "😼 ¡Michi rescatado y General sin medallas! 🤳"
   },
   "efecto": "selfie",
-  "color": "#0984e3",
+  "color": "#6d8a5a",
   "sub": "Fiscaliza con su propio celular. Ojo con las rejas.",
   "escena": {
-   "toldo": "#0984e3",
-   "items": "🥟🥟🔠",
-   "cartel": "ÑOQUIS DEL 29 (CON Ñ)",
-   "gorro": "👨‍🍳"
+   "toldo": "#6d8a5a",
+   "items": "🚲🥑☕",
+   "cartel": "ÑUÑORK · CAFÉ VEGANO",
+   "gorro": "",
+   "ropa": "sweater",
+   "lentes": true,
+   "barba": true
   }
  }
 }
