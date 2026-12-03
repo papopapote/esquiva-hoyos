@@ -1,5 +1,29 @@
 {
- "levels": [],
+ "levels": [
+  {
+   "id": "torta",
+   "name": "La torta de Lo Barnechea",
+   "frm": "Ilustre Municipalidad de Lo Barnechea",
+   "to": "Parque Francisco Bulnes",
+   "cargo": "torta"
+  },
+  {
+   "id": "novia",
+   "name": "La novia atrasada de Lo Barnechea",
+   "frm": "Patio Andino",
+   "to": "Parroquia Santa Teresa de Los Andes",
+   "cargo": "novia",
+   "rush": true
+  },
+  {
+   "id": "noche",
+   "name": "El michi de noche en Lo Barnechea",
+   "frm": "Estación Senda 9 Sur",
+   "to": "Parque De Las Rosas",
+   "cargo": "gato",
+   "night": true
+  }
+ ],
  "cfg": {
   "comuna": "Lo Barnechea",
   "alcalde": "Alcalde Alessandri-Sin-Metro",
@@ -37,6 +61,16 @@
    "items": "⛷️🏔️🚠",
    "cartel": "A FARELLONES (SIN METRO)",
    "gorro": "🎿"
+  },
+  "story": {
+   "torta": "La tía cumple 80 en Parque Francisco Bulnes y tú llevas la torta de 3 pisos desde Ilustre Municipalidad de Lo Barnechea. Cada hoyo y cada choque la desarman. Alcalde Alessandri-Sin-Metro prometió tapar los baches... él mismo.",
+   "novia": "La novia se quedó dormida en Patio Andino. El novio espera en Parroquia Santa Teresa de Los Andes y se le acaba la paciencia. Hora punta en Lo Barnechea: ¡suerte!",
+   "noche": "De noche, un michi sin churu se escapó a Estación Senda 9 Sur y su dueña lo espera en Parque De Las Rosas. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+  },
+  "fin": {
+   "torta": "🎂 ¡Feliz cumpleaños, tía! 🚇",
+   "novia": "💒 ¡Sí, acepto! 🚇",
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🚇"
   }
  }
 }
