@@ -1,127 +1,129 @@
 {
- "comuna": "San Bernardo",
- "consultado": "2026-12-03",
- "alcalde": {
-  "nombre_real": "Christopher White",
-  "partido": "PS",
-  "periodo": "2024-2028",
-  "fuente": "https://www.theclinic.cl/2026/10/16/christopher-white-ps-alcalde-de-san-bernardo-el-tiempo-de-boric-y-bachelet-ya-paso-hoy-chile-es-otro/",
-  "anecdotas_divertidas": [
-   {
-    "hecho": "[SUPUESTO] Sin anécdota divertida sobre él. Frase pública: 'Hay un Chile A y un Chile B' sobre seguridad (CNN Chile); su municipio hizo 'Halloween Mayor 2026' con coreografía Thriller (él no aparece).",
-    "url": "https://www.cnnchile.com/lodijeronencnn/alcalde-white-cuestiona-seguridad-san-bernardo-amenazado-muerte/",
-    "fecha": "2025"
-   }
+  "comuna": "San Bernardo",
+  "consultado": "2026-12-03",
+  "alcalde": {
+    "nombre_real": "Christopher White",
+    "partido": "PS",
+    "periodo": "2024-2028",
+    "fuente": "https://www.theclinic.cl/2026/10/16/christopher-white-ps-alcalde-de-san-bernardo-el-tiempo-de-boric-y-bachelet-ya-paso-hoy-chile-es-otro/",
+    "anecdotas_divertidas": [
+      {
+        "hecho": "[SUPUESTO] Sin anécdota divertida sobre él. Frase pública: 'Hay un Chile A y un Chile B' sobre seguridad (CNN Chile); su municipio hizo 'Halloween Mayor 2026' con coreografía Thriller (él no aparece).",
+        "url": "https://www.cnnchile.com/lodijeronencnn/alcalde-white-cuestiona-seguridad-san-bernardo-amenazado-muerte/",
+        "fecha": "2025"
+      }
+    ],
+    "rasgo_comico": "[SUPUESTO] Alcalde del 'Chile A y Chile B': divide la calle en dos pistas.",
+    "rasgos_publicos": "1) Pide militares en las calles. 2) Amenazas de muerte (CNN/Emol). 3) 'Considera renunciar' por el crimen organizado (Emol 06-09-2026).",
+    "memes": [],
+    "memes_nota": "no encontrado"
+  },
+  "hoyos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
   ],
-  "rasgo_comico": "[SUPUESTO] Alcalde del 'Chile A y Chile B': divide la calle en dos pistas.",
-  "rasgos_publicos": "1) Pide militares en las calles. 2) Amenazas de muerte (CNN/Emol). 3) 'Considera renunciar' por el crimen organizado (Emol 06-09-2026)."
- },
- "hoyos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "obras_y_cierres": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "anegamientos": [
-  {
-   "lugar": "Pasos inferiores Freire, Colón, O'Higgins, San José, Eucaliptus y Regina Gálvez",
-   "cruce": [
-    "Freire",
-    "Colón",
-    "O'Higgins",
-    "San José",
-    "Eucaliptus",
-    "Regina Gálvez"
-   ],
-   "detalle": "Seis pasos bajo nivel en puntos críticos Minvu (jul-2026); San José a la altura de Portales con agua el 21-10-2026.",
-   "fuente": "CNN Chile / El Desconcierto",
-   "url": "https://www.cnnchile.com/pais/los-22-puntos-criticos-que-resguarda-el-minvu-por-el-temporal-que-afectara-a-la-region-metropolitana-hay-riesgo-de-inundaciones-en-calles/"
-  }
- ],
- "robos_de_vehiculos": [
-  {
-   "lugar": "San Bernardo (encerronas)",
-   "cruce": [],
-   "detalle": "San Bernardo: 756 casos en 2024 (2º); top 3 en robo violento 2025.",
-   "fuente": "Meganoticias, 01-09-2025",
-   "url": "https://www.meganoticias.cl/nacional/497389-comunas-con-mas-encerronas-de-la-region-metropolitana-pdp-01-09-2025.html"
-  }
- ],
- "trafico": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "lugares": [
-  {
-   "nombre": "Plaza de Armas de San Bernardo",
-   "categoria": "plaza",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Metro Observatorio (L2, extensión; SIN VERIFICAR)",
-   "categoria": "metro",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Av. Gran Avenida",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Paso inferior San José",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "Anegable."
-  },
-  {
-   "nombre": "Estación San Bernardo",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Cerro Chena",
-   "categoria": "parque",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Av. Colón",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Feria Libre de San Bernardo",
-   "categoria": "feria",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  }
- ],
- "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
- "ideas_mision": [
-  "[IDEA] Pasar el paso inferior inundado con una torta",
-  "[IDEA] Esquivar una encerrona en el trébol de la autopista",
-  "[IDEA] Convencer a los militares ficticios de cuidar el pan amasado"
- ]
+  "obras_y_cierres": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "anegamientos": [
+    {
+      "lugar": "Pasos inferiores Freire, Colón, O'Higgins, San José, Eucaliptus y Regina Gálvez",
+      "cruce": [
+        "Freire",
+        "Colón",
+        "O'Higgins",
+        "San José",
+        "Eucaliptus",
+        "Regina Gálvez"
+      ],
+      "detalle": "Seis pasos bajo nivel en puntos críticos Minvu (jul-2026); San José a la altura de Portales con agua el 21-10-2026.",
+      "fuente": "CNN Chile / El Desconcierto",
+      "url": "https://www.cnnchile.com/pais/los-22-puntos-criticos-que-resguarda-el-minvu-por-el-temporal-que-afectara-a-la-region-metropolitana-hay-riesgo-de-inundaciones-en-calles/"
+    }
+  ],
+  "robos_de_vehiculos": [
+    {
+      "lugar": "San Bernardo (encerronas)",
+      "cruce": [],
+      "detalle": "San Bernardo: 756 casos en 2024 (2º); top 3 en robo violento 2025.",
+      "fuente": "Meganoticias, 01-09-2025",
+      "url": "https://www.meganoticias.cl/nacional/497389-comunas-con-mas-encerronas-de-la-region-metropolitana-pdp-01-09-2025.html"
+    }
+  ],
+  "trafico": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "lugares": [
+    {
+      "nombre": "Plaza de Armas de San Bernardo",
+      "categoria": "plaza",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Metro Observatorio (L2, extensión; SIN VERIFICAR)",
+      "categoria": "metro",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Av. Gran Avenida",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Paso inferior San José",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "Anegable."
+    },
+    {
+      "nombre": "Estación San Bernardo",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Cerro Chena",
+      "categoria": "parque",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Av. Colón",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Feria Libre de San Bernardo",
+      "categoria": "feria",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    }
+  ],
+  "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+  "ideas_mision": [
+    "[IDEA] Pasar el paso inferior inundado con una torta",
+    "[IDEA] Esquivar una encerrona en el trébol de la autopista",
+    "[IDEA] Convencer a los militares ficticios de cuidar el pan amasado"
+  ]
 }

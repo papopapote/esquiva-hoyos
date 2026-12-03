@@ -1,0 +1,25 @@
+{
+  "alcalde": {
+    "nombre_real": "Tomás Vodanovic",
+    "memes": [
+      {
+        "meme": "Perrito de Maipú: el alcalde pide por redes encontrar al dueño de un perrito que esperaba afuera del local de votación",
+        "url": "https://eldesconcierto.cl/2023/05/08/video-aparece-el-perrito-de-maipu-asi-fue-la-historia-mas-viral-de-las-elecciones",
+        "fecha": "2023-05 (según URL; fecha exacta sin verificar)",
+        "idea_juego": "El perrito perdido es la carga: entregarlo antes del hoyo."
+      },
+      {
+        "meme": "Fiesta de cumpleaños con temática completa \"Tomás Vodanovic\" viralizada en TikTok",
+        "url": "https://www.13.cl/programas/entretencion/actualidad/el-alcalde-es-furor-en-redes-sociales-joven-celebra-su-cumpleanos",
+        "fecha": "sin fecha verificada",
+        "idea_juego": "Misión: llevar la torta temática del alcalde a la fiesta."
+      },
+      {
+        "meme": "Afiche de \"fiesta del Apruebo\" viralizado; Contralorito le tiró una indirecta y él respondió con humor",
+        "url": "https://www.theclinic.cl/2022/07/21/indirecta-contralorito-alcalde-vodanovic-maipu/",
+        "fecha": "2022-07-21",
+        "idea_juego": "Contralorito aparece como NPC que lanza indirectas desde el borde."
+      }
+    ]
+  }
+}

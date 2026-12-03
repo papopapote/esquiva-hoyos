@@ -1,102 +1,104 @@
 {
- "comuna": "El Bosque",
- "consultado": "2026-12-03",
- "alcalde": {
-  "nombre_real": "Manuel Zúñiga",
-  "partido": "no verificado",
-  "periodo": "2024-2028",
-  "fuente": "https://redgol.cl/tendencias/elecciones-todos-los-alcaldes-electos-en-la-region-metropolitana",
-  "anecdotas_divertidas": [
-   {
-    "hecho": "[SUPUESTO] El municipio convoca al 'Carnaval por los Derechos de la Niñez' pidiendo a las familias ir con disfraces, cotillón e instrumentos; el alcalde y el Concejo encabezan. Sin anécdota viral hallada (3 búsquedas).",
-    "url": "https://www.municipalidadelbosque.cl/cartelera-de-eventos/el-bosque-celebrara-a-lo-grande-el-carnaval-por-los-derechos-de-la-ninez-y-adolescencia/",
-    "fecha": "sin fecha visible"
-   }
+  "comuna": "El Bosque",
+  "consultado": "2026-12-03",
+  "alcalde": {
+    "nombre_real": "Manuel Zúñiga",
+    "partido": "no verificado",
+    "periodo": "2024-2028",
+    "fuente": "https://redgol.cl/tendencias/elecciones-todos-los-alcaldes-electos-en-la-region-metropolitana",
+    "anecdotas_divertidas": [
+      {
+        "hecho": "[SUPUESTO] El municipio convoca al 'Carnaval por los Derechos de la Niñez' pidiendo a las familias ir con disfraces, cotillón e instrumentos; el alcalde y el Concejo encabezan. Sin anécdota viral hallada (3 búsquedas).",
+        "url": "https://www.municipalidadelbosque.cl/cartelera-de-eventos/el-bosque-celebrara-a-lo-grande-el-carnaval-por-los-derechos-de-la-ninez-y-adolescencia/",
+        "fecha": "sin fecha visible"
+      }
+    ],
+    "rasgo_comico": "[SUPUESTO] Alcalde del carnaval: asiste a cada fiesta comunal con disfraz, cotillón y instrumentos.",
+    "rasgos_publicos": "No encontrado: solo se confirmó el nombre en redgol; rasgos públicos no investigados. [SIN VERIFICAR]",
+    "memes": [],
+    "memes_nota": "no encontrado"
+  },
+  "hoyos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
   ],
-  "rasgo_comico": "[SUPUESTO] Alcalde del carnaval: asiste a cada fiesta comunal con disfraz, cotillón y instrumentos.",
-  "rasgos_publicos": "No encontrado: solo se confirmó el nombre en redgol; rasgos públicos no investigados. [SIN VERIFICAR]"
- },
- "hoyos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "obras_y_cierres": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "anegamientos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró anegamientos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "robos_de_vehiculos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "trafico": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "lugares": [
-  {
-   "nombre": "Av. Gran Avenida",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Base Aérea El Bosque",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Academia Politécnica Militar",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Av. Jorge Alessandri",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Metro El Bosque (L2)",
-   "categoria": "metro",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  }
- ],
- "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
- "ideas_mision": [
-  "[IDEA] Llevar una sandía a la feria sin que se parta en Gran Avenida",
-  "[IDEA] Pasar un paso a nivel con micro atascada",
-  "[IDEA] Llegar a tiempo a la reunión vecinal con las sopaipillas"
- ]
+  "obras_y_cierres": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "anegamientos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró anegamientos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "robos_de_vehiculos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "trafico": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "lugares": [
+    {
+      "nombre": "Av. Gran Avenida",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Base Aérea El Bosque",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Academia Politécnica Militar",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Av. Jorge Alessandri",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Metro El Bosque (L2)",
+      "categoria": "metro",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    }
+  ],
+  "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+  "ideas_mision": [
+    "[IDEA] Llevar una sandía a la feria sin que se parta en Gran Avenida",
+    "[IDEA] Pasar un paso a nivel con micro atascada",
+    "[IDEA] Llegar a tiempo a la reunión vecinal con las sopaipillas"
+  ]
 }

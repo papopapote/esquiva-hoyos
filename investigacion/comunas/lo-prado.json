@@ -1,96 +1,98 @@
 {
- "comuna": "Lo Prado",
- "consultado": "2026-12-03",
- "alcalde": {
-  "nombre_real": "Maximiliano Ríos Galleguillos",
-  "partido": "PPD",
-  "periodo": "2024-2028 (reelecto oct-2024 con 56,49%; Gonzalo Navarrete fue alcalde 2015-2016, NO el actual)",
-  "fuente": "https://www.meganoticias.cl/nacional/463348-resultados-elecciones-municipales-2024-comuna-lo-prado-quien-gano-en-alcalde.html ; https://www.leylobby.gob.cl/instituciones/MU146/cargos-pasivos?todos=1 (consultado 2026-12-03; verificado vía buscador, no abrí Servel)",
-  "anecdotas_divertidas": [
-   {
-    "hecho": "[SUPUESTO] No se halló anécdota divertida. Dato público: el municipio se querelló por un video viral de perros muertos en sacos y calificó el simulacro de balacera de un concejal como 'irresponsable'.",
-    "url": "https://www.cnnchile.com/pais/sacos-perros-muertos-lo-prado/",
-    "fecha": "sin fecha visible"
-   }
+  "comuna": "Lo Prado",
+  "consultado": "2026-12-03",
+  "alcalde": {
+    "nombre_real": "Maximiliano Ríos Galleguillos",
+    "partido": "PPD",
+    "periodo": "2024-2028 (reelecto oct-2024 con 56,49%; Gonzalo Navarrete fue alcalde 2015-2016, NO el actual)",
+    "fuente": "https://www.meganoticias.cl/nacional/463348-resultados-elecciones-municipales-2024-comuna-lo-prado-quien-gano-en-alcalde.html ; https://www.leylobby.gob.cl/instituciones/MU146/cargos-pasivos?todos=1 (consultado 2026-12-03; verificado vía buscador, no abrí Servel)",
+    "anecdotas_divertidas": [
+      {
+        "hecho": "[SUPUESTO] No se halló anécdota divertida. Dato público: el municipio se querelló por un video viral de perros muertos en sacos y calificó el simulacro de balacera de un concejal como 'irresponsable'.",
+        "url": "https://www.cnnchile.com/pais/sacos-perros-muertos-lo-prado/",
+        "fecha": "sin fecha visible"
+      }
+    ],
+    "rasgo_comico": "[SUPUESTO] Alcalde defensor de los perros que se querella contra todo el que maltrate a un guau.",
+    "rasgos_publicos": "1) Querella por abuso animal (CNN Chile). 2) Tildó de 'irresponsable' un simulacro de balacera con adultos mayores (2024, https://www.cnnchile.com/pais/municipalidad-lo-prado-simulacro-balacera-irrepsonsable/). Conflicto de nombre: Wikipedia lista a Gonzalo Navarrete; redgol y documentos municipales dicen Ríos.",
+    "memes": [],
+    "memes_nota": "no encontrado"
+  },
+  "hoyos": [
+    {
+      "lugar": "Lo Prado (calles por definir)",
+      "cruce": [],
+      "detalle": "Segunda etapa de Chao Baches incluye Lo Prado según T13 (sin calles; Meganoticias no la menciona: contradicción).",
+      "fuente": "T13, 28-10-2026",
+      "url": "https://www.t13.cl/noticia/nacional/inicio-del-plan-chao-baches-estas-seran-las-primeras-10-comunas-beneficiadas-28-10-2026"
+    }
   ],
-  "rasgo_comico": "[SUPUESTO] Alcalde defensor de los perros que se querella contra todo el que maltrate a un guau.",
-  "rasgos_publicos": "1) Querella por abuso animal (CNN Chile). 2) Tildó de 'irresponsable' un simulacro de balacera con adultos mayores (2024, https://www.cnnchile.com/pais/municipalidad-lo-prado-simulacro-balacera-irrepsonsable/). Conflicto de nombre: Wikipedia lista a Gonzalo Navarrete; redgol y documentos municipales dicen Ríos."
- },
- "hoyos": [
-  {
-   "lugar": "Lo Prado (calles por definir)",
-   "cruce": [],
-   "detalle": "Segunda etapa de Chao Baches incluye Lo Prado según T13 (sin calles; Meganoticias no la menciona: contradicción).",
-   "fuente": "T13, 28-10-2026",
-   "url": "https://www.t13.cl/noticia/nacional/inicio-del-plan-chao-baches-estas-seran-las-primeras-10-comunas-beneficiadas-28-10-2026"
-  }
- ],
- "obras_y_cierres": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "anegamientos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró anegamientos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "robos_de_vehiculos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "trafico": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "lugares": [
-  {
-   "nombre": "Av. San Pablo",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "Eje principal [SIN VERIFICAR]."
-  },
-  {
-   "nombre": "Av. Neptuno",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "Eje limítrofe [SIN VERIFICAR]."
-  },
-  {
-   "nombre": "Av. Teniente Cruz",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "Eje poniente [SIN VERIFICAR]."
-  },
-  {
-   "nombre": "Plaza de Lo Prado",
-   "categoria": "plaza",
-   "direccion": "",
-   "por_que": "Centro cívico [SIN VERIFICAR]."
-  }
- ],
- "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
- "ideas_mision": [
-  "[IDEA] Rescatar un perro de la perrera municipal y llevarlo al alcalde sin que se querelle",
-  "[IDEA] Llevar empanadas de pino a la población en hora punta",
-  "[IDEA] Evitar el simulacro de balacera del concejal"
- ]
+  "obras_y_cierres": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "anegamientos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró anegamientos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "robos_de_vehiculos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "trafico": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "lugares": [
+    {
+      "nombre": "Av. San Pablo",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "Eje principal [SIN VERIFICAR]."
+    },
+    {
+      "nombre": "Av. Neptuno",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "Eje limítrofe [SIN VERIFICAR]."
+    },
+    {
+      "nombre": "Av. Teniente Cruz",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "Eje poniente [SIN VERIFICAR]."
+    },
+    {
+      "nombre": "Plaza de Lo Prado",
+      "categoria": "plaza",
+      "direccion": "",
+      "por_que": "Centro cívico [SIN VERIFICAR]."
+    }
+  ],
+  "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+  "ideas_mision": [
+    "[IDEA] Rescatar un perro de la perrera municipal y llevarlo al alcalde sin que se querelle",
+    "[IDEA] Llevar empanadas de pino a la población en hora punta",
+    "[IDEA] Evitar el simulacro de balacera del concejal"
+  ]
 }

@@ -1,108 +1,110 @@
 {
- "comuna": "La Reina",
- "consultado": "2026-12-03",
- "alcalde": {
-  "nombre_real": "José Manuel Palacios",
-  "partido": "UDI (vicepresidente UDI según CNN 2021)",
-  "periodo": "2024-2028",
-  "fuente": "https://www.cnnchile.com/pais/concejales-la-reina-critican-advertencia-alcalde-palacios/",
-  "anecdotas_divertidas": [
-   {
-    "hecho": "[SUPUESTO] Sin anécdota divertida (3 búsquedas). Rasgo público: preside la Amuch (asociación de municipios) desde abril 2025; ya decretó emergencia comunal con vigilantes civiles.",
-    "url": "https://www.latercera.com/nacional/noticia/amuch-en-problemas-municipios-evaluan-salirse-o-disminuir-aportes-a-la-asociacion-comunal-de-la-derecha",
-    "fecha": "2026"
-   }
+  "comuna": "La Reina",
+  "consultado": "2026-12-03",
+  "alcalde": {
+    "nombre_real": "José Manuel Palacios",
+    "partido": "UDI (vicepresidente UDI según CNN 2021)",
+    "periodo": "2024-2028",
+    "fuente": "https://www.cnnchile.com/pais/concejales-la-reina-critican-advertencia-alcalde-palacios/",
+    "anecdotas_divertidas": [
+      {
+        "hecho": "[SUPUESTO] Sin anécdota divertida (3 búsquedas). Rasgo público: preside la Amuch (asociación de municipios) desde abril 2025; ya decretó emergencia comunal con vigilantes civiles.",
+        "url": "https://www.latercera.com/nacional/noticia/amuch-en-problemas-municipios-evaluan-salirse-o-disminuir-aportes-a-la-asociacion-comunal-de-la-derecha",
+        "fecha": "2026"
+      }
+    ],
+    "rasgo_comico": "[SUPUESTO] Alcalde presidente de todo: preside hasta el atochamiento y el chaleco amarillo.",
+    "rasgos_publicos": "1) Amigo de Kast y presidente Amuch. 2) Descuento a vecinos en academia de tiro (CNN 2018). 3) Emergencia comunal con vigilantes civiles.",
+    "memes": [],
+    "memes_nota": "no encontrado (descartado por criterio): lo único fue un afiche de campaña 2016 por su físico"
+  },
+  "hoyos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
   ],
-  "rasgo_comico": "[SUPUESTO] Alcalde presidente de todo: preside hasta el atochamiento y el chaleco amarillo.",
-  "rasgos_publicos": "1) Amigo de Kast y presidente Amuch. 2) Descuento a vecinos en academia de tiro (CNN 2018). 3) Emergencia comunal con vigilantes civiles."
- },
- "hoyos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "obras_y_cierres": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "anegamientos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró anegamientos con fuente 2025-2026 en esta comuna. Quebradas de la zona están en alertas del 25-01-2026 (BioBio) pero sin calles.",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "robos_de_vehiculos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "trafico": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "lugares": [
-  {
-   "nombre": "Parque Padre Hurtado / Parque La Reina",
-   "categoria": "parque",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Plaza Egaña",
-   "categoria": "plaza",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Metro Príncipe de Gales / Simón Bolívar / Plaza Egaña",
-   "categoria": "metro",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Av. Larraín",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Parque Mahuida",
-   "categoria": "parque",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Mall Plaza Egaña",
-   "categoria": "mall",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  }
- ],
- "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
- "ideas_mision": [
-  "[IDEA] Llevar una torta de La Reina por Av. Larraín con vigilantes civiles pidiendo credencial",
-  "[IDEA] Subir Parque Mahuida con 3 empanadas",
-  "[IDEA] Entregar un casco de tiro al alcalde sin que se lo cobre"
- ]
+  "obras_y_cierres": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "anegamientos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró anegamientos con fuente 2025-2026 en esta comuna. Quebradas de la zona están en alertas del 25-01-2026 (BioBio) pero sin calles.",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "robos_de_vehiculos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "trafico": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "lugares": [
+    {
+      "nombre": "Parque Padre Hurtado / Parque La Reina",
+      "categoria": "parque",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Plaza Egaña",
+      "categoria": "plaza",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Metro Príncipe de Gales / Simón Bolívar / Plaza Egaña",
+      "categoria": "metro",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Av. Larraín",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Parque Mahuida",
+      "categoria": "parque",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Mall Plaza Egaña",
+      "categoria": "mall",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    }
+  ],
+  "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+  "ideas_mision": [
+    "[IDEA] Llevar una torta de La Reina por Av. Larraín con vigilantes civiles pidiendo credencial",
+    "[IDEA] Subir Parque Mahuida con 3 empanadas",
+    "[IDEA] Entregar un casco de tiro al alcalde sin que se lo cobre"
+  ]
 }

@@ -1,135 +1,149 @@
 {
- "comuna": "Ñuñoa",
- "consultado": "2026-12-03",
- "alcalde": {
-  "nombre_real": "Sebastián Sichel",
-  "partido": "Ind. (ex-candidato presidencial; SIN VERIFICAR partido)",
-  "periodo": "2024-2028",
-  "fuente": "https://redgol.cl/tendencias/elecciones-todos-los-alcaldes-electos-en-la-region-metropolitana",
-  "anecdotas_divertidas": [
-   {
-    "hecho": "En 2021 se dio un cabezazo contra una reja y se autotrolleó: 'No saben cómo quedó la reja'.",
-    "url": "https://www.eldinamo.cl/politica/2021/11/18/no-saben-como-quedo-la-reja-sichel-se-autotrollea-tras-comentado-cabezazo/",
-    "fecha": "2021-11-18"
-   },
-   {
-    "hecho": "Junio 2026: cruce con un hombre que bebía en una plaza; dijo 'Sacar a los curados como tú de la calle' y publicó el video él mismo.",
-    "url": "https://www.t13.cl/noticia/politica/video-sacar-curados-calle-como-tu-alcalde-sichel-increpa-hombre-bebia-alcohol-4-6-2026",
-    "fecha": "2026-06-04"
-   }
+  "comuna": "Ñuñoa",
+  "consultado": "2026-12-03",
+  "alcalde": {
+    "nombre_real": "Sebastián Sichel",
+    "partido": "Ind. (ex-candidato presidencial; SIN VERIFICAR partido)",
+    "periodo": "2024-2028",
+    "fuente": "https://redgol.cl/tendencias/elecciones-todos-los-alcaldes-electos-en-la-region-metropolitana",
+    "anecdotas_divertidas": [
+      {
+        "hecho": "En 2021 se dio un cabezazo contra una reja y se autotrolleó: 'No saben cómo quedó la reja'.",
+        "url": "https://www.eldinamo.cl/politica/2021/11/18/no-saben-como-quedo-la-reja-sichel-se-autotrollea-tras-comentado-cabezazo/",
+        "fecha": "2021-11-18"
+      },
+      {
+        "hecho": "Junio 2026: cruce con un hombre que bebía en una plaza; dijo 'Sacar a los curados como tú de la calle' y publicó el video él mismo.",
+        "url": "https://www.t13.cl/noticia/politica/video-sacar-curados-calle-como-tu-alcalde-sichel-increpa-hombre-bebia-alcohol-4-6-2026",
+        "fecha": "2026-06-04"
+      }
+    ],
+    "rasgo_comico": "Alcalde que fiscaliza plazas con su propia cámara de TikTok y se autotrolleó tras darse un cabezazo contra una reja.",
+    "rasgos_publicos": "1) Fiscalizaciones en plazas con video propio (T13/24horas). 2) Tenso momento fuera del Estadio Nacional tras 11 de septiembre (The Clinic 12-09-2026). 3) Exmandatario de campaña presidencial 2021.",
+    "memes": [
+      {
+        "meme": "Videos \"Tío Emilio\" increpando a vecinos; el más famoso supera 18,8 millones de visualizaciones",
+        "url": "https://www.theclinic.cl/2026/05/06/alcaldes-en-modo-tio-emilio-el-estilo-frontal-que-gana-terreno-en-redes-sociales-como-una-nueva-de-forma-de-comunicar/",
+        "fecha": "2026-05 y 2026-08 (cifras vía buscador)",
+        "idea_juego": "Alcalde-influencer graba reels y se atraviesa con celular en alto."
+      },
+      {
+        "meme": "Estigma humorístico del \"ñuñoíno\" (vegano, frenteamplista), tema que él mismo quiso \"romper\"",
+        "url": "https://www.cnnchile.com/pais/sichel-reflexiona-por-el-concepto-de-nunoismo-hay-que-romper-el-molde-el-nunoino-era-vegano-y-del-frente-amplio/",
+        "fecha": "sin fecha verificada",
+        "idea_juego": "Carga ñuñoína: hummus vegano que no puede derramarse."
+      }
+    ]
+  },
+  "hoyos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
   ],
-  "rasgo_comico": "Alcalde que fiscaliza plazas con su propia cámara de TikTok y se autotrolleó tras darse un cabezazo contra una reja.",
-  "rasgos_publicos": "1) Fiscalizaciones en plazas con video propio (T13/24horas). 2) Tenso momento fuera del Estadio Nacional tras 11 de septiembre (The Clinic 12-09-2026). 3) Exmandatario de campaña presidencial 2021."
- },
- "hoyos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "obras_y_cierres": [
-  {
-   "lugar": "Av. Tobalaba",
-   "cruce": [
-    "Tobalaba"
-   ],
-   "detalle": "Repavimentación con desvíos Red hasta feb-2026 [comuna SIN VERIFICAR].",
-   "fuente": "En Cancha, 15-10-2025",
-   "url": "https://www.encancha.cl/enlahora/movilidad/2025/10/15/anuncian-desvios-en-importante-avenida-de-la-region-metropolitana-estos-recorridos-de-red-se-veran-afectados-hasta-febrero/"
-  }
- ],
- "anegamientos": [
-  {
-   "lugar": "Irarrázaval (alcantarillas tapadas)",
-   "cruce": [
-    "Irarrázaval"
-   ],
-   "detalle": "Reclamo ciudadano julio 2026 por alcantarillas tapadas [SIN VERIFICAR, reclamos.cl].",
-   "fuente": "reclamos.cl, jul-2026",
-   "url": "https://www.reclamos.cl/reclamo/2026/jul/municipalidad-de-u-oa-todas-las-alcantarillas-tapadas-en-irarr-zaval"
-  }
- ],
- "robos_de_vehiculos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "trafico": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "lugares": [
-  {
-   "nombre": "Estadio Nacional",
-   "categoria": "estadio",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Plaza Ñuñoa",
-   "categoria": "plaza",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Av. Irarrázaval",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Metro Ñuble / Ñuñoa / Chile España",
-   "categoria": "metro",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Mercado de Ñuñoa / Feria Plaza",
-   "categoria": "feria",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Villa Frei",
-   "categoria": "plaza",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Parque Juan XXIII",
-   "categoria": "parque",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Av. Grecia",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Av. Pedro de Valdivia",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  }
- ],
- "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
- "ideas_mision": [
-  "[IDEA] Entregar un casco a Sichel antes de que se dé un cabezazo",
-  "[IDEA] Llevar cerveza sin alcohol a la plaza sin que lo multen",
-  "[IDEA] Cruzar Irarrázaval inundada con las alcantarillas tapadas"
- ]
+  "obras_y_cierres": [
+    {
+      "lugar": "Av. Tobalaba",
+      "cruce": [
+        "Tobalaba"
+      ],
+      "detalle": "Repavimentación con desvíos Red hasta feb-2026 [comuna SIN VERIFICAR].",
+      "fuente": "En Cancha, 15-10-2025",
+      "url": "https://www.encancha.cl/enlahora/movilidad/2025/10/15/anuncian-desvios-en-importante-avenida-de-la-region-metropolitana-estos-recorridos-de-red-se-veran-afectados-hasta-febrero/"
+    }
+  ],
+  "anegamientos": [
+    {
+      "lugar": "Irarrázaval (alcantarillas tapadas)",
+      "cruce": [
+        "Irarrázaval"
+      ],
+      "detalle": "Reclamo ciudadano julio 2026 por alcantarillas tapadas [SIN VERIFICAR, reclamos.cl].",
+      "fuente": "reclamos.cl, jul-2026",
+      "url": "https://www.reclamos.cl/reclamo/2026/jul/municipalidad-de-u-oa-todas-las-alcantarillas-tapadas-en-irarr-zaval"
+    }
+  ],
+  "robos_de_vehiculos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "trafico": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "lugares": [
+    {
+      "nombre": "Estadio Nacional",
+      "categoria": "estadio",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Plaza Ñuñoa",
+      "categoria": "plaza",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Av. Irarrázaval",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Metro Ñuble / Ñuñoa / Chile España",
+      "categoria": "metro",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Mercado de Ñuñoa / Feria Plaza",
+      "categoria": "feria",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Villa Frei",
+      "categoria": "plaza",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Parque Juan XXIII",
+      "categoria": "parque",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Av. Grecia",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Av. Pedro de Valdivia",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    }
+  ],
+  "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+  "ideas_mision": [
+    "[IDEA] Entregar un casco a Sichel antes de que se dé un cabezazo",
+    "[IDEA] Llevar cerveza sin alcohol a la plaza sin que lo multen",
+    "[IDEA] Cruzar Irarrázaval inundada con las alcantarillas tapadas"
+  ]
 }

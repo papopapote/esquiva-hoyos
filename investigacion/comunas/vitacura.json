@@ -1,114 +1,116 @@
 {
- "comuna": "Vitacura",
- "consultado": "2026-12-03",
- "alcalde": {
-  "nombre_real": "Camila Merino",
-  "partido": "Evopoli (según archivos de prensa 2024; SIN VERIFICAR)",
-  "periodo": "2024-2028",
-  "fuente": "https://www.df.cl/economia-y-politica/pais/merino-logra-su-segundo-periodo-en-vitacura",
-  "anecdotas_divertidas": [
-   {
-    "hecho": "[SUPUESTO] No hay anécdota divertida sobre ella. Frase pública: 'Es un nuevo trabajo ser delincuente, porque al final no les pasa nada' (24 Horas, YouTube); en concejo: 'Sáquela de aquí' por una obra de arte (La Tercera).",
-    "url": "https://www.latercera.com/earlyaccess/noticia/rechazamos-esa-cultura-de-extrema-izquierda-en-nuestra-comunasaquela-de-aqui-polemica-por-obra-octubrista-genera-acalorado-concejo-en-vitacura/H35LIHKYZJHSLK2PNS5FMXMMUA/",
-    "fecha": "sin fecha visible"
-   }
+  "comuna": "Vitacura",
+  "consultado": "2026-12-03",
+  "alcalde": {
+    "nombre_real": "Camila Merino",
+    "partido": "Evopoli (según archivos de prensa 2024; SIN VERIFICAR)",
+    "periodo": "2024-2028",
+    "fuente": "https://www.df.cl/economia-y-politica/pais/merino-logra-su-segundo-periodo-en-vitacura",
+    "anecdotas_divertidas": [
+      {
+        "hecho": "[SUPUESTO] No hay anécdota divertida sobre ella. Frase pública: 'Es un nuevo trabajo ser delincuente, porque al final no les pasa nada' (24 Horas, YouTube); en concejo: 'Sáquela de aquí' por una obra de arte (La Tercera).",
+        "url": "https://www.latercera.com/earlyaccess/noticia/rechazamos-esa-cultura-de-extrema-izquierda-en-nuestra-comunasaquela-de-aqui-polemica-por-obra-octubrista-genera-acalorado-concejo-en-vitacura/H35LIHKYZJHSLK2PNS5FMXMMUA/",
+        "fecha": "sin fecha visible"
+      }
+    ],
+    "rasgo_comico": "[SUPUESTO] Alcaldesa del '¡Sáquela de aquí!': echa del barrio hasta a los conos.",
+    "rasgos_publicos": "1) Segundo periodo (DF). 2) Cambio plan regulador y estacionamientos (Emol 03-12-2025 https://www.emol.com/noticias/Nacional/2025/12/03/1184820/cambio-plan-regulador-vitacura-estacionamientos.html). 3) Denuncia de irregularidades de administración anterior (La Tercera PM).",
+    "memes": [],
+    "memes_nota": "no encontrado (descartado por criterio): único viral fue video sexual en dependencias municipales"
+  },
+  "hoyos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
   ],
-  "rasgo_comico": "[SUPUESTO] Alcaldesa del '¡Sáquela de aquí!': echa del barrio hasta a los conos.",
-  "rasgos_publicos": "1) Segundo periodo (DF). 2) Cambio plan regulador y estacionamientos (Emol 03-12-2025 https://www.emol.com/noticias/Nacional/2025/12/03/1184820/cambio-plan-regulador-vitacura-estacionamientos.html). 3) Denuncia de irregularidades de administración anterior (La Tercera PM)."
- },
- "hoyos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "obras_y_cierres": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "anegamientos": [
-  {
-   "lugar": "Vitacura",
-   "cruce": [],
-   "detalle": "Tormenta del 14-10-2026 afectó oriente (sin calles).",
-   "fuente": "Emol, 14-10-2026",
-   "url": "https://www.emol.com/noticias/Nacional/2026/10/14/1214067/tormenta-santiago-providencia-las-condes.html"
-  }
- ],
- "robos_de_vehiculos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. Oriente ya no encabeza ranking (Fiscalía 2025).",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "trafico": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "lugares": [
-  {
-   "nombre": "Parque Bicentenario",
-   "categoria": "parque",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Av. Vitacura",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Metro Los Domínicos / Alonso de Córdova",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Av. Nueva Costanera",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Mall Alto Las Condes (límite)",
-   "categoria": "mall",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Parque Araucano",
-   "categoria": "parque",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Ciclovía Av. Bicentenario",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  }
- ],
- "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
- "ideas_mision": [
-  "[IDEA] Llevar un croissant al Parque Bicentenario sin ensuciar el plan regulador",
-  "[IDEA] Estacionar un auto ficticio en la comuna con plan regulador nuevo",
-  "[IDEA] Distinguir un video real de uno hecho por IA"
- ]
+  "obras_y_cierres": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "anegamientos": [
+    {
+      "lugar": "Vitacura",
+      "cruce": [],
+      "detalle": "Tormenta del 14-10-2026 afectó oriente (sin calles).",
+      "fuente": "Emol, 14-10-2026",
+      "url": "https://www.emol.com/noticias/Nacional/2026/10/14/1214067/tormenta-santiago-providencia-las-condes.html"
+    }
+  ],
+  "robos_de_vehiculos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. Oriente ya no encabeza ranking (Fiscalía 2025).",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "trafico": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "lugares": [
+    {
+      "nombre": "Parque Bicentenario",
+      "categoria": "parque",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Av. Vitacura",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Metro Los Domínicos / Alonso de Córdova",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Av. Nueva Costanera",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Mall Alto Las Condes (límite)",
+      "categoria": "mall",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Parque Araucano",
+      "categoria": "parque",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Ciclovía Av. Bicentenario",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    }
+  ],
+  "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+  "ideas_mision": [
+    "[IDEA] Llevar un croissant al Parque Bicentenario sin ensuciar el plan regulador",
+    "[IDEA] Estacionar un auto ficticio en la comuna con plan regulador nuevo",
+    "[IDEA] Distinguir un video real de uno hecho por IA"
+  ]
 }

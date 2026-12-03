@@ -1,114 +1,116 @@
 {
- "comuna": "Macul",
- "consultado": "2026-12-03",
- "alcalde": {
-  "nombre_real": "Eduardo Espinoza",
-  "partido": "Republicano (militancia suspendida por el partido en may-2025; SIN VERIFICAR estado actual)",
-  "periodo": "2024-2028",
-  "fuente": "https://www.theclinic.cl/2025/05/26/alcalde-de-macul-suspende-su-militancia-en-el-partido-republicano-tras-ser-investigado-por-viaje-a-tacna-mientras-tenia-licencia-medica/",
-  "anecdotas_divertidas": [
-   {
-    "hecho": "Dirigió como DT a 'Colo Colo de todos los tiempos' en un amistoso en Arica mientras estaba con licencia médica.",
-    "url": "https://www.theclinic.cl/2025/05/26/alcalde-de-macul-fue-dt-de-colo-colo-de-todos-los-tiempos-en-amistoso-contra-san-marcos-de-arica-mientras-se-encontraba-con-licencia-medica/",
-    "fecha": "2025-05-26"
-   }
+  "comuna": "Macul",
+  "consultado": "2026-12-03",
+  "alcalde": {
+    "nombre_real": "Eduardo Espinoza",
+    "partido": "Republicano (militancia suspendida por el partido en may-2025; SIN VERIFICAR estado actual)",
+    "periodo": "2024-2028",
+    "fuente": "https://www.theclinic.cl/2025/05/26/alcalde-de-macul-suspende-su-militancia-en-el-partido-republicano-tras-ser-investigado-por-viaje-a-tacna-mientras-tenia-licencia-medica/",
+    "anecdotas_divertidas": [
+      {
+        "hecho": "Dirigió como DT a 'Colo Colo de todos los tiempos' en un amistoso en Arica mientras estaba con licencia médica.",
+        "url": "https://www.theclinic.cl/2025/05/26/alcalde-de-macul-fue-dt-de-colo-colo-de-todos-los-tiempos-en-amistoso-contra-san-marcos-de-arica-mientras-se-encontraba-con-licencia-medica/",
+        "fecha": "2025-05-26"
+      }
+    ],
+    "rasgo_comico": "Alcalde-DT de Colo Colo: planea las rutas del juego con pizarra táctica y silbato.",
+    "rasgos_publicos": "1) Pasado futbolístico (Redgol). 2) Contraloría investiga viaje a Tacna con licencia (T13). 3) Audio con Garra Blanca (Emol 17-04-2025). 4) Víctima de intento de portonazo siendo electo (T13 29-10-2024).",
+    "memes": [],
+    "memes_nota": "no encontrado (descartado por criterio): lo viral fue la licencia médica/viaje (acusación y salud)"
+  },
+  "hoyos": [
+    {
+      "lugar": "Macul (calles por definir)",
+      "cruce": [],
+      "detalle": "Chao Baches 2a etapa (Meganoticias y T13 coinciden en Macul), sin calles.",
+      "fuente": "Meganoticias, 29-10-2026",
+      "url": "https://www.meganoticias.cl/nacional/535075-plan-chao-baches-ministerio-de-vivienda-y-urbanismo-ivan-poduje-5-comunas-que-tendran-prioridad-29-10-2026.html"
+    }
   ],
-  "rasgo_comico": "Alcalde-DT de Colo Colo: planea las rutas del juego con pizarra táctica y silbato.",
-  "rasgos_publicos": "1) Pasado futbolístico (Redgol). 2) Contraloría investiga viaje a Tacna con licencia (T13). 3) Audio con Garra Blanca (Emol 17-04-2025). 4) Víctima de intento de portonazo siendo electo (T13 29-10-2024)."
- },
- "hoyos": [
-  {
-   "lugar": "Macul (calles por definir)",
-   "cruce": [],
-   "detalle": "Chao Baches 2a etapa (Meganoticias y T13 coinciden en Macul), sin calles.",
-   "fuente": "Meganoticias, 29-10-2026",
-   "url": "https://www.meganoticias.cl/nacional/535075-plan-chao-baches-ministerio-de-vivienda-y-urbanismo-ivan-poduje-5-comunas-que-tendran-prioridad-29-10-2026.html"
-  }
- ],
- "obras_y_cierres": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "anegamientos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró anegamientos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "robos_de_vehiculos": [
-  {
-   "lugar": "Macul (encerronas)",
-   "cruce": [],
-   "detalle": "PDI 2024: Macul lideraba el ranking de encerronas (dato 2024). Alcalde electo sufrió intento de portonazo (T13 29-10-2024).",
-   "fuente": "T13, 03-02-2025",
-   "url": "https://www.t13.cl/noticia/nacional/informe-pdi-revela-las-comunas-rm-mas-afectadas-por-las-encerronas-3-2-2025"
-  }
- ],
- "trafico": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "lugares": [
-  {
-   "nombre": "Estadio Monumental (límite)",
-   "categoria": "estadio",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR] Colo Colo está en Macul."
-  },
-  {
-   "nombre": "Av. Macul",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Av. Departamental",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Metro Quilín / Los Presidentes",
-   "categoria": "metro",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Av. Vicuña Mackenna",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Mall Plaza Vespucio (límite)",
-   "categoria": "mall",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Parque Quilín",
-   "categoria": "parque",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  }
- ],
- "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
- "ideas_mision": [
-  "[IDEA] Llevar un completo a la barra del Monumental antes de que empiece el clásico",
-  "[IDEA] Esquivar un portonazo en Macul con un termo de té",
-  "[IDEA] Llegar al estadio con el DT-alcalde sin licencia"
- ]
+  "obras_y_cierres": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "anegamientos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró anegamientos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "robos_de_vehiculos": [
+    {
+      "lugar": "Macul (encerronas)",
+      "cruce": [],
+      "detalle": "PDI 2024: Macul lideraba el ranking de encerronas (dato 2024). Alcalde electo sufrió intento de portonazo (T13 29-10-2024).",
+      "fuente": "T13, 03-02-2025",
+      "url": "https://www.t13.cl/noticia/nacional/informe-pdi-revela-las-comunas-rm-mas-afectadas-por-las-encerronas-3-2-2025"
+    }
+  ],
+  "trafico": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "lugares": [
+    {
+      "nombre": "Estadio Monumental (límite)",
+      "categoria": "estadio",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR] Colo Colo está en Macul."
+    },
+    {
+      "nombre": "Av. Macul",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Av. Departamental",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Metro Quilín / Los Presidentes",
+      "categoria": "metro",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Av. Vicuña Mackenna",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Mall Plaza Vespucio (límite)",
+      "categoria": "mall",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Parque Quilín",
+      "categoria": "parque",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    }
+  ],
+  "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+  "ideas_mision": [
+    "[IDEA] Llevar un completo a la barra del Monumental antes de que empiece el clásico",
+    "[IDEA] Esquivar un portonazo en Macul con un termo de té",
+    "[IDEA] Llegar al estadio con el DT-alcalde sin licencia"
+  ]
 }

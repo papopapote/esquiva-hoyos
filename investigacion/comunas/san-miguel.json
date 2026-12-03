@@ -1,127 +1,129 @@
 {
- "comuna": "San Miguel",
- "consultado": "2026-12-03",
- "alcalde": {
-  "nombre_real": "Carol Bown",
-  "partido": "no verificado",
-  "periodo": "2024-2028",
-  "fuente": "https://www.theclinic.cl/2024/08/21/carol-bown-las-condes-san-miguel-juan-jose-lyon-candidatura/",
-  "anecdotas_divertidas": [
-   {
-    "hecho": "Impulsó cambiar el nombre de la Av. Salvador Allende a 'Salesianos' (concejo 5-4 con voto dirimente) tras consulta ciudadana criticada.",
-    "url": "https://www.emol.com/noticias/Nacional/2025/08/12/1174820/cambio-nombre-avenida-salvador-allende.html",
-    "fecha": "2025-08-12"
-   }
+  "comuna": "San Miguel",
+  "consultado": "2026-12-03",
+  "alcalde": {
+    "nombre_real": "Carol Bown",
+    "partido": "no verificado",
+    "periodo": "2024-2028",
+    "fuente": "https://www.theclinic.cl/2024/08/21/carol-bown-las-condes-san-miguel-juan-jose-lyon-candidatura/",
+    "anecdotas_divertidas": [
+      {
+        "hecho": "Impulsó cambiar el nombre de la Av. Salvador Allende a 'Salesianos' (concejo 5-4 con voto dirimente) tras consulta ciudadana criticada.",
+        "url": "https://www.emol.com/noticias/Nacional/2025/08/12/1174820/cambio-nombre-avenida-salvador-allende.html",
+        "fecha": "2025-08-12"
+      }
+    ],
+    "rasgo_comico": "Alcaldesa del cambio de letreros: cada misión parte con un cartel nuevo que nadie entiende.",
+    "rasgos_publicos": "1) Cambio de nombre de avenida (24horas/CNN). 2) Querella por irregularidades del presupuesto 2025 (La Tercera). 3) Recibió al Presidente Boric como vecino (BioBio 20-05-2025). 4) 71% de detenidos menores (Pauta 03-07-2026).",
+    "memes": [],
+    "memes_nota": "no encontrado"
+  },
+  "hoyos": [
+    {
+      "lugar": "Eje Chiloé entre Pirámide y Pedro Mira",
+      "cruce": [
+        "Chiloé",
+        "Pirámide",
+        "Pedro Mira"
+      ],
+      "detalle": "Primera etapa Chao Baches.",
+      "fuente": "Meganoticias, 29-10-2026",
+      "url": "https://www.meganoticias.cl/nacional/535075-plan-chao-baches-ministerio-de-vivienda-y-urbanismo-ivan-poduje-5-comunas-que-tendran-prioridad-29-10-2026.html"
+    }
   ],
-  "rasgo_comico": "Alcaldesa del cambio de letreros: cada misión parte con un cartel nuevo que nadie entiende.",
-  "rasgos_publicos": "1) Cambio de nombre de avenida (24horas/CNN). 2) Querella por irregularidades del presupuesto 2025 (La Tercera). 3) Recibió al Presidente Boric como vecino (BioBio 20-05-2025). 4) 71% de detenidos menores (Pauta 03-07-2026)."
- },
- "hoyos": [
-  {
-   "lugar": "Eje Chiloé entre Pirámide y Pedro Mira",
-   "cruce": [
-    "Chiloé",
-    "Pirámide",
-    "Pedro Mira"
-   ],
-   "detalle": "Primera etapa Chao Baches.",
-   "fuente": "Meganoticias, 29-10-2026",
-   "url": "https://www.meganoticias.cl/nacional/535075-plan-chao-baches-ministerio-de-vivienda-y-urbanismo-ivan-poduje-5-comunas-que-tendran-prioridad-29-10-2026.html"
-  }
- ],
- "obras_y_cierres": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "anegamientos": [
-  {
-   "lugar": "Paso inferior Departamental (Gran Avenida)",
-   "cruce": [
-    "Departamental",
-    "Gran Avenida"
-   ],
-   "detalle": "Punto crítico Minvu; agua en Departamental y Gran Avenida 21-10-2026.",
-   "fuente": "CNN Chile jul-2026 / El Desconcierto 21-10-2026",
-   "url": "https://www.cnnchile.com/pais/los-22-puntos-criticos-que-resguarda-el-minvu-por-el-temporal-que-afectara-a-la-region-metropolitana-hay-riesgo-de-inundaciones-en-calles/"
-  }
- ],
- "robos_de_vehiculos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "trafico": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "lugares": [
-  {
-   "nombre": "Av. Gran Avenida",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Paso inferior Departamental",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "Anegable."
-  },
-  {
-   "nombre": "Metro San Miguel / Lo Vial / Departamental (L2)",
-   "categoria": "metro",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Parque Brasil / Parque Cerrillos",
-   "categoria": "parque",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Av. Salvador Allende/Salesianos",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "Cambio de nombre."
-  },
-  {
-   "nombre": "Hospital El Pino (límite)",
-   "categoria": "hospital",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Mall Paseo Gran Avenida",
-   "categoria": "mall",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Feria Lo Vial",
-   "categoria": "feria",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  }
- ],
- "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
- "ideas_mision": [
-  "[IDEA] Llevar un pan de pascua por Gran Avenida sin mojarlo en Departamental",
-  "[IDEA] Cambiar el cartel de 'Allende' por 'Salesianos' sin que se enoje nadie",
-  "[IDEA] Entregar la mudanza de Boric en San Miguel"
- ]
+  "obras_y_cierres": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "anegamientos": [
+    {
+      "lugar": "Paso inferior Departamental (Gran Avenida)",
+      "cruce": [
+        "Departamental",
+        "Gran Avenida"
+      ],
+      "detalle": "Punto crítico Minvu; agua en Departamental y Gran Avenida 21-10-2026.",
+      "fuente": "CNN Chile jul-2026 / El Desconcierto 21-10-2026",
+      "url": "https://www.cnnchile.com/pais/los-22-puntos-criticos-que-resguarda-el-minvu-por-el-temporal-que-afectara-a-la-region-metropolitana-hay-riesgo-de-inundaciones-en-calles/"
+    }
+  ],
+  "robos_de_vehiculos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "trafico": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "lugares": [
+    {
+      "nombre": "Av. Gran Avenida",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Paso inferior Departamental",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "Anegable."
+    },
+    {
+      "nombre": "Metro San Miguel / Lo Vial / Departamental (L2)",
+      "categoria": "metro",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Parque Brasil / Parque Cerrillos",
+      "categoria": "parque",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Av. Salvador Allende/Salesianos",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "Cambio de nombre."
+    },
+    {
+      "nombre": "Hospital El Pino (límite)",
+      "categoria": "hospital",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Mall Paseo Gran Avenida",
+      "categoria": "mall",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Feria Lo Vial",
+      "categoria": "feria",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    }
+  ],
+  "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+  "ideas_mision": [
+    "[IDEA] Llevar un pan de pascua por Gran Avenida sin mojarlo en Departamental",
+    "[IDEA] Cambiar el cartel de 'Allende' por 'Salesianos' sin que se enoje nadie",
+    "[IDEA] Entregar la mudanza de Boric en San Miguel"
+  ]
 }

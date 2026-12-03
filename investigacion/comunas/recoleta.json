@@ -1,133 +1,135 @@
 {
- "comuna": "Recoleta",
- "consultado": "2026-12-03",
- "alcalde": {
-  "nombre_real": "Fares Jadue",
-  "partido": "PC (según buscador; SIN VERIFICAR)",
-  "periodo": "2024-2028",
-  "fuente": "https://redgol.cl/tendencias/elecciones-todos-los-alcaldes-electos-en-la-region-metropolitana",
-  "anecdotas_divertidas": [
-   {
-    "hecho": "[SUPUESTO] No se halló anécdota divertida de Fares (el baile viral fue de su antecesor; no usar). Frase pública: 'Recoleta es un proyecto liderado por comunistas con identidad comunista' (Radio Nuevo Mundo, 2026-06).",
-    "url": "https://radionuevomundo.cl/2026/06/alcalde-de-recoleta-fares-jadue-es-muy-egoista-por-parte-de-la-ministra-de-salud-decir-que-los-municipios-no-utilizamos-bien-los-recursos/",
-    "fecha": "2026-06"
-   }
+  "comuna": "Recoleta",
+  "consultado": "2026-12-03",
+  "alcalde": {
+    "nombre_real": "Fares Jadue",
+    "partido": "PC (según buscador; SIN VERIFICAR)",
+    "periodo": "2024-2028",
+    "fuente": "https://redgol.cl/tendencias/elecciones-todos-los-alcaldes-electos-en-la-region-metropolitana",
+    "anecdotas_divertidas": [
+      {
+        "hecho": "[SUPUESTO] No se halló anécdota divertida de Fares (el baile viral fue de su antecesor; no usar). Frase pública: 'Recoleta es un proyecto liderado por comunistas con identidad comunista' (Radio Nuevo Mundo, 2026-06).",
+        "url": "https://radionuevomundo.cl/2026/06/alcalde-de-recoleta-fares-jadue-es-muy-egoista-por-parte-de-la-ministra-de-salud-decir-que-los-municipios-no-utilizamos-bien-los-recursos/",
+        "fecha": "2026-06"
+      }
+    ],
+    "rasgo_comico": "[SUPUESTO] Alcalde que declara 'proyecto comunista' hasta para la farmacia popular y el bacheo.",
+    "rasgos_publicos": "1) Heredero de la gestión Jadue ('farmacia popular', 'librería popular') [SIN VERIFICAR]. 2) Contratado por Joel Olmos como asesor antes de asumir (Meganoticias 11-10-2024).",
+    "memes": [],
+    "memes_nota": "no encontrado"
+  },
+  "hoyos": [
+    {
+      "lugar": "Recoleta (calles por definir)",
+      "cruce": [],
+      "detalle": "Chao Baches 2a etapa incluye Recoleta; sin calles. Contexto: Automovilistas Furiosos la sitúa entre las comunas con más baches (sin fecha).",
+      "fuente": "Meganoticias, 29-10-2026",
+      "url": "https://www.meganoticias.cl/nacional/535075-plan-chao-baches-ministerio-de-vivienda-y-urbanismo-ivan-poduje-5-comunas-que-tendran-prioridad-29-10-2026.html"
+    },
+    {
+      "lugar": "Avenida La Paz (varios puntos; Independencia-Recoleta)",
+      "cruce": [],
+      "detalle": "Operativo conjunto de bacheo Independencia+Recoleta en Av. La Paz; calles sin cruce exacto. Fecha ambigua (nota del 24-11-2025 según cuerpo).",
+      "fuente": "Mediabanco",
+      "url": "https://www.mediabanco.com/municipalidades-de-independencia-y-recoleta-inician-operativo-conjunto-de-bacheo-en-avenida-la-paz/"
+    }
   ],
-  "rasgo_comico": "[SUPUESTO] Alcalde que declara 'proyecto comunista' hasta para la farmacia popular y el bacheo.",
-  "rasgos_publicos": "1) Heredero de la gestión Jadue ('farmacia popular', 'librería popular') [SIN VERIFICAR]. 2) Contratado por Joel Olmos como asesor antes de asumir (Meganoticias 11-10-2024)."
- },
- "hoyos": [
-  {
-   "lugar": "Recoleta (calles por definir)",
-   "cruce": [],
-   "detalle": "Chao Baches 2a etapa incluye Recoleta; sin calles. Contexto: Automovilistas Furiosos la sitúa entre las comunas con más baches (sin fecha).",
-   "fuente": "Meganoticias, 29-10-2026",
-   "url": "https://www.meganoticias.cl/nacional/535075-plan-chao-baches-ministerio-de-vivienda-y-urbanismo-ivan-poduje-5-comunas-que-tendran-prioridad-29-10-2026.html"
-  },
-  {
-   "lugar": "Avenida La Paz (varios puntos; Independencia-Recoleta)",
-   "cruce": [],
-   "detalle": "Operativo conjunto de bacheo Independencia+Recoleta en Av. La Paz; calles sin cruce exacto. Fecha ambigua (nota del 24-11-2025 según cuerpo).",
-   "fuente": "Mediabanco",
-   "url": "https://www.mediabanco.com/municipalidades-de-independencia-y-recoleta-inician-operativo-conjunto-de-bacheo-en-avenida-la-paz/"
-  }
- ],
- "obras_y_cierres": [
-  {
-   "lugar": "Puente Los Carros",
-   "cruce": [
-    "Los Carros"
-   ],
-   "detalle": "Obras de recuperación del puente cerrado ~10 años; inicio proyectado fines sept-2026.",
-   "fuente": "Emol, 25-08-2026",
-   "url": "https://www.emol.com/noticias/Nacional/2026/08/25/1209496/puente-los-carros-obras-recuperacion.html"
-  }
- ],
- "anegamientos": [
-  {
-   "lugar": "Sótero del Río entre Bernardo Becerra y Arcoiris",
-   "cruce": [
-    "Sótero del Río",
-    "Bernardo Becerra",
-    "Arcoiris"
-   ],
-   "detalle": "Punto crítico Minvu.",
-   "fuente": "CNN Chile, jul-2026",
-   "url": "https://www.cnnchile.com/pais/los-22-puntos-criticos-que-resguarda-el-minvu-por-el-temporal-que-afectara-a-la-region-metropolitana-hay-riesgo-de-inundaciones-en-calles/"
-  }
- ],
- "robos_de_vehiculos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "trafico": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "lugares": [
-  {
-   "nombre": "Metro Cerro Blanco",
-   "categoria": "metro",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Metro Patronato",
-   "categoria": "metro",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Metro Zapadores",
-   "categoria": "metro",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Cementerio General",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "La Vega Central",
-   "categoria": "feria",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Barrio Bellavista / Patio Bellavista",
-   "categoria": "comida",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Puente Los Carros",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "Obra de recuperación."
-  },
-  {
-   "nombre": "Av. Recoleta",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "Eje principal [SIN VERIFICAR]."
-  }
- ],
- "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
- "ideas_mision": [
-  "[IDEA] Llevar paltas desde La Vega Central hasta la farmacia popular sin que se aplasten",
-  "[IDEA] Cruzar el Puente Los Carros en obras con una sandía",
-  "[IDEA] Entregar flores al Cementerio General en hora punta"
- ]
+  "obras_y_cierres": [
+    {
+      "lugar": "Puente Los Carros",
+      "cruce": [
+        "Los Carros"
+      ],
+      "detalle": "Obras de recuperación del puente cerrado ~10 años; inicio proyectado fines sept-2026.",
+      "fuente": "Emol, 25-08-2026",
+      "url": "https://www.emol.com/noticias/Nacional/2026/08/25/1209496/puente-los-carros-obras-recuperacion.html"
+    }
+  ],
+  "anegamientos": [
+    {
+      "lugar": "Sótero del Río entre Bernardo Becerra y Arcoiris",
+      "cruce": [
+        "Sótero del Río",
+        "Bernardo Becerra",
+        "Arcoiris"
+      ],
+      "detalle": "Punto crítico Minvu.",
+      "fuente": "CNN Chile, jul-2026",
+      "url": "https://www.cnnchile.com/pais/los-22-puntos-criticos-que-resguarda-el-minvu-por-el-temporal-que-afectara-a-la-region-metropolitana-hay-riesgo-de-inundaciones-en-calles/"
+    }
+  ],
+  "robos_de_vehiculos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "trafico": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "lugares": [
+    {
+      "nombre": "Metro Cerro Blanco",
+      "categoria": "metro",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Metro Patronato",
+      "categoria": "metro",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Metro Zapadores",
+      "categoria": "metro",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Cementerio General",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "La Vega Central",
+      "categoria": "feria",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Barrio Bellavista / Patio Bellavista",
+      "categoria": "comida",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Puente Los Carros",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "Obra de recuperación."
+    },
+    {
+      "nombre": "Av. Recoleta",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "Eje principal [SIN VERIFICAR]."
+    }
+  ],
+  "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+  "ideas_mision": [
+    "[IDEA] Llevar paltas desde La Vega Central hasta la farmacia popular sin que se aplasten",
+    "[IDEA] Cruzar el Puente Los Carros en obras con una sandía",
+    "[IDEA] Entregar flores al Cementerio General en hora punta"
+  ]
 }

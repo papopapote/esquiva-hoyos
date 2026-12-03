@@ -98,3 +98,22 @@ for slug, r in ROPA.items():
     d['cfg']['escena'].update({k: v for k, v in r.items() if k != 'color'}); d['cfg']['color'] = r['color']
     json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('escenas', len(E))
+
+# Memes reales de cada alcalde, como frase (fuentes en investigacion/comunas/<slug>.json → alcalde.memes, 2026-12-03)
+MEME = {
+ 'santiago': '¡Esto huele mal! ¡Traigan las hidrolavadoras!',
+ 'estacion-central': '¡Ese GC no me representa en absoluto!',
+ 'conchali': '¡Señor bache: váyase pa la casa!',
+ 'independencia': '¡Usted botó basura: multa en vivo!',
+ 'huechuraba': '¡Miren, ando en skate! ...¡auch!',
+ 'nunoa': '¡Grabando reel: vecino, eso no se hace!',
+ 'lo-barnechea': '¿A Farellones con la ruta cerrada? ¡Viven en Narnia!',
+ 'la-cisterna': '¡Nadie me decomisa el carro de sopaipillas!',
+ 'la-pintana': '¡Vi este hoyo y se me perdieron 10 lucas!',
+ 'puente-alto': '¡Impresentable! ...esto va pa los reels',
+}
+for slug, f in MEME.items():
+    p = os.path.join(HERE, slug + '.json'); d = json.load(open(p, encoding='utf-8')); m = d['cfg']['mayor']
+    d['cfg']['mayor'] = m[:2] + [f] + [x for x in m[2:] if x != f]
+    json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print('memes', len(MEME))

@@ -1,347 +1,355 @@
 {
- "comuna": "Pudahuel",
- "consultado": "2026-12-03",
- "alcalde": {
-  "nombre_real": "Ítalo Bravo Lizana",
-  "partido": "Independiente en la papeleta 2024 (Servel vía Encancha, 27-10-2024); The Clinic (4-4-2024) lo ubica en 2021 como abanderado del Partido Igualdad (Dignidad Ahora); Emol 2024 lo clasifica IND. Fuentes difieren: no se eligió una.",
-  "periodo": "2024-2028 (65,37% y 78.185 votos en 2024)",
-  "fuente": "https://www.encancha.cl/enlahora/nacional/2024/10/27/elecciones-2024-estos-son-los-resultados-de-la-votacion-de-alcalde-en-pudahuel/",
-  "rasgos_publicos": "1) Hincha de Audax Italiano: en julio 2026 cuestionó públicamente el fichaje de Damián Pizarro (https://www.encancha.cl/futbol-chileno/2026/07/29/alcalde-hincha-de-audax-explota-por-damian-pizarro-fue-pedido-por-el-dt-o-es-negocio-de-los-representantes/). 2) Defendió a Daniel Jadue ('no se ha enriquecido ilícitamente') en entrevista de The Clinic, 4-4-2024 (https://www.theclinic.cl/2024/04/04/alcalde-italo-bravo-jadue-va-a-quedar-como-un-gran-legado-en-la-transformacion-del-municipalismo-en-chile/). 3) Pelea larga por la Ruta 68 y los pasos bajo nivel: respondió a la ministra López que 'decir que la comuna es la culpable no es correcto' (The Clinic, 31-5-2024: https://www.theclinic.cl/2024/05/31/alcalde-de-pudahuel-responde-a-ministra-lopez-por-retraso-en-construccion-de-ruta-68-decir-que-la-comuna-es-la-culpable-no-es-correcto/) y exigió 'un compromiso firme' al gobierno central ante lluvias (El Desconcierto, 21-8-2024: https://eldesconcierto.cl/2024/08/21/alcalde-de-pudahuel-y-amenaza-meteorologica-a-la-autoridad-central-le-exijo-un-compromiso-firme). 4) Impulsa unir Pudahuel Norte y Sur (cruce Serrano, Plazarelas) (https://eldesconcierto.cl/2026/02/26/mop-habilita-cruce-serrano-que-une-pudahuel-norte-y-sur-se-cumple-con-una-historica-demanda-vecinal). 5) Chilevisión informó que inició acciones para destituir a un concejal que denunció un falso secuestro de su hijo (sin fecha visible; SIN VERIFICAR detalle): https://www.chilevision.cl/noticias/alcalde-de-pudahuel-inicia-acciones-para-destituir-a-concejal-que",
-  "anecdotas_divertidas": [
-   {
-    "hecho": "Hincha declarado de Audax Italiano: explotó en redes por el fichaje de Damián Pizarro y apuntó a la directiva del club ('¿lo pidió el DT o es negocio de los representantes?').",
-    "url": "https://www.encancha.cl/futbol-chileno/2026/07/29/alcalde-hincha-de-audax-explota-por-damian-pizarro-fue-pedido-por-el-dt-o-es-negocio-de-los-representantes/",
-    "fecha": "2026-07-29"
-   },
-   {
-    "hecho": "No encontré baile viral, disfraz ni meme del alcalde en prensa (3 búsquedas); solo lo del fútbol.",
-    "url": "no encontrado",
-    "fecha": "2026-12-03"
-   }
+  "comuna": "Pudahuel",
+  "consultado": "2026-12-03",
+  "alcalde": {
+    "nombre_real": "Ítalo Bravo Lizana",
+    "partido": "Independiente en la papeleta 2024 (Servel vía Encancha, 27-10-2024); The Clinic (4-4-2024) lo ubica en 2021 como abanderado del Partido Igualdad (Dignidad Ahora); Emol 2024 lo clasifica IND. Fuentes difieren: no se eligió una.",
+    "periodo": "2024-2028 (65,37% y 78.185 votos en 2024)",
+    "fuente": "https://www.encancha.cl/enlahora/nacional/2024/10/27/elecciones-2024-estos-son-los-resultados-de-la-votacion-de-alcalde-en-pudahuel/",
+    "rasgos_publicos": "1) Hincha de Audax Italiano: en julio 2026 cuestionó públicamente el fichaje de Damián Pizarro (https://www.encancha.cl/futbol-chileno/2026/07/29/alcalde-hincha-de-audax-explota-por-damian-pizarro-fue-pedido-por-el-dt-o-es-negocio-de-los-representantes/). 2) Defendió a Daniel Jadue ('no se ha enriquecido ilícitamente') en entrevista de The Clinic, 4-4-2024 (https://www.theclinic.cl/2024/04/04/alcalde-italo-bravo-jadue-va-a-quedar-como-un-gran-legado-en-la-transformacion-del-municipalismo-en-chile/). 3) Pelea larga por la Ruta 68 y los pasos bajo nivel: respondió a la ministra López que 'decir que la comuna es la culpable no es correcto' (The Clinic, 31-5-2024: https://www.theclinic.cl/2024/05/31/alcalde-de-pudahuel-responde-a-ministra-lopez-por-retraso-en-construccion-de-ruta-68-decir-que-la-comuna-es-la-culpable-no-es-correcto/) y exigió 'un compromiso firme' al gobierno central ante lluvias (El Desconcierto, 21-8-2024: https://eldesconcierto.cl/2024/08/21/alcalde-de-pudahuel-y-amenaza-meteorologica-a-la-autoridad-central-le-exijo-un-compromiso-firme). 4) Impulsa unir Pudahuel Norte y Sur (cruce Serrano, Plazarelas) (https://eldesconcierto.cl/2026/02/26/mop-habilita-cruce-serrano-que-une-pudahuel-norte-y-sur-se-cumple-con-una-historica-demanda-vecinal). 5) Chilevisión informó que inició acciones para destituir a un concejal que denunció un falso secuestro de su hijo (sin fecha visible; SIN VERIFICAR detalle): https://www.chilevision.cl/noticias/alcalde-de-pudahuel-inicia-acciones-para-destituir-a-concejal-que",
+    "anecdotas_divertidas": [
+      {
+        "hecho": "Hincha declarado de Audax Italiano: explotó en redes por el fichaje de Damián Pizarro y apuntó a la directiva del club ('¿lo pidió el DT o es negocio de los representantes?').",
+        "url": "https://www.encancha.cl/futbol-chileno/2026/07/29/alcalde-hincha-de-audax-explota-por-damian-pizarro-fue-pedido-por-el-dt-o-es-negocio-de-los-representantes/",
+        "fecha": "2026-07-29"
+      },
+      {
+        "hecho": "No encontré baile viral, disfraz ni meme del alcalde en prensa (3 búsquedas); solo lo del fútbol.",
+        "url": "no encontrado",
+        "fecha": "2026-12-03"
+      }
+    ],
+    "rasgo_comico": "[SUPUESTO, basado en la nota de Audax] Alcalde hincha obsesivo de Audax Italiano que opina de fichajes hasta en medio de una inundación y convierte cada reunión en comentario técnico de fútbol.",
+    "memes": [
+      {
+        "meme": "Hincha confeso de Audax Italiano; su reclamo por el fichaje de Damián Pizarro salió en prensa deportiva",
+        "url": "https://www.encancha.cl/futbol-chileno/2026/07/29/alcalde-hincha-de-audax-explota-por-damian-pizarro-fue-pedido-por-el-dt-o-es-negocio-de-los-representantes/",
+        "fecha": "2026-07-29",
+        "idea_juego": "Bufanda verde de Audax como power-up de velocidad."
+      }
+    ]
+  },
+  "hoyos": [
+    {
+      "lugar": "Pasaje Tripantu, Pudahuel (hoyos sin tapar tras trabajos de una empresa)",
+      "cruce": [
+        "Pasaje Tripantu"
+      ],
+      "detalle": "Reclamo ciudadano: la empresa no terminó de tapar los hoyos dejados por sus trabajos pese a denuncias. [SIN VERIFICAR: la página no muestra fecha, puede no ser 2025-2026; sin cruce].",
+      "fuente": "reclamos.cl, fecha no visible",
+      "url": "https://www.reclamos.cl/node/891657"
+    },
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No hallé notas de prensa 2025-2026 con hoyos/baches en calles y cruces de Pudahuel (la búsqueda devolvió Quinta Normal, Maipú y el plan Chao Baches del Minvu de oct-2026, donde Pudahuel no aparece en los extractos). Meta de >=3 NO cumplida. Sugerencia: usar los cruces de anegamiento/obras (Claudio Arrau con Portezuelo, Serrano con Claudio Arrau, Esparta con Fidias) como zonas de 'hoyo' de juego.",
+      "fuente": "WebSearch, consultado 2026-12-03",
+      "url": "https://www.minvu.gob.cl/noticia/ministro-poduje-lanza-plan-chao-baches/"
+    }
   ],
-  "rasgo_comico": "[SUPUESTO, basado en la nota de Audax] Alcalde hincha obsesivo de Audax Italiano que opina de fichajes hasta en medio de una inundación y convierte cada reunión en comentario técnico de fútbol."
- },
- "hoyos": [
-  {
-   "lugar": "Pasaje Tripantu, Pudahuel (hoyos sin tapar tras trabajos de una empresa)",
-   "cruce": [
-    "Pasaje Tripantu"
-   ],
-   "detalle": "Reclamo ciudadano: la empresa no terminó de tapar los hoyos dejados por sus trabajos pese a denuncias. [SIN VERIFICAR: la página no muestra fecha, puede no ser 2025-2026; sin cruce].",
-   "fuente": "reclamos.cl, fecha no visible",
-   "url": "https://www.reclamos.cl/node/891657"
-  },
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No hallé notas de prensa 2025-2026 con hoyos/baches en calles y cruces de Pudahuel (la búsqueda devolvió Quinta Normal, Maipú y el plan Chao Baches del Minvu de oct-2026, donde Pudahuel no aparece en los extractos). Meta de >=3 NO cumplida. Sugerencia: usar los cruces de anegamiento/obras (Claudio Arrau con Portezuelo, Serrano con Claudio Arrau, Esparta con Fidias) como zonas de 'hoyo' de juego.",
-   "fuente": "WebSearch, consultado 2026-12-03",
-   "url": "https://www.minvu.gob.cl/noticia/ministro-poduje-lanza-plan-chao-baches/"
-  }
- ],
- "obras_y_cierres": [
-  {
-   "lugar": "Paso sobre nivel Serrano con Claudio Arrau",
-   "cruce": [
-    "Serrano",
-    "Claudio Arrau"
-   ],
-   "detalle": "Trabajos de pavimentación cerraron la intersección desde el 23-4-2025 'hasta fin de obras'; recorridos 424, J01 y J19 con desvío por La Travesía, Isla de Pascua y Papa San Pedro/Caletera Américo Vespucio. El viaducto Serrano (340 m, sobre Ruta 68) se inauguró el 26-2-2026, así que el cierre probablemente terminó [SIN VERIFICAR].",
-   "fuente": "Red Movilidad, 23-4-2025; El Desconcierto, 26-2-2026",
-   "url": "https://www.red.cl/en/status-updates/detours/pudahuel-desvios-de-recorridos-de-red-movilidad-por-obras-en-paso-sobre-nivel-serrano"
-  },
-  {
-   "lugar": "Autopista Vespucio Norte entre Ruta 68 y Los Mares",
-   "cruce": [
-    "Ruta 68",
-    "Los Mares"
-   ],
-   "detalle": "Ampliación a cuatro pistas de 2,4 km y reemplazo del trébol por enlace tipo 'molino' entre Vespucio Norte y Ruta 68 (estado final no aclarado).",
-   "fuente": "El Desconcierto, 26-2-2026",
-   "url": "https://eldesconcierto.cl/2026/02/26/mop-habilita-cruce-serrano-que-une-pudahuel-norte-y-sur-se-cumple-con-una-historica-demanda-vecinal"
-  },
-  {
-   "lugar": "Ruta 68 desde enlace con Vespucio, Pudahuel",
-   "cruce": [
-    "Ruta 68",
-    "Américo Vespucio"
-   ],
-   "detalle": "Resolución publicada en Diario Oficial 5-12-2025 autoriza cortes y desvíos en Ruta 68 desde el enlace Vespucio en Pudahuel (detalle y vigencia no leídos [SIN VERIFICAR]). Además hay proyecto 'Mejoramiento Ruta 68' en evaluación SEA.",
-   "fuente": "Diario Oficial, 5-12-2025",
-   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/12/05/44317/01/2736571.pdf"
-  },
-  {
-   "lugar": "Avenida San Pablo, sector Enea",
-   "cruce": [
-    "Av. San Pablo",
-    "Enea"
-   ],
-   "detalle": "Trabajos en San Pablo (Enea) con desvío de 6 recorridos de Red Movilidad (aviso del 22-2-2025).",
-   "fuente": "Red Movilidad, 22-2-2025",
-   "url": "https://www.red.cl/en/status-updates/detours/pudahuel-recorridos-de-buses-con-desvios-por-trabajos-en-sector-de-enea"
-  },
-  {
-   "lugar": "Colector de aguas lluvia, sector San Juan Valdés",
-   "cruce": [
-    "San Juan Valdés"
-   ],
-   "detalle": "Inicio de obras anunciado el 14-6-2024 para terminar con anegamientos recurrentes (calles exactas no indicadas). Estado 2026 no verificado.",
-   "fuente": "BioBio/CPI Chile, 14-6-2024",
-   "url": "https://cpichile.org/?p=80299"
-  }
- ],
- "anegamientos": [
-  {
-   "lugar": "Ruta 68 con Teniente Cruz (paso bajo nivel)",
-   "cruce": [
-    "Ruta 68",
-    "Teniente Cruz"
-   ],
-   "detalle": "Listado de puntos de muy alto riesgo de inundación en Pudahuel (Gobernación/medios, jul-2026). En junio 2024 la Ruta 68 se cortó por 'efecto tina' en este paso bajo nivel.",
-   "fuente": "El Desconcierto, 14-7-2026; BioBio, 13-6-2024",
-   "url": "https://eldesconcierto.cl/actualidad/los-puntos-criticos-santiago-lluvias-focos-pudahuel-la-florida-penalolen-y-lo-barnechea-n5460450"
-  },
-  {
-   "lugar": "Claudio Arrau con Portezuelo",
-   "cruce": [
-    "Claudio Arrau",
-    "Portezuelo"
-   ],
-   "detalle": "Punto crítico de lluvias; la comuna proyecta el parque inundable Claudio Arrau (3 ha) contra inundaciones de Ruta 68.",
-   "fuente": "El Desconcierto, 14-7-2026",
-   "url": "https://eldesconcierto.cl/actualidad/los-puntos-criticos-santiago-lluvias-focos-pudahuel-la-florida-penalolen-y-lo-barnechea-n5460450"
-  },
-  {
-   "lugar": "Esparta con Fidias",
-   "cruce": [
-    "Esparta",
-    "Fidias"
-   ],
-   "detalle": "Punto crítico del mismo listado.",
-   "fuente": "El Desconcierto, 14-7-2026",
-   "url": "https://eldesconcierto.cl/actualidad/los-puntos-criticos-santiago-lluvias-focos-pudahuel-la-florida-penalolen-y-lo-barnechea-n5460450"
-  },
-  {
-   "lugar": "La Estrella con Cignus / Canal Ortuzano altura La Estrella",
-   "cruce": [
-    "La Estrella",
-    "Cignus"
-   ],
-   "detalle": "Puntos críticos del listado de jul-2026.",
-   "fuente": "El Desconcierto, 14-7-2026",
-   "url": "https://eldesconcierto.cl/actualidad/los-puntos-criticos-santiago-lluvias-focos-pudahuel-la-florida-penalolen-y-lo-barnechea-n5460450"
-  },
-  {
-   "lugar": "Canalejas con San Francisco",
-   "cruce": [
-    "Canalejas",
-    "San Francisco"
-   ],
-   "detalle": "Punto crítico del listado de jul-2026.",
-   "fuente": "El Desconcierto, 14-7-2026",
-   "url": "https://eldesconcierto.cl/actualidad/los-puntos-criticos-santiago-lluvias-focos-pudahuel-la-florida-penalolen-y-lo-barnechea-n5460450"
-  },
-  {
-   "lugar": "Papa San Pedro con Carretera Américo Vespucio / Travesía con Papa San Anacleto",
-   "cruce": [
-    "Papa San Pedro",
-    "Américo Vespucio"
-   ],
-   "detalle": "Puntos críticos del listado de jul-2026 (también Narciso Ortega).",
-   "fuente": "El Desconcierto, 14-7-2026",
-   "url": "https://eldesconcierto.cl/actualidad/los-puntos-criticos-santiago-lluvias-focos-pudahuel-la-florida-penalolen-y-lo-barnechea-n5460450"
-  },
-  {
-   "lugar": "Sector San Juan Valdés",
-   "cruce": [
-    "San Juan Valdés"
-   ],
-   "detalle": "Anegamientos recurrentes hace años; casas inundadas en junio 2024.",
-   "fuente": "Meganoticias, 13-6-2024",
-   "url": "https://www.meganoticias.cl/nacional/450079-casas-inundadas-en-pudahuel-vecinos-lluvias-santiago-video-brk-13-06-2024.html"
-  }
- ],
- "robos_de_vehiculos": [
-  {
-   "lugar": "Calle Valparaíso, Pudahuel (encerrona de un Toyota)",
-   "cruce": [
-    "Valparaíso"
-   ],
-   "detalle": "30-8-2026: seis sujetos robaron un Toyota; GPS los llevó a José Tobías con Av. Carrascal y la persecución terminó en Quinta Normal; dos menores detenidos.",
-   "fuente": "Emol, 30-8-2026",
-   "url": "https://www.emol.com/noticias/Nacional/2026/08/30/1209975/menores-detenidos-encerrona-pudahuel.html"
-  },
-  {
-   "lugar": "Ruta 68 con Oceanía",
-   "cruce": [
-    "Ruta 68",
-    "Oceanía"
-   ],
-   "detalle": "Mar-2026: banda hizo 'tour de encerronas' en cuatro comunas en menos de 6 horas; en Pudahuel robó un Kia Sportage (dato de extracto de búsqueda, nota no leída completa).",
-   "fuente": "Emol, 31-3-2026",
-   "url": "https://www.emol.com/noticias/Nacional/2026/03/31/1195962/tour-encerronas-rm-banda-detenida.html"
-  },
-  {
-   "lugar": "Servicentro Copec km 8 Ruta 68",
-   "cruce": [
-    "Ruta 68 km 8"
-   ],
-   "detalle": "Jul-2026: detective de la PDI de franco frustró una encerrona y abatió a un asaltante (fecha exacta no confirmada).",
-   "fuente": "24horas",
-   "url": "https://www.24horas.cl/actualidad/nacional/pdi-franco-abate-delincuente-encerrona-servicentro-pudahuel"
-  },
-  {
-   "lugar": "Salar de Atacama con Los Maitenes",
-   "cruce": [
-    "Salar de Atacama",
-    "Los Maitenes"
-   ],
-   "detalle": "Oct-2026: Carabineros interceptaron un furgón robado con cinco ocupantes tras un robo en Maipú.",
-   "fuente": "Meganoticias, 19-10-2026",
-   "url": "https://www.meganoticias.cl/nacional/534252-robo-empresa-maipu-cinco-detenidos-furgon-robado-19-10-2026.html"
-  },
-  {
-   "lugar": "Pudahuel, Colina y Lampa (banda de 25 robos con violencia)",
-   "cruce": [
-    "Pudahuel",
-    "Colina",
-    "Lampa"
-   ],
-   "detalle": "16-10-2026: desarticulada banda de 8 integrantes que buscaba vehículos de alta gama; fiscal Rodrigo Moya (SAC Occidente). No nombra calles.",
-   "fuente": "Emol, 16-10-2026",
-   "url": "https://www.emol.com/noticias/Nacional/2026/10/16/1214333/banda-criminal-portonazos-encerronas.html"
-  },
-  {
-   "lugar": "Portonazo a padre e hija de 2 años, Pudahuel",
-   "cruce": [
-    "no indicado"
-   ],
-   "detalle": "17-3-2026: padre herido con martillo y apuñalado (calle exacta no leída).",
-   "fuente": "Meganoticias, 17-3-2026",
-   "url": "https://www.meganoticias.cl/nacional/517197-padre-salva-hija-portonazo-pudahuel-herido-con-martillo-apunalado-esta-grave-17-03-2026.html"
-  }
- ],
- "trafico": [
-  {
-   "lugar": "Ruta 68 km 12,5 / Ciudad de Los Valles",
-   "cruce": [
-    "Ruta 68",
-    "Ciudad de Los Valles"
-   ],
-   "detalle": "12-11-2026: paro de camioneros dejó una sola pista hacia Santiago y la costa. 31-7-2026: colisión con congestión hacia Santiago desde Ciudad de Los Valles.",
-   "fuente": "Radio Agricultura, 12-11-2026 y 31-7-2026",
-   "url": "https://www.radioagricultura.cl/noticias/nacional/paro-de-camioneros-provoca-restriccion-en-ruta-68-hacia-santiago-y-la-costa-llaman-a-considerar-tiempo-extra_20261112/"
-  },
-  {
-   "lugar": "Ruta 68 en zona Pudahuel (corte total)",
-   "cruce": [
-    "Ruta 68",
-    "Teniente Cruz"
-   ],
-   "detalle": "30-6-2026: varios accidentes obligaron a cortar la vía hacia Valparaíso con alta congestión.",
-   "fuente": "El Desconcierto, 30-6-2026",
-   "url": "https://eldesconcierto.cl/actualidad/corte-total-ruta-68-varios-accidentes-transito-zona-pudahuel-alta-congestion-valparaiso-n5460013"
-  },
-  {
-   "lugar": "Puente Pudahuel (Ruta 68 hacia Valparaíso)",
-   "cruce": [
-    "Puente Pudahuel",
-    "Ruta 68"
-   ],
-   "detalle": "Cierre de pistas por reparaciones: viajeros atrapados horas (fecha de la nota no visible).",
-   "fuente": "Chilevisión",
-   "url": "https://www.chilevision.cl/noticias/llevamos-5-horas-es-un-caos-reparaciones-en-ruta-68-provocan"
-  },
-  {
-   "lugar": "Av. San Pablo con Teniente Cruz",
-   "cruce": [
-    "Av. San Pablo",
-    "Teniente Cruz"
-   ],
-   "detalle": "Cruce del Metro Pudahuel y del viaducto Teniente Cruz; el cruce Serrano (26-2-2026) se creó como alternativa. Congestión puntual no documentada con cifras.",
-   "fuente": "El Desconcierto, 26-2-2026",
-   "url": "https://eldesconcierto.cl/2026/02/26/mop-habilita-cruce-serrano-que-une-pudahuel-norte-y-sur-se-cumple-con-una-historica-demanda-vecinal"
-  }
- ],
- "lugares": [
-  {
-   "nombre": "Aeropuerto Arturo Merino Benítez",
-   "categoria": "icono",
-   "direccion": "Pudahuel (Terminal 2 con acceso por Av. San Pablo)",
-   "por_que": "Aeropuerto internacional de Santiago, en la comuna. https://en.wikipedia.org/wiki/Pudahuel"
-  },
-  {
-   "nombre": "Metro Pudahuel (Línea 5)",
-   "categoria": "metro",
-   "direccion": "Bajo Av. San Pablo con Av. Teniente Cruz",
-   "por_que": "Estación inaugurada 12-1-2010; ambas salidas en Pudahuel. https://en.wikipedia.org/wiki/Pudahuel_metro_station"
-  },
-  {
-   "nombre": "Metro Barrancas (Línea 5)",
-   "categoria": "metro",
-   "direccion": "no encontrado",
-   "por_que": "Estación vecina a Pudahuel hacia Plaza de Maipú; [SIN VERIFICAR] que esté dentro de la comuna. https://en.wikipedia.org/wiki/Pudahuel_metro_station"
-  },
-  {
-   "nombre": "Metro San Pablo (L1/L5)",
-   "categoria": "metro",
-   "direccion": "Av. San Pablo",
-   "por_que": "Estación vecina a Pudahuel hacia Vicente Valdés; [SIN VERIFICAR] comuna. https://en.wikipedia.org/wiki/Pudahuel_metro_station"
-  },
-  {
-   "nombre": "Viaducto Serrano",
-   "categoria": "icono",
-   "direccion": "Calle Serrano sobre Ruta 68",
-   "por_que": "Cruce de 340 m inaugurado 26-2-2026 que une Pudahuel Norte y Sur. https://eldesconcierto.cl/2026/02/26/mop-habilita-cruce-serrano-que-une-pudahuel-norte-y-sur-se-cumple-con-una-historica-demanda-vecinal"
-  },
-  {
-   "nombre": "Paso bajo nivel Teniente Cruz / Ruta 68",
-   "categoria": "icono",
-   "direccion": "Ruta 68 con Teniente Cruz",
-   "por_que": "Famoso por inundarse y cortar la Ruta 68. https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2024/06/13/ruta-68-totalmente-cortada-a-la-altura-de-pudahuel-por-nueva-inundacion-de-paso-bajo-nivel.shtml"
-  },
-  {
-   "nombre": "Parque inundable Claudio Arrau",
-   "categoria": "parque",
-   "direccion": "Pudahuel Sur, Claudio Arrau con Portezuelo (zona)",
-   "por_que": "Proyecto de 3 ha contra inundaciones de Ruta 68. https://eldesconcierto.cl/medio-ambiente/proyecto-parque-inundable-claudio-arrau-pudahuel-tres-hectareas-verdes-hacer-frente-inundaciones-ruta-68-n5458658/amp"
-  },
-  {
-   "nombre": "Plazarelas (proyecto Norte-Sur)",
-   "categoria": "plaza",
-   "direccion": "Pudahuel, ver nota",
-   "por_que": "Megaproyecto para unir Pudahuel Sur y Norte con áreas verdes. https://eldesconcierto.cl/actualidad/plazarelas-unir-pudahuel-sur-y-norte-avanza-ambicioso-proyecto-que-mejora-conectividad-y-areas-verdes-la-comuna-n5459141"
-  },
-  {
-   "nombre": "Canal Ortuzano",
-   "categoria": "icono",
-   "direccion": "Altura La Estrella",
-   "por_que": "Canal en lista de puntos críticos. https://eldesconcierto.cl/actualidad/los-puntos-criticos-santiago-lluvias-focos-pudahuel-la-florida-penalolen-y-lo-barnechea-n5460450"
-  },
-  {
-   "nombre": "Autopista Vespucio Norte / enlace molino con Ruta 68",
-   "categoria": "icono",
-   "direccion": "Ruta 68 con Américo Vespucio",
-   "por_que": "Enlace nuevo reemplaza el antiguo trébol. https://eldesconcierto.cl/2026/02/26/mop-habilita-cruce-serrano-que-une-pudahuel-norte-y-sur-se-cumple-con-una-historica-demanda-vecinal"
-  },
-  {
-   "nombre": "Servicentro Copec km 8 Ruta 68",
-   "categoria": "icono",
-   "direccion": "Ruta 68 km 8",
-   "por_que": "Escenario de una encerrona frustrada por la PDI (2026). https://www.24horas.cl/actualidad/nacional/pdi-franco-abate-delincuente-encerrona-servicentro-pudahuel"
-  },
-  {
-   "nombre": "Mall, feria, estadio y comida típica de Pudahuel",
-   "categoria": "mall",
-   "direccion": "no encontrado",
-   "por_que": "no encontrado con fuente; Mall Plaza Oeste no se incluyó porque no verifiqué su comuna. El Humedal de Batuco está en Lampa, no en Pudahuel (https://www.encancha.cl/enlahora/servicios/2023/10/25/escapa-del-estres-de-la-ciudad-en-el-humedal-de-batuco-el-parque-que-esta-solamente-a-una-hora-de-santiago/)."
-  }
- ],
- "ideas_mision": [
-  "[SUPUESTO, de juego] Llevar un pasajero a tiempo al aeropuerto (Terminal 2) desde Metro Pudahuel antes de que el paso bajo nivel Teniente Cruz se inunde.",
-  "[SUPUESTO] Cruzar el nuevo viaducto Serrano con una torta para el vecino de Pudahuel Sur sin chocar con el 'efecto tina'.",
-  "[SUPUESTO] Llevar al alcalde (hincha de Audax Italiano) una camiseta verde del club hasta la municipalidad esquivando hoyos.",
-  "[SUPUESTO] Repartir sacos de arena entre Claudio Arrau con Portezuelo y Esparta con Fidias antes de la lluvia.",
-  "[SUPUESTO] Escapar de una encerrona en Ruta 68 con Oceanía sin perder el auto."
- ]
+  "obras_y_cierres": [
+    {
+      "lugar": "Paso sobre nivel Serrano con Claudio Arrau",
+      "cruce": [
+        "Serrano",
+        "Claudio Arrau"
+      ],
+      "detalle": "Trabajos de pavimentación cerraron la intersección desde el 23-4-2025 'hasta fin de obras'; recorridos 424, J01 y J19 con desvío por La Travesía, Isla de Pascua y Papa San Pedro/Caletera Américo Vespucio. El viaducto Serrano (340 m, sobre Ruta 68) se inauguró el 26-2-2026, así que el cierre probablemente terminó [SIN VERIFICAR].",
+      "fuente": "Red Movilidad, 23-4-2025; El Desconcierto, 26-2-2026",
+      "url": "https://www.red.cl/en/status-updates/detours/pudahuel-desvios-de-recorridos-de-red-movilidad-por-obras-en-paso-sobre-nivel-serrano"
+    },
+    {
+      "lugar": "Autopista Vespucio Norte entre Ruta 68 y Los Mares",
+      "cruce": [
+        "Ruta 68",
+        "Los Mares"
+      ],
+      "detalle": "Ampliación a cuatro pistas de 2,4 km y reemplazo del trébol por enlace tipo 'molino' entre Vespucio Norte y Ruta 68 (estado final no aclarado).",
+      "fuente": "El Desconcierto, 26-2-2026",
+      "url": "https://eldesconcierto.cl/2026/02/26/mop-habilita-cruce-serrano-que-une-pudahuel-norte-y-sur-se-cumple-con-una-historica-demanda-vecinal"
+    },
+    {
+      "lugar": "Ruta 68 desde enlace con Vespucio, Pudahuel",
+      "cruce": [
+        "Ruta 68",
+        "Américo Vespucio"
+      ],
+      "detalle": "Resolución publicada en Diario Oficial 5-12-2025 autoriza cortes y desvíos en Ruta 68 desde el enlace Vespucio en Pudahuel (detalle y vigencia no leídos [SIN VERIFICAR]). Además hay proyecto 'Mejoramiento Ruta 68' en evaluación SEA.",
+      "fuente": "Diario Oficial, 5-12-2025",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/12/05/44317/01/2736571.pdf"
+    },
+    {
+      "lugar": "Avenida San Pablo, sector Enea",
+      "cruce": [
+        "Av. San Pablo",
+        "Enea"
+      ],
+      "detalle": "Trabajos en San Pablo (Enea) con desvío de 6 recorridos de Red Movilidad (aviso del 22-2-2025).",
+      "fuente": "Red Movilidad, 22-2-2025",
+      "url": "https://www.red.cl/en/status-updates/detours/pudahuel-recorridos-de-buses-con-desvios-por-trabajos-en-sector-de-enea"
+    },
+    {
+      "lugar": "Colector de aguas lluvia, sector San Juan Valdés",
+      "cruce": [
+        "San Juan Valdés"
+      ],
+      "detalle": "Inicio de obras anunciado el 14-6-2024 para terminar con anegamientos recurrentes (calles exactas no indicadas). Estado 2026 no verificado.",
+      "fuente": "BioBio/CPI Chile, 14-6-2024",
+      "url": "https://cpichile.org/?p=80299"
+    }
+  ],
+  "anegamientos": [
+    {
+      "lugar": "Ruta 68 con Teniente Cruz (paso bajo nivel)",
+      "cruce": [
+        "Ruta 68",
+        "Teniente Cruz"
+      ],
+      "detalle": "Listado de puntos de muy alto riesgo de inundación en Pudahuel (Gobernación/medios, jul-2026). En junio 2024 la Ruta 68 se cortó por 'efecto tina' en este paso bajo nivel.",
+      "fuente": "El Desconcierto, 14-7-2026; BioBio, 13-6-2024",
+      "url": "https://eldesconcierto.cl/actualidad/los-puntos-criticos-santiago-lluvias-focos-pudahuel-la-florida-penalolen-y-lo-barnechea-n5460450"
+    },
+    {
+      "lugar": "Claudio Arrau con Portezuelo",
+      "cruce": [
+        "Claudio Arrau",
+        "Portezuelo"
+      ],
+      "detalle": "Punto crítico de lluvias; la comuna proyecta el parque inundable Claudio Arrau (3 ha) contra inundaciones de Ruta 68.",
+      "fuente": "El Desconcierto, 14-7-2026",
+      "url": "https://eldesconcierto.cl/actualidad/los-puntos-criticos-santiago-lluvias-focos-pudahuel-la-florida-penalolen-y-lo-barnechea-n5460450"
+    },
+    {
+      "lugar": "Esparta con Fidias",
+      "cruce": [
+        "Esparta",
+        "Fidias"
+      ],
+      "detalle": "Punto crítico del mismo listado.",
+      "fuente": "El Desconcierto, 14-7-2026",
+      "url": "https://eldesconcierto.cl/actualidad/los-puntos-criticos-santiago-lluvias-focos-pudahuel-la-florida-penalolen-y-lo-barnechea-n5460450"
+    },
+    {
+      "lugar": "La Estrella con Cignus / Canal Ortuzano altura La Estrella",
+      "cruce": [
+        "La Estrella",
+        "Cignus"
+      ],
+      "detalle": "Puntos críticos del listado de jul-2026.",
+      "fuente": "El Desconcierto, 14-7-2026",
+      "url": "https://eldesconcierto.cl/actualidad/los-puntos-criticos-santiago-lluvias-focos-pudahuel-la-florida-penalolen-y-lo-barnechea-n5460450"
+    },
+    {
+      "lugar": "Canalejas con San Francisco",
+      "cruce": [
+        "Canalejas",
+        "San Francisco"
+      ],
+      "detalle": "Punto crítico del listado de jul-2026.",
+      "fuente": "El Desconcierto, 14-7-2026",
+      "url": "https://eldesconcierto.cl/actualidad/los-puntos-criticos-santiago-lluvias-focos-pudahuel-la-florida-penalolen-y-lo-barnechea-n5460450"
+    },
+    {
+      "lugar": "Papa San Pedro con Carretera Américo Vespucio / Travesía con Papa San Anacleto",
+      "cruce": [
+        "Papa San Pedro",
+        "Américo Vespucio"
+      ],
+      "detalle": "Puntos críticos del listado de jul-2026 (también Narciso Ortega).",
+      "fuente": "El Desconcierto, 14-7-2026",
+      "url": "https://eldesconcierto.cl/actualidad/los-puntos-criticos-santiago-lluvias-focos-pudahuel-la-florida-penalolen-y-lo-barnechea-n5460450"
+    },
+    {
+      "lugar": "Sector San Juan Valdés",
+      "cruce": [
+        "San Juan Valdés"
+      ],
+      "detalle": "Anegamientos recurrentes hace años; casas inundadas en junio 2024.",
+      "fuente": "Meganoticias, 13-6-2024",
+      "url": "https://www.meganoticias.cl/nacional/450079-casas-inundadas-en-pudahuel-vecinos-lluvias-santiago-video-brk-13-06-2024.html"
+    }
+  ],
+  "robos_de_vehiculos": [
+    {
+      "lugar": "Calle Valparaíso, Pudahuel (encerrona de un Toyota)",
+      "cruce": [
+        "Valparaíso"
+      ],
+      "detalle": "30-8-2026: seis sujetos robaron un Toyota; GPS los llevó a José Tobías con Av. Carrascal y la persecución terminó en Quinta Normal; dos menores detenidos.",
+      "fuente": "Emol, 30-8-2026",
+      "url": "https://www.emol.com/noticias/Nacional/2026/08/30/1209975/menores-detenidos-encerrona-pudahuel.html"
+    },
+    {
+      "lugar": "Ruta 68 con Oceanía",
+      "cruce": [
+        "Ruta 68",
+        "Oceanía"
+      ],
+      "detalle": "Mar-2026: banda hizo 'tour de encerronas' en cuatro comunas en menos de 6 horas; en Pudahuel robó un Kia Sportage (dato de extracto de búsqueda, nota no leída completa).",
+      "fuente": "Emol, 31-3-2026",
+      "url": "https://www.emol.com/noticias/Nacional/2026/03/31/1195962/tour-encerronas-rm-banda-detenida.html"
+    },
+    {
+      "lugar": "Servicentro Copec km 8 Ruta 68",
+      "cruce": [
+        "Ruta 68 km 8"
+      ],
+      "detalle": "Jul-2026: detective de la PDI de franco frustró una encerrona y abatió a un asaltante (fecha exacta no confirmada).",
+      "fuente": "24horas",
+      "url": "https://www.24horas.cl/actualidad/nacional/pdi-franco-abate-delincuente-encerrona-servicentro-pudahuel"
+    },
+    {
+      "lugar": "Salar de Atacama con Los Maitenes",
+      "cruce": [
+        "Salar de Atacama",
+        "Los Maitenes"
+      ],
+      "detalle": "Oct-2026: Carabineros interceptaron un furgón robado con cinco ocupantes tras un robo en Maipú.",
+      "fuente": "Meganoticias, 19-10-2026",
+      "url": "https://www.meganoticias.cl/nacional/534252-robo-empresa-maipu-cinco-detenidos-furgon-robado-19-10-2026.html"
+    },
+    {
+      "lugar": "Pudahuel, Colina y Lampa (banda de 25 robos con violencia)",
+      "cruce": [
+        "Pudahuel",
+        "Colina",
+        "Lampa"
+      ],
+      "detalle": "16-10-2026: desarticulada banda de 8 integrantes que buscaba vehículos de alta gama; fiscal Rodrigo Moya (SAC Occidente). No nombra calles.",
+      "fuente": "Emol, 16-10-2026",
+      "url": "https://www.emol.com/noticias/Nacional/2026/10/16/1214333/banda-criminal-portonazos-encerronas.html"
+    },
+    {
+      "lugar": "Portonazo a padre e hija de 2 años, Pudahuel",
+      "cruce": [
+        "no indicado"
+      ],
+      "detalle": "17-3-2026: padre herido con martillo y apuñalado (calle exacta no leída).",
+      "fuente": "Meganoticias, 17-3-2026",
+      "url": "https://www.meganoticias.cl/nacional/517197-padre-salva-hija-portonazo-pudahuel-herido-con-martillo-apunalado-esta-grave-17-03-2026.html"
+    }
+  ],
+  "trafico": [
+    {
+      "lugar": "Ruta 68 km 12,5 / Ciudad de Los Valles",
+      "cruce": [
+        "Ruta 68",
+        "Ciudad de Los Valles"
+      ],
+      "detalle": "12-11-2026: paro de camioneros dejó una sola pista hacia Santiago y la costa. 31-7-2026: colisión con congestión hacia Santiago desde Ciudad de Los Valles.",
+      "fuente": "Radio Agricultura, 12-11-2026 y 31-7-2026",
+      "url": "https://www.radioagricultura.cl/noticias/nacional/paro-de-camioneros-provoca-restriccion-en-ruta-68-hacia-santiago-y-la-costa-llaman-a-considerar-tiempo-extra_20261112/"
+    },
+    {
+      "lugar": "Ruta 68 en zona Pudahuel (corte total)",
+      "cruce": [
+        "Ruta 68",
+        "Teniente Cruz"
+      ],
+      "detalle": "30-6-2026: varios accidentes obligaron a cortar la vía hacia Valparaíso con alta congestión.",
+      "fuente": "El Desconcierto, 30-6-2026",
+      "url": "https://eldesconcierto.cl/actualidad/corte-total-ruta-68-varios-accidentes-transito-zona-pudahuel-alta-congestion-valparaiso-n5460013"
+    },
+    {
+      "lugar": "Puente Pudahuel (Ruta 68 hacia Valparaíso)",
+      "cruce": [
+        "Puente Pudahuel",
+        "Ruta 68"
+      ],
+      "detalle": "Cierre de pistas por reparaciones: viajeros atrapados horas (fecha de la nota no visible).",
+      "fuente": "Chilevisión",
+      "url": "https://www.chilevision.cl/noticias/llevamos-5-horas-es-un-caos-reparaciones-en-ruta-68-provocan"
+    },
+    {
+      "lugar": "Av. San Pablo con Teniente Cruz",
+      "cruce": [
+        "Av. San Pablo",
+        "Teniente Cruz"
+      ],
+      "detalle": "Cruce del Metro Pudahuel y del viaducto Teniente Cruz; el cruce Serrano (26-2-2026) se creó como alternativa. Congestión puntual no documentada con cifras.",
+      "fuente": "El Desconcierto, 26-2-2026",
+      "url": "https://eldesconcierto.cl/2026/02/26/mop-habilita-cruce-serrano-que-une-pudahuel-norte-y-sur-se-cumple-con-una-historica-demanda-vecinal"
+    }
+  ],
+  "lugares": [
+    {
+      "nombre": "Aeropuerto Arturo Merino Benítez",
+      "categoria": "icono",
+      "direccion": "Pudahuel (Terminal 2 con acceso por Av. San Pablo)",
+      "por_que": "Aeropuerto internacional de Santiago, en la comuna. https://en.wikipedia.org/wiki/Pudahuel"
+    },
+    {
+      "nombre": "Metro Pudahuel (Línea 5)",
+      "categoria": "metro",
+      "direccion": "Bajo Av. San Pablo con Av. Teniente Cruz",
+      "por_que": "Estación inaugurada 12-1-2010; ambas salidas en Pudahuel. https://en.wikipedia.org/wiki/Pudahuel_metro_station"
+    },
+    {
+      "nombre": "Metro Barrancas (Línea 5)",
+      "categoria": "metro",
+      "direccion": "no encontrado",
+      "por_que": "Estación vecina a Pudahuel hacia Plaza de Maipú; [SIN VERIFICAR] que esté dentro de la comuna. https://en.wikipedia.org/wiki/Pudahuel_metro_station"
+    },
+    {
+      "nombre": "Metro San Pablo (L1/L5)",
+      "categoria": "metro",
+      "direccion": "Av. San Pablo",
+      "por_que": "Estación vecina a Pudahuel hacia Vicente Valdés; [SIN VERIFICAR] comuna. https://en.wikipedia.org/wiki/Pudahuel_metro_station"
+    },
+    {
+      "nombre": "Viaducto Serrano",
+      "categoria": "icono",
+      "direccion": "Calle Serrano sobre Ruta 68",
+      "por_que": "Cruce de 340 m inaugurado 26-2-2026 que une Pudahuel Norte y Sur. https://eldesconcierto.cl/2026/02/26/mop-habilita-cruce-serrano-que-une-pudahuel-norte-y-sur-se-cumple-con-una-historica-demanda-vecinal"
+    },
+    {
+      "nombre": "Paso bajo nivel Teniente Cruz / Ruta 68",
+      "categoria": "icono",
+      "direccion": "Ruta 68 con Teniente Cruz",
+      "por_que": "Famoso por inundarse y cortar la Ruta 68. https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2024/06/13/ruta-68-totalmente-cortada-a-la-altura-de-pudahuel-por-nueva-inundacion-de-paso-bajo-nivel.shtml"
+    },
+    {
+      "nombre": "Parque inundable Claudio Arrau",
+      "categoria": "parque",
+      "direccion": "Pudahuel Sur, Claudio Arrau con Portezuelo (zona)",
+      "por_que": "Proyecto de 3 ha contra inundaciones de Ruta 68. https://eldesconcierto.cl/medio-ambiente/proyecto-parque-inundable-claudio-arrau-pudahuel-tres-hectareas-verdes-hacer-frente-inundaciones-ruta-68-n5458658/amp"
+    },
+    {
+      "nombre": "Plazarelas (proyecto Norte-Sur)",
+      "categoria": "plaza",
+      "direccion": "Pudahuel, ver nota",
+      "por_que": "Megaproyecto para unir Pudahuel Sur y Norte con áreas verdes. https://eldesconcierto.cl/actualidad/plazarelas-unir-pudahuel-sur-y-norte-avanza-ambicioso-proyecto-que-mejora-conectividad-y-areas-verdes-la-comuna-n5459141"
+    },
+    {
+      "nombre": "Canal Ortuzano",
+      "categoria": "icono",
+      "direccion": "Altura La Estrella",
+      "por_que": "Canal en lista de puntos críticos. https://eldesconcierto.cl/actualidad/los-puntos-criticos-santiago-lluvias-focos-pudahuel-la-florida-penalolen-y-lo-barnechea-n5460450"
+    },
+    {
+      "nombre": "Autopista Vespucio Norte / enlace molino con Ruta 68",
+      "categoria": "icono",
+      "direccion": "Ruta 68 con Américo Vespucio",
+      "por_que": "Enlace nuevo reemplaza el antiguo trébol. https://eldesconcierto.cl/2026/02/26/mop-habilita-cruce-serrano-que-une-pudahuel-norte-y-sur-se-cumple-con-una-historica-demanda-vecinal"
+    },
+    {
+      "nombre": "Servicentro Copec km 8 Ruta 68",
+      "categoria": "icono",
+      "direccion": "Ruta 68 km 8",
+      "por_que": "Escenario de una encerrona frustrada por la PDI (2026). https://www.24horas.cl/actualidad/nacional/pdi-franco-abate-delincuente-encerrona-servicentro-pudahuel"
+    },
+    {
+      "nombre": "Mall, feria, estadio y comida típica de Pudahuel",
+      "categoria": "mall",
+      "direccion": "no encontrado",
+      "por_que": "no encontrado con fuente; Mall Plaza Oeste no se incluyó porque no verifiqué su comuna. El Humedal de Batuco está en Lampa, no en Pudahuel (https://www.encancha.cl/enlahora/servicios/2023/10/25/escapa-del-estres-de-la-ciudad-en-el-humedal-de-batuco-el-parque-que-esta-solamente-a-una-hora-de-santiago/)."
+    }
+  ],
+  "ideas_mision": [
+    "[SUPUESTO, de juego] Llevar un pasajero a tiempo al aeropuerto (Terminal 2) desde Metro Pudahuel antes de que el paso bajo nivel Teniente Cruz se inunde.",
+    "[SUPUESTO] Cruzar el nuevo viaducto Serrano con una torta para el vecino de Pudahuel Sur sin chocar con el 'efecto tina'.",
+    "[SUPUESTO] Llevar al alcalde (hincha de Audax Italiano) una camiseta verde del club hasta la municipalidad esquivando hoyos.",
+    "[SUPUESTO] Repartir sacos de arena entre Claudio Arrau con Portezuelo y Esparta con Fidias antes de la lluvia.",
+    "[SUPUESTO] Escapar de una encerrona en Ruta 68 con Oceanía sin perder el auto."
+  ]
 }

@@ -1,120 +1,134 @@
 {
- "comuna": "Huechuraba",
- "consultado": "2026-12-03",
- "alcalde": {
-  "nombre_real": "Maximiliano Luksic",
-  "partido": "Ind.-UDI (según El Ciudadano; SIN VERIFICAR)",
-  "periodo": "2024-2028",
-  "fuente": "https://redgol.cl/tendencias/elecciones-todos-los-alcaldes-electos-en-la-region-metropolitana",
-  "anecdotas_divertidas": [
-   {
-    "hecho": "Publicó un video con los personajes de 31 Minutos y el programa anunció acciones legales por propiedad intelectual; el municipio dijo 'lamentamos que se genere molestia'.",
-    "url": "https://www.meganoticias.cl/nacional/519217-31-minutos-acciones-legales-video-alcalde-huechuraba-luksic-11-04-2026.html",
-    "fecha": "2026-04-11"
-   },
-   {
-    "hecho": "Contraloría le pidió abstenerse de vincular obras municipales con promesas de campaña en redes.",
-    "url": "https://www.diarioconstitucional.cl/2026/07/19/contraloria-advierte-a-alcalde-de-huechuraba-por-vincular-obra-municipal-con-promesa-de-campana-en-redes-sociales/",
-    "fecha": "2026-07-19"
-   }
+  "comuna": "Huechuraba",
+  "consultado": "2026-12-03",
+  "alcalde": {
+    "nombre_real": "Maximiliano Luksic",
+    "partido": "Ind.-UDI (según El Ciudadano; SIN VERIFICAR)",
+    "periodo": "2024-2028",
+    "fuente": "https://redgol.cl/tendencias/elecciones-todos-los-alcaldes-electos-en-la-region-metropolitana",
+    "anecdotas_divertidas": [
+      {
+        "hecho": "Publicó un video con los personajes de 31 Minutos y el programa anunció acciones legales por propiedad intelectual; el municipio dijo 'lamentamos que se genere molestia'.",
+        "url": "https://www.meganoticias.cl/nacional/519217-31-minutos-acciones-legales-video-alcalde-huechuraba-luksic-11-04-2026.html",
+        "fecha": "2026-04-11"
+      },
+      {
+        "hecho": "Contraloría le pidió abstenerse de vincular obras municipales con promesas de campaña en redes.",
+        "url": "https://www.diarioconstitucional.cl/2026/07/19/contraloria-advierte-a-alcalde-de-huechuraba-por-vincular-obra-municipal-con-promesa-de-campana-en-redes-sociales/",
+        "fecha": "2026-07-19"
+      }
+    ],
+    "rasgo_comico": "Alcalde influencer que graba videos con títeres de noticiero y se queda sin permiso del noticiero.",
+    "rasgos_publicos": "1) Video con 31 Minutos y polémica (Meganoticias/The Clinic 2026). 2) Teleférico Bicentenario Providencia-Huechuraba y cabina BIP (Emol 12-10-2026 https://www.emol.com/noticias/Nacional/2026/10/12/1213923/teleferico-luksic-huechuraba-bip-cuadrado.html). 3) Defendió compensaciones a municipios (CNN).",
+    "memes": [
+      {
+        "meme": "Se subió a un skate en una actividad municipal y se cayó: chascarro viral",
+        "url": "https://www.radioagricultura.cl/entretencion/porrazo-y-todo-max-luksic-protagonizo-chascarro-en-actividad-de-huechuraba_20250722/",
+        "fecha": "2025-07-22",
+        "idea_juego": "Rampa de skate: el camión salta y aterriza torpe."
+      },
+      {
+        "meme": "Video con \"Juanín\" de 31 Minutos; el equipo del programa anunció acciones legales",
+        "url": "https://www.theclinic.cl/2026/04/11/max-luksic-y-la-controversia-por-video-con-juanin-esperamos-que-entre-grupo-inser-rodrigo-salinas-y-31-minutos-puedan-arreglar-este-malentendido/",
+        "fecha": "2026-04-11",
+        "idea_juego": "Un títere tipo Juanín cruza la calle y bloquea el paso."
+      }
+    ]
+  },
+  "hoyos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
   ],
-  "rasgo_comico": "Alcalde influencer que graba videos con títeres de noticiero y se queda sin permiso del noticiero.",
-  "rasgos_publicos": "1) Video con 31 Minutos y polémica (Meganoticias/The Clinic 2026). 2) Teleférico Bicentenario Providencia-Huechuraba y cabina BIP (Emol 12-10-2026 https://www.emol.com/noticias/Nacional/2026/10/12/1213923/teleferico-luksic-huechuraba-bip-cuadrado.html). 3) Defendió compensaciones a municipios (CNN)."
- },
- "hoyos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "obras_y_cierres": [
-  {
-   "lugar": "Teleférico Bicentenario (Providencia-Huechuraba)",
-   "cruce": [],
-   "detalle": "Primera cabina en marzo 2026; cierres parciales de AVO I por obras.",
-   "fuente": "Emol, 19-03-2026",
-   "url": "https://www.emol.com/noticias/Nacional/2026/03/19/1194812/teleferico-primera-cabina-providencia-huechuraba.html"
-  },
-  {
-   "lugar": "Túnel San Cristóbal - Vespucio Norte",
-   "cruce": [],
-   "detalle": "Intervenciones de tránsito nocturnas [fecha sin verificar].",
-   "fuente": "CNN Chile",
-   "url": "https://www.cnnchile.com/pais/intervenciones-transito-tunel-san-cristobal-vespucio-norte/"
-  }
- ],
- "anegamientos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró anegamientos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "robos_de_vehiculos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "trafico": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "lugares": [
-  {
-   "nombre": "Teleférico Bicentenario",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "Obra 2026 con cabina BIP."
-  },
-  {
-   "nombre": "Ciudad Empresarial",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "Zona con congestión (CNN 'mitigación congestión Ciudad Empresarial')."
-  },
-  {
-   "nombre": "Mall Plaza Norte",
-   "categoria": "mall",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Cerro San Cristóbal (acceso norte)",
-   "categoria": "parque",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Av. Pedro Fontova",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Metro Vespucio Norte (L2)",
-   "categoria": "metro",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  }
- ],
- "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
- "ideas_mision": [
-  "[IDEA] Llevar un títere de calcetín a la Municipalidad sin abogados de propiedad intelectual",
-  "[IDEA] Subir al teleférico con la torta y no perder la BIP",
-  "[IDEA] Cruzar Ciudad Empresarial a las 18:30 con el sushi caliente"
- ]
+  "obras_y_cierres": [
+    {
+      "lugar": "Teleférico Bicentenario (Providencia-Huechuraba)",
+      "cruce": [],
+      "detalle": "Primera cabina en marzo 2026; cierres parciales de AVO I por obras.",
+      "fuente": "Emol, 19-03-2026",
+      "url": "https://www.emol.com/noticias/Nacional/2026/03/19/1194812/teleferico-primera-cabina-providencia-huechuraba.html"
+    },
+    {
+      "lugar": "Túnel San Cristóbal - Vespucio Norte",
+      "cruce": [],
+      "detalle": "Intervenciones de tránsito nocturnas [fecha sin verificar].",
+      "fuente": "CNN Chile",
+      "url": "https://www.cnnchile.com/pais/intervenciones-transito-tunel-san-cristobal-vespucio-norte/"
+    }
+  ],
+  "anegamientos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró anegamientos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "robos_de_vehiculos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "trafico": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "lugares": [
+    {
+      "nombre": "Teleférico Bicentenario",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "Obra 2026 con cabina BIP."
+    },
+    {
+      "nombre": "Ciudad Empresarial",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "Zona con congestión (CNN 'mitigación congestión Ciudad Empresarial')."
+    },
+    {
+      "nombre": "Mall Plaza Norte",
+      "categoria": "mall",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Cerro San Cristóbal (acceso norte)",
+      "categoria": "parque",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Av. Pedro Fontova",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Metro Vespucio Norte (L2)",
+      "categoria": "metro",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    }
+  ],
+  "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+  "ideas_mision": [
+    "[IDEA] Llevar un títere de calcetín a la Municipalidad sin abogados de propiedad intelectual",
+    "[IDEA] Subir al teleférico con la torta y no perder la BIP",
+    "[IDEA] Cruzar Ciudad Empresarial a las 18:30 con el sushi caliente"
+  ]
 }

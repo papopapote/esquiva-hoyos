@@ -1,114 +1,128 @@
 {
- "comuna": "Lo Barnechea",
- "consultado": "2026-12-03",
- "alcalde": {
-  "nombre_real": "Felipe Alessandri",
-  "partido": "RN",
-  "periodo": "2024-2028",
-  "fuente": "https://www.theclinic.cl/2026/02/22/felipe-alessandri-rn-alcalde-de-lo-barnechea-las-expectativas-sobre-kast-son-peligrosas-porque-se-han-generado-muchas-yo-las-bajaria/",
-  "anecdotas_divertidas": [
-   {
-    "hecho": "Dijo que una vez terminada la Línea 10, Lo Barnechea sería la única comuna de la RM sin Metro.",
-    "url": "https://www.pauta.cl/a-5-anos-estallido-social/2024/12/03/felipe-alessandri-alcalde-electo-una-vez-terminada-la-linea-10-lo-barnechea-seria-la-unica-comuna-de-la-rm-sin-metro.html",
-    "fecha": "2024-12-03"
-   }
+  "comuna": "Lo Barnechea",
+  "consultado": "2026-12-03",
+  "alcalde": {
+    "nombre_real": "Felipe Alessandri",
+    "partido": "RN",
+    "periodo": "2024-2028",
+    "fuente": "https://www.theclinic.cl/2026/02/22/felipe-alessandri-rn-alcalde-de-lo-barnechea-las-expectativas-sobre-kast-son-peligrosas-porque-se-han-generado-muchas-yo-las-bajaria/",
+    "anecdotas_divertidas": [
+      {
+        "hecho": "Dijo que una vez terminada la Línea 10, Lo Barnechea sería la única comuna de la RM sin Metro.",
+        "url": "https://www.pauta.cl/a-5-anos-estallido-social/2024/12/03/felipe-alessandri-alcalde-electo-una-vez-terminada-la-linea-10-lo-barnechea-seria-la-unica-comuna-de-la-rm-sin-metro.html",
+        "fecha": "2024-12-03"
+      }
+    ],
+    "rasgo_comico": "Alcalde del 'único lugar sin Metro': pasa el día pidiendo una estación y llegando en auto al concejo.",
+    "rasgos_publicos": "1) Reclamo por Metro. 2) Chocó con Orrego por aluvión: 'quien tiene facultades ejecutivas es el delegado' (Pauta 13-10-2026). 3) Opiniones sobre contribuciones (CNN).",
+    "memes": [
+      {
+        "meme": "Frase \"Viven en Narnia\" contra quienes querían subir a los centros de esquí con la ruta cerrada",
+        "url": "https://www.theclinic.cl/2026/10/09/viven-en-narnia-alcalde-de-lo-barnechea-denuncia-decenas-de-autos-presionando-por-subir-a-los-centros-de-esqui-pese-a-cierre-de-la-ruta/",
+        "fecha": "2026-10-09",
+        "idea_juego": "Portal a Narnia en Farellones: la ruta cerrada devuelve al inicio."
+      },
+      {
+        "meme": "\"Carpool Karaoke\" de candidatos de Chile Vamos con el expresidente Piñera",
+        "url": "https://www.df.cl/economia-y-politica/actualidad/candidatos-a-alcalde-de-chile-vamos-realizan-carpool-karaoke-con-ex",
+        "fecha": "2024 (fecha exacta sin verificar)",
+        "idea_juego": "Nivel con karaoke en el camión: esquiva mientras suena la canción."
+      }
+    ]
+  },
+  "hoyos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
   ],
-  "rasgo_comico": "Alcalde del 'único lugar sin Metro': pasa el día pidiendo una estación y llegando en auto al concejo.",
-  "rasgos_publicos": "1) Reclamo por Metro. 2) Chocó con Orrego por aluvión: 'quien tiene facultades ejecutivas es el delegado' (Pauta 13-10-2026). 3) Opiniones sobre contribuciones (CNN)."
- },
- "hoyos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró hoyos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "obras_y_cierres": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "anegamientos": [
-  {
-   "lugar": "Lo Barnechea (focos de lluvia)",
-   "cruce": [],
-   "detalle": "Gobernación/Senapred lo cita entre focos de riesgo con Pudahuel, La Florida y Peñalolén (14-07-2026); aluvión oct-2026.",
-   "fuente": "El Desconcierto, 14-07-2026",
-   "url": "https://eldesconcierto.cl/actualidad/los-puntos-criticos-santiago-lluvias-focos-pudahuel-la-florida-penalolen-y-lo-barnechea-n5460450"
-  }
- ],
- "robos_de_vehiculos": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "trafico": [
-  {
-   "lugar": "no encontrado",
-   "cruce": [],
-   "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
-   "fuente": "-",
-   "url": ""
-  }
- ],
- "lugares": [
-  {
-   "nombre": "Portal La Dehesa",
-   "categoria": "mall",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Av. Las Condes (extremo oriente)",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Parque Metropolitano Cerro Pochoco",
-   "categoria": "parque",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Camino El Alto / La Dehesa",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Farellones / camino a Valle Nevado",
-   "categoria": "icono",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Plaza Lo Barnechea",
-   "categoria": "plaza",
-   "direccion": "",
-   "por_que": "[SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Línea 10 Metro (proyecto)",
-   "categoria": "metro",
-   "direccion": "",
-   "por_que": "Proyecto citado por el alcalde."
-  }
- ],
- "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
- "ideas_mision": [
-  "[IDEA] Llevar un chocolate caliente a Farellones antes del toque de queda de nieve",
-  "[IDEA] Esperar una estación de Metro inexistente con un pan amasado",
-  "[IDEA] Pasar el aluvión en el Camino El Alto"
- ]
+  "obras_y_cierres": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró obras con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "anegamientos": [
+    {
+      "lugar": "Lo Barnechea (focos de lluvia)",
+      "cruce": [],
+      "detalle": "Gobernación/Senapred lo cita entre focos de riesgo con Pudahuel, La Florida y Peñalolén (14-07-2026); aluvión oct-2026.",
+      "fuente": "El Desconcierto, 14-07-2026",
+      "url": "https://eldesconcierto.cl/actualidad/los-puntos-criticos-santiago-lluvias-focos-pudahuel-la-florida-penalolen-y-lo-barnechea-n5460450"
+    }
+  ],
+  "robos_de_vehiculos": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró robos de vehículos con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "trafico": [
+    {
+      "lugar": "no encontrado",
+      "cruce": [],
+      "detalle": "No se encontró congestión con fuente 2025-2026 en esta comuna. ",
+      "fuente": "-",
+      "url": ""
+    }
+  ],
+  "lugares": [
+    {
+      "nombre": "Portal La Dehesa",
+      "categoria": "mall",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Av. Las Condes (extremo oriente)",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Parque Metropolitano Cerro Pochoco",
+      "categoria": "parque",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Camino El Alto / La Dehesa",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Farellones / camino a Valle Nevado",
+      "categoria": "icono",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Plaza Lo Barnechea",
+      "categoria": "plaza",
+      "direccion": "",
+      "por_que": "[SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Línea 10 Metro (proyecto)",
+      "categoria": "metro",
+      "direccion": "",
+      "por_que": "Proyecto citado por el alcalde."
+    }
+  ],
+  "nota_lugares": "[SIN VERIFICAR] nombres de lugares de conocimiento general; coordenadas desde OSM por el coordinador.",
+  "ideas_mision": [
+    "[IDEA] Llevar un chocolate caliente a Farellones antes del toque de queda de nieve",
+    "[IDEA] Esperar una estación de Metro inexistente con un pan amasado",
+    "[IDEA] Pasar el aluvión en el Camino El Alto"
+  ]
 }

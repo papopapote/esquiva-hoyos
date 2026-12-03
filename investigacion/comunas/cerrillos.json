@@ -1,250 +1,252 @@
 {
- "comuna": "Cerrillos",
- "consultado": "2026-12-03",
- "alcalde": {
-  "nombre_real": "Johnny Yáñez Díaz",
-  "partido": "Independiente",
-  "periodo": "2024-2028",
-  "fuente": "https://www.pauta.cl/dato-en-pauta/2024/10/27/resultados-de-las-elecciones-2024-de-alcalde-por-cerrillos.html (Pauta, 27-10-2024; cifras preliminares, sin porcentaje en la página)",
-  "rasgos_publicos": "1) Pide intervención militar contra la delincuencia: 'Carabineros se encuentra sobrepasado' (Meganoticias, 24-04-2025, https://www.meganoticias.cl/nacional/483166-alcalde-de-cerrillos-pide-militares-en-la-comuna-enfrentar-delincuencia-johnny-yanez-brk-24-04-2025.html). 2) Denunció que Cerrillos 'está desprotegido' porque bajó a la mitad el personal de Carabineros (The Clinic, 05-08-2025, https://www.theclinic.cl/2025/08/05/cerrillos-esta-desprotegido-alcalde-johnny-yanez-denuncia-que-le-disminuyeron-a-la-mitad-el-personal-de-carabineros-en-la-comuna/). 3) Defendió mantener Lollapalooza en Cerrillos y 'ganarle el gallito' a Desbordes (The Clinic, 14-02-2025, https://www.theclinic.cl/2025/02/14/las-razones-del-alcalde-de-cerrillos-para-mantener-lollapalooza-en-la-comuna-y-ganarle-el-gallito-a-desbordes-puestos-de-trabajo-e-ingresos-millonarios/); luego dijo 'la mía sigue siendo la seguridad comunal' (The Clinic, 29-07-2025, https://www.theclinic.cl/2025/07/29/alcalde-de-cerrillos-por-termino-de-lollapalooza-en-la-comuna-que-bueno-que-desbordes-cumplio-una-de-sus-prioridades-la-mia-sigue-siendo-la-seguridad-comunal/). 4) Habló del crecimiento de la toma Nuevo Amanecer (Meganoticias, 17-05-2025, https://www.meganoticias.cl/nacional/485624-alcalde-cerrillos-johnny-yanez-relata-problemas-crecimiento-toma-nuevo-amanecer-pedido-apoyo-militares-fds01-17-05-2025.html). 5) Se incendió un vehículo usado por él frente a su casa siendo alcalde electo (El Dínamo, 25-11-2024, https://www.eldinamo.cl/pais/2024/11/25/vehiculo-usado-por-alcalde-electo-de-cerrillos-se-incendia-frente-a-su-domicilio/). Ojo: nota de contexto, no usar como burla.",
-  "anecdotas_divertidas": [
-   {
-    "hecho": "Pidió al gobierno de Kast intervenir la toma Nuevo Amanecer por fiestas clandestinas (más de 300 denuncias de vecinos). Es lo más 'pintoresco' hallado; NO se encontró ninguna anécdota claramente humorística (baile, disfraz, meme) del alcalde en 3 búsquedas extra.",
-    "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/03/16/alcalde-de-cerrillos-pide-a-kast-una-intervencion-en-toma-nuevo-amanecer-por-fiestas-clandestinas.shtml",
-    "fecha": "2026-03-16 (fecha tomada de la URL; página no leída)"
-   },
-   {
-    "hecho": "Defendió quedarse con Lollapalooza y 'ganarle el gallito' al alcalde Desbordes de Santiago; después celebró irónicamente que 'Desbordes cumplió una de sus prioridades'.",
-    "url": "https://www.theclinic.cl/2025/07/29/alcalde-de-cerrillos-por-termino-de-lollapalooza-en-la-comuna-que-bueno-que-desbordes-cumplio-una-de-sus-prioridades-la-mia-sigue-siendo-la-seguridad-comunal/",
-    "fecha": "2025-07-29"
-   }
+  "comuna": "Cerrillos",
+  "consultado": "2026-12-03",
+  "alcalde": {
+    "nombre_real": "Johnny Yáñez Díaz",
+    "partido": "Independiente",
+    "periodo": "2024-2028",
+    "fuente": "https://www.pauta.cl/dato-en-pauta/2024/10/27/resultados-de-las-elecciones-2024-de-alcalde-por-cerrillos.html (Pauta, 27-10-2024; cifras preliminares, sin porcentaje en la página)",
+    "rasgos_publicos": "1) Pide intervención militar contra la delincuencia: 'Carabineros se encuentra sobrepasado' (Meganoticias, 24-04-2025, https://www.meganoticias.cl/nacional/483166-alcalde-de-cerrillos-pide-militares-en-la-comuna-enfrentar-delincuencia-johnny-yanez-brk-24-04-2025.html). 2) Denunció que Cerrillos 'está desprotegido' porque bajó a la mitad el personal de Carabineros (The Clinic, 05-08-2025, https://www.theclinic.cl/2025/08/05/cerrillos-esta-desprotegido-alcalde-johnny-yanez-denuncia-que-le-disminuyeron-a-la-mitad-el-personal-de-carabineros-en-la-comuna/). 3) Defendió mantener Lollapalooza en Cerrillos y 'ganarle el gallito' a Desbordes (The Clinic, 14-02-2025, https://www.theclinic.cl/2025/02/14/las-razones-del-alcalde-de-cerrillos-para-mantener-lollapalooza-en-la-comuna-y-ganarle-el-gallito-a-desbordes-puestos-de-trabajo-e-ingresos-millonarios/); luego dijo 'la mía sigue siendo la seguridad comunal' (The Clinic, 29-07-2025, https://www.theclinic.cl/2025/07/29/alcalde-de-cerrillos-por-termino-de-lollapalooza-en-la-comuna-que-bueno-que-desbordes-cumplio-una-de-sus-prioridades-la-mia-sigue-siendo-la-seguridad-comunal/). 4) Habló del crecimiento de la toma Nuevo Amanecer (Meganoticias, 17-05-2025, https://www.meganoticias.cl/nacional/485624-alcalde-cerrillos-johnny-yanez-relata-problemas-crecimiento-toma-nuevo-amanecer-pedido-apoyo-militares-fds01-17-05-2025.html). 5) Se incendió un vehículo usado por él frente a su casa siendo alcalde electo (El Dínamo, 25-11-2024, https://www.eldinamo.cl/pais/2024/11/25/vehiculo-usado-por-alcalde-electo-de-cerrillos-se-incendia-frente-a-su-domicilio/). Ojo: nota de contexto, no usar como burla.",
+    "anecdotas_divertidas": [
+      {
+        "hecho": "Pidió al gobierno de Kast intervenir la toma Nuevo Amanecer por fiestas clandestinas (más de 300 denuncias de vecinos). Es lo más 'pintoresco' hallado; NO se encontró ninguna anécdota claramente humorística (baile, disfraz, meme) del alcalde en 3 búsquedas extra.",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/03/16/alcalde-de-cerrillos-pide-a-kast-una-intervencion-en-toma-nuevo-amanecer-por-fiestas-clandestinas.shtml",
+        "fecha": "2026-03-16 (fecha tomada de la URL; página no leída)"
+      },
+      {
+        "hecho": "Defendió quedarse con Lollapalooza y 'ganarle el gallito' al alcalde Desbordes de Santiago; después celebró irónicamente que 'Desbordes cumplió una de sus prioridades'.",
+        "url": "https://www.theclinic.cl/2025/07/29/alcalde-de-cerrillos-por-termino-de-lollapalooza-en-la-comuna-que-bueno-que-desbordes-cumplio-una-de-sus-prioridades-la-mia-sigue-siendo-la-seguridad-comunal/",
+        "fecha": "2025-07-29"
+      }
+    ],
+    "rasgo_comico": "[BASADO EN POCO MATERIAL] Alcalde que se pelea 'el gallito' por Lollapalooza y que pide militares hasta para las fiestas clandestinas: en el juego aparece pidiendo refuerzos ('¡Más carabineros... y que alguien baje el volumen de la toma!') cada vez que pasas una zona de hoyos.",
+    "memes": [],
+    "memes_nota": "Sin meme; solo \"alcaldes Tío Emilio\" sin mención suya"
+  },
+  "hoyos": [
+    {
+      "lugar": "Pasaje Vista Linda (calle exacta de cruce: no encontrado)",
+      "cruce": [
+        "Pasaje Vista Linda"
+      ],
+      "detalle": "Socavón de casi 2 m de profundidad; vecinos temían por sus casas. [FUERA DE VENTANA 2025-2026: es de 2021; sirve solo como referencia]. No se encontró ningún hoyo/bache de Cerrillos con calle y cruce fechado 2025-2026.",
+      "fuente": "Meganoticias, 10-06-2021",
+      "url": "https://www.meganoticias.cl/nacional/339837-video-socavon-pasaje-cerrillos-pavimento-10-06-2021.html"
+    },
+    {
+      "lugar": "Pasaje de Cerrillos sin nombre (no encontrado)",
+      "cruce": [],
+      "detalle": "Vecinos conviven con socavones de ~2 m, 9 familias; solo un letrero 'pavimento en mal estado'. Nota 13.cl del 19-07-2021 (fuera de ventana); el artículo no indica pasaje ni cruce.",
+      "fuente": "13 Aquí Somos Todos, 19-07-2021",
+      "url": "https://www.13.cl/programas/aqui-somos-todos/noticias/vecinos-de-cerrillos-en-alerta-ante-peligrosos-socavones"
+    },
+    {
+      "lugar": "Cerrillos: hoyos 2025-2026 con calle y cruce",
+      "cruce": [],
+      "detalle": "no encontrado en las búsquedas (WebSearch). Para el juego se sugiere usar las zonas de obra de 5 de Abril (ver obras_y_cierres) como 'zona de hoyos' ficticia, rotulada como parodia.",
+      "fuente": "búsquedas 03-12-2026",
+      "url": ""
+    }
   ],
-  "rasgo_comico": "[BASADO EN POCO MATERIAL] Alcalde que se pelea 'el gallito' por Lollapalooza y que pide militares hasta para las fiestas clandestinas: en el juego aparece pidiendo refuerzos ('¡Más carabineros... y que alguien baje el volumen de la toma!') cada vez que pasas una zona de hoyos."
- },
- "hoyos": [
-  {
-   "lugar": "Pasaje Vista Linda (calle exacta de cruce: no encontrado)",
-   "cruce": [
-    "Pasaje Vista Linda"
-   ],
-   "detalle": "Socavón de casi 2 m de profundidad; vecinos temían por sus casas. [FUERA DE VENTANA 2025-2026: es de 2021; sirve solo como referencia]. No se encontró ningún hoyo/bache de Cerrillos con calle y cruce fechado 2025-2026.",
-   "fuente": "Meganoticias, 10-06-2021",
-   "url": "https://www.meganoticias.cl/nacional/339837-video-socavon-pasaje-cerrillos-pavimento-10-06-2021.html"
-  },
-  {
-   "lugar": "Pasaje de Cerrillos sin nombre (no encontrado)",
-   "cruce": [],
-   "detalle": "Vecinos conviven con socavones de ~2 m, 9 familias; solo un letrero 'pavimento en mal estado'. Nota 13.cl del 19-07-2021 (fuera de ventana); el artículo no indica pasaje ni cruce.",
-   "fuente": "13 Aquí Somos Todos, 19-07-2021",
-   "url": "https://www.13.cl/programas/aqui-somos-todos/noticias/vecinos-de-cerrillos-en-alerta-ante-peligrosos-socavones"
-  },
-  {
-   "lugar": "Cerrillos: hoyos 2025-2026 con calle y cruce",
-   "cruce": [],
-   "detalle": "no encontrado en las búsquedas (WebSearch). Para el juego se sugiere usar las zonas de obra de 5 de Abril (ver obras_y_cierres) como 'zona de hoyos' ficticia, rotulada como parodia.",
-   "fuente": "búsquedas 03-12-2026",
-   "url": ""
-  }
- ],
- "obras_y_cierres": [
-  {
-   "lugar": "Av. 5 de Abril, cruce bajo nivel Maipú-Cerrillos (junto a ex FISA)",
-   "cruce": [
-    "Av. 5 de Abril",
-    "vías del Tren Alameda-Melipilla"
-   ],
-   "detalle": "Serviu construye desde mediados de 2026 un paso bajo nivel (~$29 mil millones); el 26-10-2026 partieron las demoliciones; 3 recorridos de buses ya desviados; entrega 2º semestre 2028; sin desvíos anunciados aún para autos.",
-   "fuente": "Meganoticias, 27-10-2026",
-   "url": "https://www.meganoticias.cl/nacional/534909-cuando-estar-listo-paso-bajo-nivel-5-de-abril-entre-maipu-y-cerrillos-tren-alameda-melipilla-desvios-de-transito-dcv-27-10-2026.html"
-  },
-  {
-   "lugar": "Extensión Línea 6 de Metro hacia el poniente, túneles en Cerrillos",
-   "cruce": [
-    "Línea 6",
-    "Cerrillos"
-   ],
-   "detalle": "Metro informó en agosto de 2026 el primer encuentro de túneles de la extensión en Cerrillos; puesta en marcha 2028 según Emol. [Solo titular/resumen de búsqueda; página no leída]",
-   "fuente": "Emol, 31-08-2026",
-   "url": "https://www.emol.com/noticias/Nacional/2026/08/31/1210051/extension-linea-6-metro-cerrillos.html"
-  },
-  {
-   "lugar": "Av. Cerrillos, extensión de ciclovía",
-   "cruce": [
-    "Av. Cerrillos"
-   ],
-   "detalle": "Decreto del Diario Oficial aprueba proyecto 'Extensión Ciclovía Av. Cerrillos' (abril 2026). [Solo resumen de búsqueda; PDF no leído; no se verificaron desvíos]",
-   "fuente": "Diario Oficial, 20-04-2026",
-   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/04/20/44429/01/2797935.pdf"
-  }
- ],
- "anegamientos": [
-  {
-   "lugar": "Calle de sector industrial de Cerrillos con accesos a Av. Aeropuerto (nombre exacto no indicado)",
-   "cruce": [
-    "Av. Aeropuerto"
-   ],
-   "detalle": "Tramo de 400-500 m anegado ~6 horas; más de 10 vehículos atrapados, incluida una camioneta municipal y un bus.",
-   "fuente": "Meganoticias, 06-10-2026",
-   "url": "https://www.meganoticias.cl/nacional/533333-intensas-lluvias-inundan-calle-cerrillos-vehiculos-atrapados-rm-06-10-2026.html"
-  },
-  {
-   "lugar": "Av. Salvador Allende y Av. Aeropuerto (colectores)",
-   "cruce": [
-    "Av. Salvador Allende",
-    "Av. Aeropuerto"
-   ],
-   "detalle": "Listado de exposición a lluvias RM cita colapso de colectores de aguas lluvia en Cerrillos. [Solo resumen de búsqueda; página no leída]",
-   "fuente": "Emol, 14-07-2026",
-   "url": "https://www.emol.com/noticias/Nacional/2026/07/14/1205621/gobierno-santiago-exposicion-lluvias-rm.html"
-  },
-  {
-   "lugar": "Cerrillos, calles en general (sin punto exacto)",
-   "cruce": [],
-   "detalle": "Lluvias de junio 2025 dejaron anegamientos y cortes de luz en Cerrillos y Quilicura según SEC. [Solo resumen de búsqueda]",
-   "fuente": "BioBioChile, 12-06-2025",
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2025/06/12/semaforos-apagados-cortes-de-luz-y-metro-con-velocidad-reducida-santiago-ya-sufre-las-lluvias.shtml"
-  }
- ],
- "robos_de_vehiculos": [
-  {
-   "lugar": "Camino a Melipilla a la altura del paso nivel de Américo Vespucio",
-   "cruce": [
-    "Camino a Melipilla",
-    "Américo Vespucio"
-   ],
-   "detalle": "Carabineros frustró una encerrona minutos después de un choque múltiple por hielo; hubo disparos.",
-   "fuente": "Meganoticias, 23-08-2025",
-   "url": "https://www.meganoticias.cl/nacional/496520-carabineros-frustra-encerrona-disparos-accidente-multiple-cerrillos-fds01-23-08-2025.html"
-  },
-  {
-   "lugar": "La Primavera con Morelia",
-   "cruce": [
-    "La Primavera",
-    "Morelia"
-   ],
-   "detalle": "Persecución tras encerrona frustrada iniciada ~05:30 en sector Vespucio; conductor herido de bala; 4 detenidos; auto con encargo por robo y patentes clonadas.",
-   "fuente": "Meganoticias, 02-04-2026",
-   "url": "https://www.meganoticias.cl/nacional/518564-delincuente-en-riesgo-vital-herido-de-bala-encerro-cerrillos-intento-atropello-carabinero-02-04-2026.html"
-  },
-  {
-   "lugar": "Cerrillos (portonazo, calle no indicada)",
-   "cruce": [],
-   "detalle": "Carabineros recuperó un auto robado en un portonazo en Cerrillos y detuvo a dos personas en La Pintana. [Solo resumen de búsqueda]",
-   "fuente": "T13 / Meganoticias, 12-09-2026",
-   "url": "https://www.meganoticias.cl/nacional/531520-persecucion-por-vehiculo-robado-termino-con-dos-detenidos-en-la-pintana-12-09-2026.html"
-  }
- ],
- "trafico": [
-  {
-   "lugar": "Av. 5 de Abril en el límite Maipú-Cerrillos",
-   "cruce": [
-    "Av. 5 de Abril"
-   ],
-   "detalle": "Obras del paso bajo nivel con desvíos de buses; se esperan restricciones también para autos.",
-   "fuente": "Meganoticias, 27-10-2026",
-   "url": "https://www.meganoticias.cl/nacional/534909-cuando-estar-listo-paso-bajo-nivel-5-de-abril-entre-maipu-y-cerrillos-tren-alameda-melipilla-desvios-de-transito-dcv-27-10-2026.html"
-  },
-  {
-   "lugar": "Camino a Melipilla / Américo Vespucio",
-   "cruce": [
-    "Camino a Melipilla",
-    "Américo Vespucio"
-   ],
-   "detalle": "Nodo de accesos y de encerronas (ver robos). No se encontró medición de congestión; punto conocido, [SIN VERIFICAR como congestión].",
-   "fuente": "Meganoticias, 23-08-2025",
-   "url": "https://www.meganoticias.cl/nacional/496520-carabineros-frustra-encerrona-disparos-accidente-multiple-cerrillos-fds01-23-08-2025.html"
-  },
-  {
-   "lugar": "Parque Bicentenario de Cerrillos (ex sede Lollapalooza)",
-   "cruce": [],
-   "detalle": "Lollapalooza dejó de hacerse allí tras 4 ediciones (se confirmó en julio de 2025); antes generaba cortes en Camino a Melipilla.",
-   "fuente": "The Clinic, 28-07-2025",
-   "url": "https://www.theclinic.cl/2025/07/28/la-vuelta-de-lollapalooza-al-parque-ohiggins-cada-vez-mas-cerca-lotus-presento-planos-a-santiago-y-cerrillos-confirma-que-no-recibira-el-evento/"
-  }
- ],
- "lugares": [
-  {
-   "nombre": "Parque Bicentenario de Cerrillos",
-   "categoria": "parque",
-   "direccion": "Ex aeródromo de Cerrillos (dirección exacta no verificada)",
-   "por_que": "Ex aeródromo convertido en parque; sede de Lollapalooza hasta 2024.",
-   "verificacion": "Confirmado como parque/ex aeródromo y sede de Lollapalooza: https://www.theclinic.cl/2025/07/28/la-vuelta-de-lollapalooza-al-parque-ohiggins-cada-vez-mas-cerca-lotus-presento-planos-a-santiago-y-cerrillos-confirma-que-no-recibira-el-evento/"
-  },
-  {
-   "nombre": "Museo Nacional Aeronáutico y del Espacio",
-   "categoria": "icono",
-   "direccion": "Av. Pedro Aguirre Cerda 5000",
-   "por_que": "Museo de la DGAC, en Cerrillos desde 1992.",
-   "verificacion": "Resultado de búsqueda 03-12-2026 (sin URL individual leída) [SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Centro Nacional de Arte Contemporáneo Cerrillos",
-   "categoria": "icono",
-   "direccion": "Antiguo edificio del aeródromo",
-   "por_que": "Inaugurado en 2016 en el antiguo terminal del aeródromo.",
-   "verificacion": "Resultado de búsqueda 03-12-2026 [SIN VERIFICAR]"
-  },
-  {
-   "nombre": "Metro Cerrillos (Línea 6)",
-   "categoria": "metro",
-   "direccion": "Zona Av. Pedro Aguirre Cerda / Av. Los Cerrillos",
-   "por_que": "Terminal sur de L6 hoy; será ampliada hacia el poniente (obras 2026).",
-   "verificacion": "Wikipedia + Emol 31-08-2026: https://www.emol.com/noticias/Nacional/2026/08/31/1210051/extension-linea-6-metro-cerrillos.html"
-  },
-  {
-   "nombre": "Mall Plaza Oeste",
-   "categoria": "mall",
-   "direccion": "Av. Américo Vespucio 1501, Cerrillos",
-   "por_que": "Mayor mall del sector poniente.",
-   "verificacion": "[SIN VERIFICAR] dirección de conocimiento general; aparece en guías como atractivo de la comuna"
-  },
-  {
-   "nombre": "Toma Nuevo Amanecer",
-   "categoria": "icono",
-   "direccion": "Cerrillos (ubicación exacta no encontrada)",
-   "por_que": "Campamento citado por el alcalde como problema de seguridad.",
-   "verificacion": "https://www.meganoticias.cl/nacional/485624-alcalde-cerrillos-johnny-yanez-relata-problemas-crecimiento-toma-nuevo-amanecer-pedido-apoyo-militares-fds01-17-05-2025.html"
-  },
-  {
-   "nombre": "Ciudad Parque Bicentenario (barrios de edificios)",
-   "categoria": "icono",
-   "direccion": "Entorno del Parque Bicentenario",
-   "por_que": "Polo inmobiliario: ~10.000 viviendas en distintas etapas (MINVU, 10-12-2025).",
-   "verificacion": "https://www.minvu.gob.cl/noticia/ciudad-parque-bicentenario-cumple-20-anos-y-alcanza-las-10-mil-viviendas-en-distintas-etapas-de-construccion/ (solo resumen de búsqueda)"
-  },
-  {
-   "nombre": "Paso bajo nivel 5 de Abril (ex FISA)",
-   "categoria": "icono",
-   "direccion": "Av. 5 de Abril, límite Maipú-Cerrillos",
-   "por_que": "Obra emblemática 2026-2028 del Tren Alameda-Melipilla.",
-   "verificacion": "https://www.meganoticias.cl/nacional/534909-cuando-estar-listo-paso-bajo-nivel-5-de-abril-entre-maipu-y-cerrillos-tren-alameda-melipilla-desvios-de-transito-dcv-27-10-2026.html"
-  },
-  {
-   "nombre": "Camino a Melipilla con Américo Vespucio (paso nivel)",
-   "categoria": "icono",
-   "direccion": "Cerrillos",
-   "por_que": "Nodo vial y escenario de encerronas.",
-   "verificacion": "https://www.meganoticias.cl/nacional/496520-carabineros-frustra-encerrona-disparos-accidente-multiple-cerrillos-fds01-23-08-2025.html"
-  },
-  {
-   "nombre": "Avenida Aeropuerto (sector industrial)",
-   "categoria": "icono",
-   "direccion": "Cerrillos",
-   "por_que": "Zona que se inunda con lluvias fuertes.",
-   "verificacion": "https://www.meganoticias.cl/nacional/533333-intensas-lluvias-inundan-calle-cerrillos-vehiculos-atrapados-rm-06-10-2026.html"
-  }
- ],
- "lugares_nota": "Se encontraron 10 lugares, algunos poco 'emblemáticos'. Faltan: feria, comida, hospital, estadio con fuente. Pendiente de otra ronda.",
- "ideas_mision": [
-  "Llevar un completo italiano desde la feria hasta el Parque Bicentenario sin pisar los socavones de pasaje (inspirado en 13.cl 2021).",
-  "Cruzar 5 de Abril con las obras del paso bajo nivel entregando una pizza antes de que la desvíen el bus (obra real, Meganoticias 27-10-2026).",
-  "Llegar al Museo Aeronáutico con una maqueta de avión sin que la encerrona de Camino a Melipilla con Vespucio se la lleve.",
-  "Entregar paraguas en la calle de Av. Aeropuerto anegada: esquivar la camioneta municipal atrapada (Meganoticias 06-10-2026).",
-  "Hacer 'patrullaje' llevando carabineros desde una comisaría hasta la Toma Nuevo Amanecer (parodia sobre la falta de dotación que reclama el alcalde)."
- ],
- "no_encontrado": [
-  "hoyos 2025-2026 con calle y cruce",
-  "robos con base en Fiscalía (solo prensa/Carabineros)",
-  "feria/comida/hospital/estadio como lugares con fuente"
- ]
+  "obras_y_cierres": [
+    {
+      "lugar": "Av. 5 de Abril, cruce bajo nivel Maipú-Cerrillos (junto a ex FISA)",
+      "cruce": [
+        "Av. 5 de Abril",
+        "vías del Tren Alameda-Melipilla"
+      ],
+      "detalle": "Serviu construye desde mediados de 2026 un paso bajo nivel (~$29 mil millones); el 26-10-2026 partieron las demoliciones; 3 recorridos de buses ya desviados; entrega 2º semestre 2028; sin desvíos anunciados aún para autos.",
+      "fuente": "Meganoticias, 27-10-2026",
+      "url": "https://www.meganoticias.cl/nacional/534909-cuando-estar-listo-paso-bajo-nivel-5-de-abril-entre-maipu-y-cerrillos-tren-alameda-melipilla-desvios-de-transito-dcv-27-10-2026.html"
+    },
+    {
+      "lugar": "Extensión Línea 6 de Metro hacia el poniente, túneles en Cerrillos",
+      "cruce": [
+        "Línea 6",
+        "Cerrillos"
+      ],
+      "detalle": "Metro informó en agosto de 2026 el primer encuentro de túneles de la extensión en Cerrillos; puesta en marcha 2028 según Emol. [Solo titular/resumen de búsqueda; página no leída]",
+      "fuente": "Emol, 31-08-2026",
+      "url": "https://www.emol.com/noticias/Nacional/2026/08/31/1210051/extension-linea-6-metro-cerrillos.html"
+    },
+    {
+      "lugar": "Av. Cerrillos, extensión de ciclovía",
+      "cruce": [
+        "Av. Cerrillos"
+      ],
+      "detalle": "Decreto del Diario Oficial aprueba proyecto 'Extensión Ciclovía Av. Cerrillos' (abril 2026). [Solo resumen de búsqueda; PDF no leído; no se verificaron desvíos]",
+      "fuente": "Diario Oficial, 20-04-2026",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/04/20/44429/01/2797935.pdf"
+    }
+  ],
+  "anegamientos": [
+    {
+      "lugar": "Calle de sector industrial de Cerrillos con accesos a Av. Aeropuerto (nombre exacto no indicado)",
+      "cruce": [
+        "Av. Aeropuerto"
+      ],
+      "detalle": "Tramo de 400-500 m anegado ~6 horas; más de 10 vehículos atrapados, incluida una camioneta municipal y un bus.",
+      "fuente": "Meganoticias, 06-10-2026",
+      "url": "https://www.meganoticias.cl/nacional/533333-intensas-lluvias-inundan-calle-cerrillos-vehiculos-atrapados-rm-06-10-2026.html"
+    },
+    {
+      "lugar": "Av. Salvador Allende y Av. Aeropuerto (colectores)",
+      "cruce": [
+        "Av. Salvador Allende",
+        "Av. Aeropuerto"
+      ],
+      "detalle": "Listado de exposición a lluvias RM cita colapso de colectores de aguas lluvia en Cerrillos. [Solo resumen de búsqueda; página no leída]",
+      "fuente": "Emol, 14-07-2026",
+      "url": "https://www.emol.com/noticias/Nacional/2026/07/14/1205621/gobierno-santiago-exposicion-lluvias-rm.html"
+    },
+    {
+      "lugar": "Cerrillos, calles en general (sin punto exacto)",
+      "cruce": [],
+      "detalle": "Lluvias de junio 2025 dejaron anegamientos y cortes de luz en Cerrillos y Quilicura según SEC. [Solo resumen de búsqueda]",
+      "fuente": "BioBioChile, 12-06-2025",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2025/06/12/semaforos-apagados-cortes-de-luz-y-metro-con-velocidad-reducida-santiago-ya-sufre-las-lluvias.shtml"
+    }
+  ],
+  "robos_de_vehiculos": [
+    {
+      "lugar": "Camino a Melipilla a la altura del paso nivel de Américo Vespucio",
+      "cruce": [
+        "Camino a Melipilla",
+        "Américo Vespucio"
+      ],
+      "detalle": "Carabineros frustró una encerrona minutos después de un choque múltiple por hielo; hubo disparos.",
+      "fuente": "Meganoticias, 23-08-2025",
+      "url": "https://www.meganoticias.cl/nacional/496520-carabineros-frustra-encerrona-disparos-accidente-multiple-cerrillos-fds01-23-08-2025.html"
+    },
+    {
+      "lugar": "La Primavera con Morelia",
+      "cruce": [
+        "La Primavera",
+        "Morelia"
+      ],
+      "detalle": "Persecución tras encerrona frustrada iniciada ~05:30 en sector Vespucio; conductor herido de bala; 4 detenidos; auto con encargo por robo y patentes clonadas.",
+      "fuente": "Meganoticias, 02-04-2026",
+      "url": "https://www.meganoticias.cl/nacional/518564-delincuente-en-riesgo-vital-herido-de-bala-encerro-cerrillos-intento-atropello-carabinero-02-04-2026.html"
+    },
+    {
+      "lugar": "Cerrillos (portonazo, calle no indicada)",
+      "cruce": [],
+      "detalle": "Carabineros recuperó un auto robado en un portonazo en Cerrillos y detuvo a dos personas en La Pintana. [Solo resumen de búsqueda]",
+      "fuente": "T13 / Meganoticias, 12-09-2026",
+      "url": "https://www.meganoticias.cl/nacional/531520-persecucion-por-vehiculo-robado-termino-con-dos-detenidos-en-la-pintana-12-09-2026.html"
+    }
+  ],
+  "trafico": [
+    {
+      "lugar": "Av. 5 de Abril en el límite Maipú-Cerrillos",
+      "cruce": [
+        "Av. 5 de Abril"
+      ],
+      "detalle": "Obras del paso bajo nivel con desvíos de buses; se esperan restricciones también para autos.",
+      "fuente": "Meganoticias, 27-10-2026",
+      "url": "https://www.meganoticias.cl/nacional/534909-cuando-estar-listo-paso-bajo-nivel-5-de-abril-entre-maipu-y-cerrillos-tren-alameda-melipilla-desvios-de-transito-dcv-27-10-2026.html"
+    },
+    {
+      "lugar": "Camino a Melipilla / Américo Vespucio",
+      "cruce": [
+        "Camino a Melipilla",
+        "Américo Vespucio"
+      ],
+      "detalle": "Nodo de accesos y de encerronas (ver robos). No se encontró medición de congestión; punto conocido, [SIN VERIFICAR como congestión].",
+      "fuente": "Meganoticias, 23-08-2025",
+      "url": "https://www.meganoticias.cl/nacional/496520-carabineros-frustra-encerrona-disparos-accidente-multiple-cerrillos-fds01-23-08-2025.html"
+    },
+    {
+      "lugar": "Parque Bicentenario de Cerrillos (ex sede Lollapalooza)",
+      "cruce": [],
+      "detalle": "Lollapalooza dejó de hacerse allí tras 4 ediciones (se confirmó en julio de 2025); antes generaba cortes en Camino a Melipilla.",
+      "fuente": "The Clinic, 28-07-2025",
+      "url": "https://www.theclinic.cl/2025/07/28/la-vuelta-de-lollapalooza-al-parque-ohiggins-cada-vez-mas-cerca-lotus-presento-planos-a-santiago-y-cerrillos-confirma-que-no-recibira-el-evento/"
+    }
+  ],
+  "lugares": [
+    {
+      "nombre": "Parque Bicentenario de Cerrillos",
+      "categoria": "parque",
+      "direccion": "Ex aeródromo de Cerrillos (dirección exacta no verificada)",
+      "por_que": "Ex aeródromo convertido en parque; sede de Lollapalooza hasta 2024.",
+      "verificacion": "Confirmado como parque/ex aeródromo y sede de Lollapalooza: https://www.theclinic.cl/2025/07/28/la-vuelta-de-lollapalooza-al-parque-ohiggins-cada-vez-mas-cerca-lotus-presento-planos-a-santiago-y-cerrillos-confirma-que-no-recibira-el-evento/"
+    },
+    {
+      "nombre": "Museo Nacional Aeronáutico y del Espacio",
+      "categoria": "icono",
+      "direccion": "Av. Pedro Aguirre Cerda 5000",
+      "por_que": "Museo de la DGAC, en Cerrillos desde 1992.",
+      "verificacion": "Resultado de búsqueda 03-12-2026 (sin URL individual leída) [SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Centro Nacional de Arte Contemporáneo Cerrillos",
+      "categoria": "icono",
+      "direccion": "Antiguo edificio del aeródromo",
+      "por_que": "Inaugurado en 2016 en el antiguo terminal del aeródromo.",
+      "verificacion": "Resultado de búsqueda 03-12-2026 [SIN VERIFICAR]"
+    },
+    {
+      "nombre": "Metro Cerrillos (Línea 6)",
+      "categoria": "metro",
+      "direccion": "Zona Av. Pedro Aguirre Cerda / Av. Los Cerrillos",
+      "por_que": "Terminal sur de L6 hoy; será ampliada hacia el poniente (obras 2026).",
+      "verificacion": "Wikipedia + Emol 31-08-2026: https://www.emol.com/noticias/Nacional/2026/08/31/1210051/extension-linea-6-metro-cerrillos.html"
+    },
+    {
+      "nombre": "Mall Plaza Oeste",
+      "categoria": "mall",
+      "direccion": "Av. Américo Vespucio 1501, Cerrillos",
+      "por_que": "Mayor mall del sector poniente.",
+      "verificacion": "[SIN VERIFICAR] dirección de conocimiento general; aparece en guías como atractivo de la comuna"
+    },
+    {
+      "nombre": "Toma Nuevo Amanecer",
+      "categoria": "icono",
+      "direccion": "Cerrillos (ubicación exacta no encontrada)",
+      "por_que": "Campamento citado por el alcalde como problema de seguridad.",
+      "verificacion": "https://www.meganoticias.cl/nacional/485624-alcalde-cerrillos-johnny-yanez-relata-problemas-crecimiento-toma-nuevo-amanecer-pedido-apoyo-militares-fds01-17-05-2025.html"
+    },
+    {
+      "nombre": "Ciudad Parque Bicentenario (barrios de edificios)",
+      "categoria": "icono",
+      "direccion": "Entorno del Parque Bicentenario",
+      "por_que": "Polo inmobiliario: ~10.000 viviendas en distintas etapas (MINVU, 10-12-2025).",
+      "verificacion": "https://www.minvu.gob.cl/noticia/ciudad-parque-bicentenario-cumple-20-anos-y-alcanza-las-10-mil-viviendas-en-distintas-etapas-de-construccion/ (solo resumen de búsqueda)"
+    },
+    {
+      "nombre": "Paso bajo nivel 5 de Abril (ex FISA)",
+      "categoria": "icono",
+      "direccion": "Av. 5 de Abril, límite Maipú-Cerrillos",
+      "por_que": "Obra emblemática 2026-2028 del Tren Alameda-Melipilla.",
+      "verificacion": "https://www.meganoticias.cl/nacional/534909-cuando-estar-listo-paso-bajo-nivel-5-de-abril-entre-maipu-y-cerrillos-tren-alameda-melipilla-desvios-de-transito-dcv-27-10-2026.html"
+    },
+    {
+      "nombre": "Camino a Melipilla con Américo Vespucio (paso nivel)",
+      "categoria": "icono",
+      "direccion": "Cerrillos",
+      "por_que": "Nodo vial y escenario de encerronas.",
+      "verificacion": "https://www.meganoticias.cl/nacional/496520-carabineros-frustra-encerrona-disparos-accidente-multiple-cerrillos-fds01-23-08-2025.html"
+    },
+    {
+      "nombre": "Avenida Aeropuerto (sector industrial)",
+      "categoria": "icono",
+      "direccion": "Cerrillos",
+      "por_que": "Zona que se inunda con lluvias fuertes.",
+      "verificacion": "https://www.meganoticias.cl/nacional/533333-intensas-lluvias-inundan-calle-cerrillos-vehiculos-atrapados-rm-06-10-2026.html"
+    }
+  ],
+  "lugares_nota": "Se encontraron 10 lugares, algunos poco 'emblemáticos'. Faltan: feria, comida, hospital, estadio con fuente. Pendiente de otra ronda.",
+  "ideas_mision": [
+    "Llevar un completo italiano desde la feria hasta el Parque Bicentenario sin pisar los socavones de pasaje (inspirado en 13.cl 2021).",
+    "Cruzar 5 de Abril con las obras del paso bajo nivel entregando una pizza antes de que la desvíen el bus (obra real, Meganoticias 27-10-2026).",
+    "Llegar al Museo Aeronáutico con una maqueta de avión sin que la encerrona de Camino a Melipilla con Vespucio se la lleve.",
+    "Entregar paraguas en la calle de Av. Aeropuerto anegada: esquivar la camioneta municipal atrapada (Meganoticias 06-10-2026).",
+    "Hacer 'patrullaje' llevando carabineros desde una comisaría hasta la Toma Nuevo Amanecer (parodia sobre la falta de dotación que reclama el alcalde)."
+  ],
+  "no_encontrado": [
+    "hoyos 2025-2026 con calle y cruce",
+    "robos con base en Fiscalía (solo prensa/Carabineros)",
+    "feria/comida/hospital/estadio como lugares con fuente"
+  ]
 }

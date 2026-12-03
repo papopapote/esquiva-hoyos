@@ -1,306 +1,314 @@
 {
- "comuna": "Estación Central",
- "consultado": "2026-12-03",
- "alcalde": {
-  "nombre_real": "Felipe Muñoz Vallejos",
-  "partido": "Independiente (cercano a Frente Amplio)",
-  "periodo": "2024-2028",
-  "fuente": "https://www.pauta.cl/dato-en-pauta/2024/10/27/resultados-de-las-elecciones-2024-de-alcalde-por-estacion-central.html (Pauta, 27-10-2024) y https://en.wikipedia.org/wiki/Estaci%C3%B3n_Central (Wikipedia, Ind/FA, consultado 03-12-2026)",
-  "rasgos_publicos": "1) Combate al comercio ambulante en Meiggs: 'Es un trabajo sistemático de varios meses' (Radio UChile, 04-08-2025, https://radio.uchile.cl/2025/08/04/alcalde-munoz-defiende-estrategia-contra-comercio-ilegal-es-un-trabajo-sistematico-de-varios-meses/). 2) Pidió militarizar terminales de buses (Emol, 23-01-2024, https://www.emol.com/noticias/Nacional/2024/01/23/1119470/alcalde-pide-militarizar-terminales.html). 3) Cruzada contra los 'guetos verticales' y las inmobiliarias: 'Vamos a poner orden sobre lo que las inmobiliarias pueden hacer' (DF, https://www.df.cl/empresas/construccion/alcalde-electo-de-estacion-central-vamos-a-poner-orden-sobre-lo-que; The Clinic, 30-04-2026, https://www.theclinic.cl/2026/04/30/lo-que-esta-en-juego-aqui-es-la-calidad-de-vida-de-miles-de-vecinos-alcalde-de-estacion-central-se-pronuncia-ante-construccion-de-guetos-verticales/). 4) 'Es una pelea que vamos a ganar, no vamos a entregar el espacio' tras destrozos de ambulantes (Pauta, 02-02-2024, https://www.pauta.cl/actualidad/2024/02/02/es-una-pelea-que-vamos-a-ganar-no-vamos-a-entregar-el-espacio-alcalde-munoz-tras-destrozos-de-vendedores-ambulantes.html). 5) Instaló piedras en veredas para evitar ambulantes (T13, 14-02-2025, https://www.t13.cl/noticia/nacional/instalan-piedras-vereda-para-evitar-ambulantes-estacion-central-14-2-2025) y pintó un mural de 1.000 m2 en el pavimento de la Alameda (The Clinic, 26-11-2026, https://theclinic.cl/2026/11/26/como-en-el-extinto-paseo-bandera-estacion-central-realiza-intervencion-con-un-mural-de-mil-metros-cuadrados-en-el-pavimento-de-la-alameda). Resumen de búsquedas, no todas las páginas leídas.",
-  "anecdotas_divertidas": [
-   {
-    "hecho": "Inauguró la primera peluquería canina municipal del país en Estación Central.",
-    "url": "https://www.radioagricultura.cl/noticias/nacional/estacion-central-inauguro-primera-peluqueria-canina-municipal_20260711/",
-    "fecha": "2026-07-11 (de la URL; página no leída)"
-   },
-   {
-    "hecho": "Tras ganar en 2021, cortó las cadenas de la municipalidad su primer día y dejó el edificio cerrado con candado.",
-    "url": "https://www.eldinamo.cl/politica/2021/06/28/nuevo-alcalde-de-estacion-central-corto-cadenas-en-primer-dia-dejaron-cerrado-con-candado/",
-    "fecha": "2021-06-28 (de la URL; página no leída)"
-   },
-   {
-    "hecho": "En plena entrevista en el matinal de Mega pidió que cambiaran el generador de caracteres (GC): 'No me representa en absoluto'.",
-    "url": "https://www.elciudadano.com/?p=1021571",
-    "fecha": "sin verificar (página dio 403)"
-   },
-   {
-    "hecho": "Aclaró que en una fiscalización de anticuchos 'no había carne de perro, había de animales más típicos' (polémica del chip de perro, 2022).",
-    "url": "https://www.meganoticias.cl/nacional/373275-nina-traga-chip-perro-anticucho-canino-estacion-central-alcalde-08-04-2022.html",
-    "fecha": "2022-04-08 (de la URL)"
-   }
+  "comuna": "Estación Central",
+  "consultado": "2026-12-03",
+  "alcalde": {
+    "nombre_real": "Felipe Muñoz Vallejos",
+    "partido": "Independiente (cercano a Frente Amplio)",
+    "periodo": "2024-2028",
+    "fuente": "https://www.pauta.cl/dato-en-pauta/2024/10/27/resultados-de-las-elecciones-2024-de-alcalde-por-estacion-central.html (Pauta, 27-10-2024) y https://en.wikipedia.org/wiki/Estaci%C3%B3n_Central (Wikipedia, Ind/FA, consultado 03-12-2026)",
+    "rasgos_publicos": "1) Combate al comercio ambulante en Meiggs: 'Es un trabajo sistemático de varios meses' (Radio UChile, 04-08-2025, https://radio.uchile.cl/2025/08/04/alcalde-munoz-defiende-estrategia-contra-comercio-ilegal-es-un-trabajo-sistematico-de-varios-meses/). 2) Pidió militarizar terminales de buses (Emol, 23-01-2024, https://www.emol.com/noticias/Nacional/2024/01/23/1119470/alcalde-pide-militarizar-terminales.html). 3) Cruzada contra los 'guetos verticales' y las inmobiliarias: 'Vamos a poner orden sobre lo que las inmobiliarias pueden hacer' (DF, https://www.df.cl/empresas/construccion/alcalde-electo-de-estacion-central-vamos-a-poner-orden-sobre-lo-que; The Clinic, 30-04-2026, https://www.theclinic.cl/2026/04/30/lo-que-esta-en-juego-aqui-es-la-calidad-de-vida-de-miles-de-vecinos-alcalde-de-estacion-central-se-pronuncia-ante-construccion-de-guetos-verticales/). 4) 'Es una pelea que vamos a ganar, no vamos a entregar el espacio' tras destrozos de ambulantes (Pauta, 02-02-2024, https://www.pauta.cl/actualidad/2024/02/02/es-una-pelea-que-vamos-a-ganar-no-vamos-a-entregar-el-espacio-alcalde-munoz-tras-destrozos-de-vendedores-ambulantes.html). 5) Instaló piedras en veredas para evitar ambulantes (T13, 14-02-2025, https://www.t13.cl/noticia/nacional/instalan-piedras-vereda-para-evitar-ambulantes-estacion-central-14-2-2025) y pintó un mural de 1.000 m2 en el pavimento de la Alameda (The Clinic, 26-11-2026, https://theclinic.cl/2026/11/26/como-en-el-extinto-paseo-bandera-estacion-central-realiza-intervencion-con-un-mural-de-mil-metros-cuadrados-en-el-pavimento-de-la-alameda). Resumen de búsquedas, no todas las páginas leídas.",
+    "anecdotas_divertidas": [
+      {
+        "hecho": "Inauguró la primera peluquería canina municipal del país en Estación Central.",
+        "url": "https://www.radioagricultura.cl/noticias/nacional/estacion-central-inauguro-primera-peluqueria-canina-municipal_20260711/",
+        "fecha": "2026-07-11 (de la URL; página no leída)"
+      },
+      {
+        "hecho": "Tras ganar en 2021, cortó las cadenas de la municipalidad su primer día y dejó el edificio cerrado con candado.",
+        "url": "https://www.eldinamo.cl/politica/2021/06/28/nuevo-alcalde-de-estacion-central-corto-cadenas-en-primer-dia-dejaron-cerrado-con-candado/",
+        "fecha": "2021-06-28 (de la URL; página no leída)"
+      },
+      {
+        "hecho": "En plena entrevista en el matinal de Mega pidió que cambiaran el generador de caracteres (GC): 'No me representa en absoluto'.",
+        "url": "https://www.elciudadano.com/?p=1021571",
+        "fecha": "sin verificar (página dio 403)"
+      },
+      {
+        "hecho": "Aclaró que en una fiscalización de anticuchos 'no había carne de perro, había de animales más típicos' (polémica del chip de perro, 2022).",
+        "url": "https://www.meganoticias.cl/nacional/373275-nina-traga-chip-perro-anticucho-canino-estacion-central-alcalde-08-04-2022.html",
+        "fecha": "2022-04-08 (de la URL)"
+      }
+    ],
+    "rasgo_comico": "Alcalde amante de las mascotas y de las cadenas cortadas: en el juego llega con su peluquería canina móvil y un cortacadenas, y corrige los carteles de pantalla ('ese GC no me representa') cada vez que aparece un cartel.",
+    "memes": [
+      {
+        "meme": "Pidió en vivo al matinal de Mega que cambiaran el GC: \"No me representa en absoluto\"",
+        "url": "https://www.elciudadano.com/?p=1021571",
+        "fecha": "sin fecha verificada",
+        "idea_juego": "Corrige letreros: un GC mal escrito bloquea la pantalla."
+      }
+    ]
+  },
+  "hoyos": [
+    {
+      "lugar": "Calle Federico Reich entre Av. 5 de Abril y Obispo Javier Vásquez",
+      "cruce": [
+        "Federico Reich",
+        "Av. 5 de Abril",
+        "Obispo Javier Vásquez"
+      ],
+      "detalle": "Acceso al Terminal Sur: 2 cuadras con baches profundos y pavimento fragmentado, 'nivel de deterioro extremo'; los conductores van 'a uno por hora'; 'se mueve como una marejada'.",
+      "fuente": "Meganoticias, 10-06-2025",
+      "url": "https://www.meganoticias.cl/nacional/488259-estacion-central-baches-terminal-sur-marejada-buses-vdsia-10-06-2025.html"
+    },
+    {
+      "lugar": "Eje Alameda entre Exposición y Av. Las Rejas",
+      "cruce": [
+        "Alameda",
+        "Exposición",
+        "Las Rejas"
+      ],
+      "detalle": "Repavimentación de calles y veredas ($1.700 millones, 120 días) por mal estado; el gobernador dijo que están 'en mal estado'. Sin descripción de hoyos concretos.",
+      "fuente": "Radio Agricultura, 17-03-2025",
+      "url": "https://www.radioagricultura.cl/noticias/nacional/autoridades-inician-obras-de-repavimentacion-de-calles-y-veredas-de-estacion-central_20250317/"
+    },
+    {
+      "lugar": "Reclamos ciudadanos por hoyos y pavimento (calle no leída)",
+      "cruce": [],
+      "detalle": "Reclamos.cl: 'hoyos en las calles' (oct 2024) y 'pavimento en pésimo estado' (jul 2025). Las páginas dieron 403, no se leyeron; solo títulos de búsqueda [SIN VERIFICAR calle].",
+      "fuente": "reclamos.cl, 2024-10 y 2025-07",
+      "url": "https://www.reclamos.cl/municipalidad-de-estaci-n-cental/reclamo/2025/jul/municipalidad-de-estaci-n-central-pavimento-en-pesimo-esta"
+    }
   ],
-  "rasgo_comico": "Alcalde amante de las mascotas y de las cadenas cortadas: en el juego llega con su peluquería canina móvil y un cortacadenas, y corrige los carteles de pantalla ('ese GC no me representa') cada vez que aparece un cartel."
- },
- "hoyos": [
-  {
-   "lugar": "Calle Federico Reich entre Av. 5 de Abril y Obispo Javier Vásquez",
-   "cruce": [
-    "Federico Reich",
-    "Av. 5 de Abril",
-    "Obispo Javier Vásquez"
-   ],
-   "detalle": "Acceso al Terminal Sur: 2 cuadras con baches profundos y pavimento fragmentado, 'nivel de deterioro extremo'; los conductores van 'a uno por hora'; 'se mueve como una marejada'.",
-   "fuente": "Meganoticias, 10-06-2025",
-   "url": "https://www.meganoticias.cl/nacional/488259-estacion-central-baches-terminal-sur-marejada-buses-vdsia-10-06-2025.html"
-  },
-  {
-   "lugar": "Eje Alameda entre Exposición y Av. Las Rejas",
-   "cruce": [
-    "Alameda",
-    "Exposición",
-    "Las Rejas"
-   ],
-   "detalle": "Repavimentación de calles y veredas ($1.700 millones, 120 días) por mal estado; el gobernador dijo que están 'en mal estado'. Sin descripción de hoyos concretos.",
-   "fuente": "Radio Agricultura, 17-03-2025",
-   "url": "https://www.radioagricultura.cl/noticias/nacional/autoridades-inician-obras-de-repavimentacion-de-calles-y-veredas-de-estacion-central_20250317/"
-  },
-  {
-   "lugar": "Reclamos ciudadanos por hoyos y pavimento (calle no leída)",
-   "cruce": [],
-   "detalle": "Reclamos.cl: 'hoyos en las calles' (oct 2024) y 'pavimento en pésimo estado' (jul 2025). Las páginas dieron 403, no se leyeron; solo títulos de búsqueda [SIN VERIFICAR calle].",
-   "fuente": "reclamos.cl, 2024-10 y 2025-07",
-   "url": "https://www.reclamos.cl/municipalidad-de-estaci-n-cental/reclamo/2025/jul/municipalidad-de-estaci-n-central-pavimento-en-pesimo-esta"
-  }
- ],
- "obras_y_cierres": [
-  {
-   "lugar": "Nueva Alameda: bandejón central Vicuña Mackenna a Las Achiras (Estación Central)",
-   "cruce": [
-    "Alameda",
-    "Matucana",
-    "Las Achiras"
-   ],
-   "detalle": "Obras Serviu en 3 etapas: Vicuña Mackenna-Manuel Rodríguez, Manuel Rodríguez-Matucana, Matucana-Las Achiras; más de $19 mil millones. [Resumen de búsqueda; página dio 403]",
-   "fuente": "The Clinic, 17-06-2026",
-   "url": "https://www.theclinic.cl/2026/06/17/la-nueva-cara-del-bandejon-central-de-la-alameda-tendra-mas-areas-verdes-iluminacion-y-accesibilidad-universal/"
-  },
-  {
-   "lugar": "Ciclovía Alameda entre Exposición y Matucana",
-   "cruce": [
-    "Alameda",
-    "Exposición",
-    "Matucana"
-   ],
-   "detalle": "Serviu instaló un cartel publicitario en plena ciclovía; se retiró tras polémica (GORE). La única ruta alternativa por el bandejón quedó interrumpida.",
-   "fuente": "The Clinic, 19-08-2026",
-   "url": "https://www.theclinic.cl/2026/08/19/retiran-insolita-instalacion-de-cartel-publicitario-en-plena-ciclovia-alameda-gore-metropolitano-culpa-al-serviu-y-califica-la-situacion-como-impresentable/"
-  },
-  {
-   "lugar": "Ciclovía Alameda Estación Central-Maipú (3,8 km)",
-   "cruce": [
-    "Alameda"
-   ],
-   "detalle": "Financiamiento del último tramo; obras comenzarían el primer semestre de 2027. [Resumen de búsqueda]",
-   "fuente": "Emol, 23-11-2026",
-   "url": "https://emol.com/noticias/Nacional/2026/11/23/1217929/ciclovia-alameda-gobierno-santiago-inversion.html"
-  },
-  {
-   "lugar": "Alameda con Obispo Umaña (colisión, restricción de pistas)",
-   "cruce": [
-    "Alameda",
-    "Obispo Umaña"
-   ],
-   "detalle": "Colisión de bus RED con van con restricción de pistas (hecho puntual, no obra).",
-   "fuente": "Meganoticias, 01-06-2026",
-   "url": "https://www.meganoticias.cl/nacional/523464-bus-sistema-red-colisiono-van-alameda-estacion-central-01-06-2026.html"
-  }
- ],
- "anegamientos": [
-  {
-   "lugar": "Calle Arica entre San Alberto Hurtado y Nicasio Retamales",
-   "cruce": [
-    "Arica",
-    "San Alberto Hurtado",
-    "Nicasio Retamales"
-   ],
-   "detalle": "Anegada en el listado de vías afectadas por lluvias de Transporte Informa.",
-   "fuente": "Meganoticias, 20-10-2026",
-   "url": "https://www.meganoticias.cl/nacional/534399-transporte-informa-reporte-vias-anegadas-lluvias-santiago-region-metropolitana-dcv-20-10-2026.html"
-  },
-  {
-   "lugar": "Paso bajo nivel Exposición / Blanco Encalada",
-   "cruce": [
-    "Exposición",
-    "Blanco Encalada"
-   ],
-   "detalle": "Reportado anegado por Transporte Informa (#EstaciónCentral), octubre 2026. [Solo resumen de búsqueda; fecha exacta no confirmada]",
-   "fuente": "Transporte Informa vía resumen de búsqueda, oct-2026",
-   "url": "https://www.radioagricultura.cl/noticias/nacional/lluvias-dejan-varios-pasos-bajo-nivel-anegados-en-la-rm-revisa-los-puntos-afectados_20261013/"
-  },
-  {
-   "lugar": "Lira bajo Alameda (límite Santiago-Estación Central)",
-   "cruce": [
-    "Lira",
-    "Alameda"
-   ],
-   "detalle": "Paso bajo nivel anegado/cerrado en lluvia del 13-10-2026 (el artículo lo ubica en Santiago).",
-   "fuente": "Radio Agricultura, 13-10-2026",
-   "url": "https://www.radioagricultura.cl/noticias/nacional/lluvias-dejan-varios-pasos-bajo-nivel-anegados-en-la-rm-revisa-los-puntos-afectados_20261013/"
-  },
-  {
-   "lugar": "Apóstol Santiago con Ecuador y Alameda con Matucana",
-   "cruce": [
-    "Apóstol Santiago",
-    "Ecuador",
-    "Alameda",
-    "Matucana"
-   ],
-   "detalle": "Entre los puntos con mayor acumulación de agua en lluvia de junio 2025. [Resumen de búsqueda; artículo exacto no confirmado]",
-   "fuente": "The Clinic / Meganoticias, jun-2025",
-   "url": "https://www.theclinic.cl/2025/06/12/metro-en-velocidad-reducida-cruces-con-acumulacion-de-agua-desvios-de-buses-y-semaforos-apagados-los-efectos-de-la-lluvia-en-santiago/amp/"
-  }
- ],
- "robos_de_vehiculos": [
-  {
-   "lugar": "Estación Central, sector no indicado (robo de ruedas)",
-   "cruce": [],
-   "detalle": "Vecinos hallaron sus autos sin ruedas; denuncian que ocurre con más frecuencia. No es robo del vehículo completo.",
-   "fuente": "Chilevisión, 10-01-2026",
-   "url": "https://www.chilevision.cl/noticias/nacional/salieron-a-trabajar-y-sus-autos-no-tenian-ruedas-alertan-regreso-de"
-  },
-  {
-   "lugar": "Estación Central: falsos carabineros que fiscalizan",
-   "cruce": [],
-   "detalle": "Delincuentes vestidos de carabineros robaron un auto tras 'fiscalizarlo' (caso de 2023, fuera de ventana; referencia).",
-   "fuente": "El Dínamo, 20-06-2023",
-   "url": "https://www.eldinamo.cl/pais/2023/06/20/delincuentes-vestidos-de-carabineros-robaron-un-auto-tras-fiscalizarlo-en-estacion-central/"
-  },
-  {
-   "lugar": "Encerronas/portonazos 2025-2026 en Estación Central con calle",
-   "cruce": [],
-   "detalle": "no encontrado: las búsquedas mostraron casos de otras comunas, ninguno con calle en Estación Central.",
-   "fuente": "búsquedas 03-12-2026",
-   "url": ""
-  }
- ],
- "trafico": [
-  {
-   "lugar": "Alameda frente al Barrio Meiggs (vía de buses)",
-   "cruce": [
-    "Alameda",
-    "Meiggs"
-   ],
-   "detalle": "Comercio ambulante tomó la vía de buses y provocó colapso del tránsito en la Alameda.",
-   "fuente": "The Clinic, 02-05-2025",
-   "url": "https://www.theclinic.cl/2025/05/02/comercio-ambulante-descontrolado-se-toma-la-via-de-buses-en-el-barrio-meiggs-y-provoca-un-colapso-en-el-transito-de-la-alameda/"
-  },
-  {
-   "lugar": "Accesos a terminales de buses (Terminal Sur, Alameda)",
-   "cruce": [
-    "Alameda",
-    "Federico Reich"
-   ],
-   "detalle": "Transporte Informa reportó alta congestión hacia los terminales en julio de 2026 [texto truncado en el resumen; sin URL individual]; el acceso por Federico Reich está en mal estado.",
-   "fuente": "Resumen de búsqueda, jul-2026 / Meganoticias 10-06-2025",
-   "url": "https://www.meganoticias.cl/nacional/488259-estacion-central-baches-terminal-sur-marejada-buses-vdsia-10-06-2025.html"
-  },
-  {
-   "lugar": "Alameda con Obispo Umaña",
-   "cruce": [
-    "Alameda",
-    "Obispo Umaña"
-   ],
-   "detalle": "Restricción de pistas por colisión de bus RED con van (puntual).",
-   "fuente": "Meganoticias, 01-06-2026",
-   "url": "https://www.meganoticias.cl/nacional/523464-bus-sistema-red-colisiono-van-alameda-estacion-central-01-06-2026.html"
-  }
- ],
- "lugares": [
-  {
-   "nombre": "Metro Estación Central (Línea 1)",
-   "categoria": "metro",
-   "direccion": "Av. Libertador Bernardo O'Higgins (Alameda)",
-   "por_que": "Conexión con trenes EFE y terminales.",
-   "verificacion": "Wikipedia: https://wikipedia.com/wiki/Estaci%C3%B3n_Central_metro_station"
-  },
-  {
-   "nombre": "Metro Universidad de Santiago (L1)",
-   "categoria": "metro",
-   "direccion": "Alameda",
-   "por_que": "Estación L1 en la comuna.",
-   "verificacion": "Lista de estaciones de un espejo de baja calidad: https://es.hispanopedia.com/wiki/Estaci%C3%B3n_Central [SIN VERIFICAR con Metro]"
-  },
-  {
-   "nombre": "Metro San Alberto Hurtado (L1)",
-   "categoria": "metro",
-   "direccion": "Alameda con San Alberto Hurtado",
-   "por_que": "Estación L1 en la comuna.",
-   "verificacion": "[SIN VERIFICAR con Metro]; ver hispanopedia"
-  },
-  {
-   "nombre": "Metro Ecuador (L1)",
-   "categoria": "metro",
-   "direccion": "Alameda con Ecuador",
-   "por_que": "Estación L1 en la comuna.",
-   "verificacion": "[SIN VERIFICAR con Metro]; ver hispanopedia"
-  },
-  {
-   "nombre": "Metro Las Rejas (L1)",
-   "categoria": "metro",
-   "direccion": "Alameda con Las Rejas",
-   "por_que": "Estación L1 en la comuna.",
-   "verificacion": "[SIN VERIFICAR con Metro]; ver hispanopedia"
-  },
-  {
-   "nombre": "Estación Central (EFE)",
-   "categoria": "icono",
-   "direccion": "Alameda 3322 aprox. [SIN VERIFICAR número]",
-   "por_que": "Estación ferroviaria de 1857 que da nombre a la comuna.",
-   "verificacion": "Memoria Chilena: https://www.memoriachilena.gob.cl/602/w3-article-31425.html"
-  },
-  {
-   "nombre": "Terminal Sur de buses",
-   "categoria": "icono",
-   "direccion": "Federico Reich (acceso)",
-   "por_que": "Mayor terminal de buses interurbanos; acceso con baches.",
-   "verificacion": "https://www.meganoticias.cl/nacional/488259-estacion-central-baches-terminal-sur-marejada-buses-vdsia-10-06-2025.html"
-  },
-  {
-   "nombre": "Terminal Alameda de buses",
-   "categoria": "icono",
-   "direccion": "Av. Libertador Bernardo O'Higgins",
-   "por_que": "Terminal interurbano sobre la Alameda.",
-   "verificacion": "pasajebus.com (resumen de búsqueda)"
-  },
-  {
-   "nombre": "Barrio Meiggs",
-   "categoria": "feria",
-   "direccion": "Calle Meiggs y alrededores",
-   "por_que": "Comercio mayorista y ambulante; foco de la lucha del alcalde.",
-   "verificacion": "https://www.memoriachilena.gob.cl/602/w3-article-31425.html"
-  },
-  {
-   "nombre": "Planetario USACH",
-   "categoria": "icono",
-   "direccion": "Alameda 3349 [SIN VERIFICAR número]",
-   "por_que": "Planetario con 40 años, 'oasis de paz' en el barrio.",
-   "verificacion": "https://www.theclinic.cl/2025/06/10/la-resistencia-del-planetario-usach-en-estacion-central-a-40-anos-de-su-inauguracion-somos-un-oasis-de-paz-y-seguridad-dentro-del-barrio/"
-  },
-  {
-   "nombre": "Mural de 1.000 m2 sobre el pavimento de la Alameda",
-   "categoria": "icono",
-   "direccion": "Eje norte de la Alameda, Estación Central",
-   "por_que": "Intervención municipal inspirada en el ex Paseo Bandera.",
-   "verificacion": "https://theclinic.cl/2026/11/26/como-en-el-extinto-paseo-bandera-estacion-central-realiza-intervencion-con-un-mural-de-mil-metros-cuadrados-en-el-pavimento-de-la-alameda"
-  },
-  {
-   "nombre": "Guetos verticales (edificios de gran altura)",
-   "categoria": "icono",
-   "direccion": "Sector Estación Central",
-   "por_que": "Tema emblemático de la gestión del alcalde.",
-   "verificacion": "https://www.theclinic.cl/2026/04/30/lo-que-esta-en-juego-aqui-es-la-calidad-de-vida-de-miles-de-vecinos-alcalde-de-estacion-central-se-pronuncia-ante-construccion-de-guetos-verticales/"
-  }
- ],
- "ideas_mision": [
-  "Llevar una sopaipilla desde un carro de Meiggs hasta el Terminal Sur esquivando baches de Federico Reich ('se mueve como una marejada').",
-  "Cruzar la Alameda con Matucana en día de lluvia: llegar al paso bajo nivel antes de que se anegue.",
-  "Llevar a un turista del Terminal Alameda al Planetario USACH sin pisar piedras antiambulantes en la vereda.",
-  "Entregar una caja de bidones de agua en un 'gueto vertical' con ascensores llenos (parodia del tema inmobiliario).",
-  "Reponer cuatro ruedas a un auto del barrio antes del amanecer (inspirado en nota de Chilevisión, 10-01-2026)."
- ],
- "no_encontrado": [
-  "encerronas/portonazos 2025-2026 con calle exacta",
-  "lista oficial de estaciones de Metro (se usó espejo de baja calidad)",
-  "hoyos con cruce preciso salvo Federico Reich"
- ]
+  "obras_y_cierres": [
+    {
+      "lugar": "Nueva Alameda: bandejón central Vicuña Mackenna a Las Achiras (Estación Central)",
+      "cruce": [
+        "Alameda",
+        "Matucana",
+        "Las Achiras"
+      ],
+      "detalle": "Obras Serviu en 3 etapas: Vicuña Mackenna-Manuel Rodríguez, Manuel Rodríguez-Matucana, Matucana-Las Achiras; más de $19 mil millones. [Resumen de búsqueda; página dio 403]",
+      "fuente": "The Clinic, 17-06-2026",
+      "url": "https://www.theclinic.cl/2026/06/17/la-nueva-cara-del-bandejon-central-de-la-alameda-tendra-mas-areas-verdes-iluminacion-y-accesibilidad-universal/"
+    },
+    {
+      "lugar": "Ciclovía Alameda entre Exposición y Matucana",
+      "cruce": [
+        "Alameda",
+        "Exposición",
+        "Matucana"
+      ],
+      "detalle": "Serviu instaló un cartel publicitario en plena ciclovía; se retiró tras polémica (GORE). La única ruta alternativa por el bandejón quedó interrumpida.",
+      "fuente": "The Clinic, 19-08-2026",
+      "url": "https://www.theclinic.cl/2026/08/19/retiran-insolita-instalacion-de-cartel-publicitario-en-plena-ciclovia-alameda-gore-metropolitano-culpa-al-serviu-y-califica-la-situacion-como-impresentable/"
+    },
+    {
+      "lugar": "Ciclovía Alameda Estación Central-Maipú (3,8 km)",
+      "cruce": [
+        "Alameda"
+      ],
+      "detalle": "Financiamiento del último tramo; obras comenzarían el primer semestre de 2027. [Resumen de búsqueda]",
+      "fuente": "Emol, 23-11-2026",
+      "url": "https://emol.com/noticias/Nacional/2026/11/23/1217929/ciclovia-alameda-gobierno-santiago-inversion.html"
+    },
+    {
+      "lugar": "Alameda con Obispo Umaña (colisión, restricción de pistas)",
+      "cruce": [
+        "Alameda",
+        "Obispo Umaña"
+      ],
+      "detalle": "Colisión de bus RED con van con restricción de pistas (hecho puntual, no obra).",
+      "fuente": "Meganoticias, 01-06-2026",
+      "url": "https://www.meganoticias.cl/nacional/523464-bus-sistema-red-colisiono-van-alameda-estacion-central-01-06-2026.html"
+    }
+  ],
+  "anegamientos": [
+    {
+      "lugar": "Calle Arica entre San Alberto Hurtado y Nicasio Retamales",
+      "cruce": [
+        "Arica",
+        "San Alberto Hurtado",
+        "Nicasio Retamales"
+      ],
+      "detalle": "Anegada en el listado de vías afectadas por lluvias de Transporte Informa.",
+      "fuente": "Meganoticias, 20-10-2026",
+      "url": "https://www.meganoticias.cl/nacional/534399-transporte-informa-reporte-vias-anegadas-lluvias-santiago-region-metropolitana-dcv-20-10-2026.html"
+    },
+    {
+      "lugar": "Paso bajo nivel Exposición / Blanco Encalada",
+      "cruce": [
+        "Exposición",
+        "Blanco Encalada"
+      ],
+      "detalle": "Reportado anegado por Transporte Informa (#EstaciónCentral), octubre 2026. [Solo resumen de búsqueda; fecha exacta no confirmada]",
+      "fuente": "Transporte Informa vía resumen de búsqueda, oct-2026",
+      "url": "https://www.radioagricultura.cl/noticias/nacional/lluvias-dejan-varios-pasos-bajo-nivel-anegados-en-la-rm-revisa-los-puntos-afectados_20261013/"
+    },
+    {
+      "lugar": "Lira bajo Alameda (límite Santiago-Estación Central)",
+      "cruce": [
+        "Lira",
+        "Alameda"
+      ],
+      "detalle": "Paso bajo nivel anegado/cerrado en lluvia del 13-10-2026 (el artículo lo ubica en Santiago).",
+      "fuente": "Radio Agricultura, 13-10-2026",
+      "url": "https://www.radioagricultura.cl/noticias/nacional/lluvias-dejan-varios-pasos-bajo-nivel-anegados-en-la-rm-revisa-los-puntos-afectados_20261013/"
+    },
+    {
+      "lugar": "Apóstol Santiago con Ecuador y Alameda con Matucana",
+      "cruce": [
+        "Apóstol Santiago",
+        "Ecuador",
+        "Alameda",
+        "Matucana"
+      ],
+      "detalle": "Entre los puntos con mayor acumulación de agua en lluvia de junio 2025. [Resumen de búsqueda; artículo exacto no confirmado]",
+      "fuente": "The Clinic / Meganoticias, jun-2025",
+      "url": "https://www.theclinic.cl/2025/06/12/metro-en-velocidad-reducida-cruces-con-acumulacion-de-agua-desvios-de-buses-y-semaforos-apagados-los-efectos-de-la-lluvia-en-santiago/amp/"
+    }
+  ],
+  "robos_de_vehiculos": [
+    {
+      "lugar": "Estación Central, sector no indicado (robo de ruedas)",
+      "cruce": [],
+      "detalle": "Vecinos hallaron sus autos sin ruedas; denuncian que ocurre con más frecuencia. No es robo del vehículo completo.",
+      "fuente": "Chilevisión, 10-01-2026",
+      "url": "https://www.chilevision.cl/noticias/nacional/salieron-a-trabajar-y-sus-autos-no-tenian-ruedas-alertan-regreso-de"
+    },
+    {
+      "lugar": "Estación Central: falsos carabineros que fiscalizan",
+      "cruce": [],
+      "detalle": "Delincuentes vestidos de carabineros robaron un auto tras 'fiscalizarlo' (caso de 2023, fuera de ventana; referencia).",
+      "fuente": "El Dínamo, 20-06-2023",
+      "url": "https://www.eldinamo.cl/pais/2023/06/20/delincuentes-vestidos-de-carabineros-robaron-un-auto-tras-fiscalizarlo-en-estacion-central/"
+    },
+    {
+      "lugar": "Encerronas/portonazos 2025-2026 en Estación Central con calle",
+      "cruce": [],
+      "detalle": "no encontrado: las búsquedas mostraron casos de otras comunas, ninguno con calle en Estación Central.",
+      "fuente": "búsquedas 03-12-2026",
+      "url": ""
+    }
+  ],
+  "trafico": [
+    {
+      "lugar": "Alameda frente al Barrio Meiggs (vía de buses)",
+      "cruce": [
+        "Alameda",
+        "Meiggs"
+      ],
+      "detalle": "Comercio ambulante tomó la vía de buses y provocó colapso del tránsito en la Alameda.",
+      "fuente": "The Clinic, 02-05-2025",
+      "url": "https://www.theclinic.cl/2025/05/02/comercio-ambulante-descontrolado-se-toma-la-via-de-buses-en-el-barrio-meiggs-y-provoca-un-colapso-en-el-transito-de-la-alameda/"
+    },
+    {
+      "lugar": "Accesos a terminales de buses (Terminal Sur, Alameda)",
+      "cruce": [
+        "Alameda",
+        "Federico Reich"
+      ],
+      "detalle": "Transporte Informa reportó alta congestión hacia los terminales en julio de 2026 [texto truncado en el resumen; sin URL individual]; el acceso por Federico Reich está en mal estado.",
+      "fuente": "Resumen de búsqueda, jul-2026 / Meganoticias 10-06-2025",
+      "url": "https://www.meganoticias.cl/nacional/488259-estacion-central-baches-terminal-sur-marejada-buses-vdsia-10-06-2025.html"
+    },
+    {
+      "lugar": "Alameda con Obispo Umaña",
+      "cruce": [
+        "Alameda",
+        "Obispo Umaña"
+      ],
+      "detalle": "Restricción de pistas por colisión de bus RED con van (puntual).",
+      "fuente": "Meganoticias, 01-06-2026",
+      "url": "https://www.meganoticias.cl/nacional/523464-bus-sistema-red-colisiono-van-alameda-estacion-central-01-06-2026.html"
+    }
+  ],
+  "lugares": [
+    {
+      "nombre": "Metro Estación Central (Línea 1)",
+      "categoria": "metro",
+      "direccion": "Av. Libertador Bernardo O'Higgins (Alameda)",
+      "por_que": "Conexión con trenes EFE y terminales.",
+      "verificacion": "Wikipedia: https://wikipedia.com/wiki/Estaci%C3%B3n_Central_metro_station"
+    },
+    {
+      "nombre": "Metro Universidad de Santiago (L1)",
+      "categoria": "metro",
+      "direccion": "Alameda",
+      "por_que": "Estación L1 en la comuna.",
+      "verificacion": "Lista de estaciones de un espejo de baja calidad: https://es.hispanopedia.com/wiki/Estaci%C3%B3n_Central [SIN VERIFICAR con Metro]"
+    },
+    {
+      "nombre": "Metro San Alberto Hurtado (L1)",
+      "categoria": "metro",
+      "direccion": "Alameda con San Alberto Hurtado",
+      "por_que": "Estación L1 en la comuna.",
+      "verificacion": "[SIN VERIFICAR con Metro]; ver hispanopedia"
+    },
+    {
+      "nombre": "Metro Ecuador (L1)",
+      "categoria": "metro",
+      "direccion": "Alameda con Ecuador",
+      "por_que": "Estación L1 en la comuna.",
+      "verificacion": "[SIN VERIFICAR con Metro]; ver hispanopedia"
+    },
+    {
+      "nombre": "Metro Las Rejas (L1)",
+      "categoria": "metro",
+      "direccion": "Alameda con Las Rejas",
+      "por_que": "Estación L1 en la comuna.",
+      "verificacion": "[SIN VERIFICAR con Metro]; ver hispanopedia"
+    },
+    {
+      "nombre": "Estación Central (EFE)",
+      "categoria": "icono",
+      "direccion": "Alameda 3322 aprox. [SIN VERIFICAR número]",
+      "por_que": "Estación ferroviaria de 1857 que da nombre a la comuna.",
+      "verificacion": "Memoria Chilena: https://www.memoriachilena.gob.cl/602/w3-article-31425.html"
+    },
+    {
+      "nombre": "Terminal Sur de buses",
+      "categoria": "icono",
+      "direccion": "Federico Reich (acceso)",
+      "por_que": "Mayor terminal de buses interurbanos; acceso con baches.",
+      "verificacion": "https://www.meganoticias.cl/nacional/488259-estacion-central-baches-terminal-sur-marejada-buses-vdsia-10-06-2025.html"
+    },
+    {
+      "nombre": "Terminal Alameda de buses",
+      "categoria": "icono",
+      "direccion": "Av. Libertador Bernardo O'Higgins",
+      "por_que": "Terminal interurbano sobre la Alameda.",
+      "verificacion": "pasajebus.com (resumen de búsqueda)"
+    },
+    {
+      "nombre": "Barrio Meiggs",
+      "categoria": "feria",
+      "direccion": "Calle Meiggs y alrededores",
+      "por_que": "Comercio mayorista y ambulante; foco de la lucha del alcalde.",
+      "verificacion": "https://www.memoriachilena.gob.cl/602/w3-article-31425.html"
+    },
+    {
+      "nombre": "Planetario USACH",
+      "categoria": "icono",
+      "direccion": "Alameda 3349 [SIN VERIFICAR número]",
+      "por_que": "Planetario con 40 años, 'oasis de paz' en el barrio.",
+      "verificacion": "https://www.theclinic.cl/2025/06/10/la-resistencia-del-planetario-usach-en-estacion-central-a-40-anos-de-su-inauguracion-somos-un-oasis-de-paz-y-seguridad-dentro-del-barrio/"
+    },
+    {
+      "nombre": "Mural de 1.000 m2 sobre el pavimento de la Alameda",
+      "categoria": "icono",
+      "direccion": "Eje norte de la Alameda, Estación Central",
+      "por_que": "Intervención municipal inspirada en el ex Paseo Bandera.",
+      "verificacion": "https://theclinic.cl/2026/11/26/como-en-el-extinto-paseo-bandera-estacion-central-realiza-intervencion-con-un-mural-de-mil-metros-cuadrados-en-el-pavimento-de-la-alameda"
+    },
+    {
+      "nombre": "Guetos verticales (edificios de gran altura)",
+      "categoria": "icono",
+      "direccion": "Sector Estación Central",
+      "por_que": "Tema emblemático de la gestión del alcalde.",
+      "verificacion": "https://www.theclinic.cl/2026/04/30/lo-que-esta-en-juego-aqui-es-la-calidad-de-vida-de-miles-de-vecinos-alcalde-de-estacion-central-se-pronuncia-ante-construccion-de-guetos-verticales/"
+    }
+  ],
+  "ideas_mision": [
+    "Llevar una sopaipilla desde un carro de Meiggs hasta el Terminal Sur esquivando baches de Federico Reich ('se mueve como una marejada').",
+    "Cruzar la Alameda con Matucana en día de lluvia: llegar al paso bajo nivel antes de que se anegue.",
+    "Llevar a un turista del Terminal Alameda al Planetario USACH sin pisar piedras antiambulantes en la vereda.",
+    "Entregar una caja de bidones de agua en un 'gueto vertical' con ascensores llenos (parodia del tema inmobiliario).",
+    "Reponer cuatro ruedas a un auto del barrio antes del amanecer (inspirado en nota de Chilevisión, 10-01-2026)."
+  ],
+  "no_encontrado": [
+    "encerronas/portonazos 2025-2026 con calle exacta",
+    "lista oficial de estaciones de Metro (se usó espejo de baja calidad)",
+    "hoyos con cruce preciso salvo Federico Reich"
+  ]
 }
