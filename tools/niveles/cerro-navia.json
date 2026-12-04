@@ -33,14 +33,15 @@
   },
   {
    "id": "confort",
-   "name": "El confort de emergencia",
+   "name": "El paco perdido",
    "frm": "Parque Mapocho Río Tramo 3",
    "to": "Iglesia del Senor de Nazaret",
    "cargo": "especial",
-   "rush": true,
-   "em": "🧻",
-   "lab": "ROLLOS EN LA BOLSA",
-   "failmsg": "Se desarmaron los rollos por toda la calle."
+   "rush": false,
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "gas",
@@ -118,7 +119,7 @@
    "panpascua": "El pan de Pascua de Parque La Africana es para la cena en Parque Mapocho Río Tramo 6. Que no se le caigan las frutas confitadas.",
    "chocolates": "Hoy es el día del amor. Los chocolates van de Parque La Hondonada a Iglesia del Senor de Nazaret antes de que se derritan.",
    "mariachis": "Serenata sorpresa en Iglesia de Cristo. Los mariachis van en el auto desde Feria El Anillo y no pueden llegar tarde.",
-   "confort": "Emergencia en Iglesia del Senor de Nazaret: se acabó el papel. Lleva el paquete de Parque Mapocho Río Tramo 3. ¡Urgente!",
+   "confort": "Un paco se perdió persiguiendo a un michi y terminó en Parque Mapocho Río Tramo 3. Llévalo a Iglesia del Senor de Nazaret, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "gas": "Hace frío y en Iglesia de Cristo se acabó el gas. Lleva el balón desde Parque Javiera Carrera, bien amarrado.",
    "propia": "El colegio armó un cohete para la feria científica. Llévalo de Parque Mapocho Río Tramo 5 a Parque Mapocho Río Tramo 3 sin que se le caigan las aletas.",
    "puesto": "Alcalde Tamayolo instaló su puesto \"CERRO NAVE-ESPACIAL\" en Parque Mapocho Río Tramo 4 y se le acabó la mercadería. Llévala desde Feria El Anillo: \"¡Despegamos desde el cerro, vecinos!\""
@@ -128,7 +129,7 @@
    "panpascua": "🍞 ¡Pan de Pascua entero! 📸",
    "chocolates": "🍫 ¡Amor con chocolate! 📸",
    "mariachis": "🎺 ¡Ay, ay, ay, ay! 📸",
-   "confort": "🧻 ¡Emergencia resuelta! 📸",
+   "confort": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "gas": "🔥 ¡Calefacción para todos! 📸",
    "propia": "🚀 ¡Despegue desde Cerro Nave-ia! 📸",
    "puesto": "🚀 ¡Puesto abastecido! 📸"

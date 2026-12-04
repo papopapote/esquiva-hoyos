@@ -33,14 +33,15 @@
   },
   {
    "id": "confort",
-   "name": "El confort de emergencia",
+   "name": "El paco perdido",
    "frm": "Estadio Municipal de San Ramón",
    "to": "Iglesia \"Jesús, Señor de la Vida\"",
    "cargo": "especial",
-   "rush": true,
-   "em": "🧻",
-   "lab": "ROLLOS EN LA BOLSA",
-   "failmsg": "Se desarmaron los rollos por toda la calle."
+   "rush": false,
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "gas",
@@ -125,7 +126,7 @@
    "panpascua": "El pan de Pascua de Metro San Ramón es para la cena en Parque El Crepúsculo. Que no se le caigan las frutas confitadas.",
    "chocolates": "Hoy es el día del amor. Los chocolates van de Feria Libertad/Bolivia a Parque Monitor antes de que se derritan.",
    "mariachis": "Serenata sorpresa en Parque Américo Vespucio con Santa Rosa. Los mariachis van en el auto desde Parque Genaro Rodríguez y no pueden llegar tarde.",
-   "confort": "Emergencia en Iglesia \"Jesús, Señor de la Vida\": se acabó el papel. Lleva el paquete de Estadio Municipal de San Ramón. ¡Urgente!",
+   "confort": "Un paco se perdió persiguiendo a un michi y terminó en Estadio Municipal de San Ramón. Llévalo a Iglesia \"Jesús, Señor de la Vida\", donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "gas": "Hace frío y en Iglesia del Barrio San Ramón se acabó el gas. Lleva el balón desde Parque Fernández Albano, bien amarrado.",
    "propia": "¿Cuál es el alcalde verdadero? Lleva las máscaras de Parque San Andrés a Parque La Alborada para resolver el misterio.",
    "puesto": "Alcalde Toro (¿el verdadero?) instaló su puesto \"¿CUÁL SOY YO?\" en Parque La Bandera y se le acabó la mercadería. Llévala desde Feria Mayo: \"¡Yo soy el original, el del espejo es el otro!\""
@@ -135,7 +136,7 @@
    "panpascua": "🍞 ¡Pan de Pascua entero! 🎭",
    "chocolates": "🍫 ¡Amor con chocolate! 🎭",
    "mariachis": "🎺 ¡Ay, ay, ay, ay! 🎭",
-   "confort": "🧻 ¡Emergencia resuelta! 🎭",
+   "confort": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "gas": "🔥 ¡Calefacción para todos! 🎭",
    "propia": "🎭 ¡Misterio resuelto... o no! 🎭",
    "puesto": "🪞 ¡Puesto abastecido! 🎭"

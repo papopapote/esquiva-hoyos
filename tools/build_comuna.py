@@ -406,7 +406,7 @@ for L in LEVELS:
     L2 = dict(id=L['id'], name=L['name'], frm=L['frm'], to=L['to'], cargo=L['cargo'], night=bool(L.get('night')), rain=bool(L.get('rain')),
               rush=bool(L.get('rush')), feria=bool(L.get('feria')), start=dict(e=eis[0], dir=1 if EDGES[eis[0]]['a'] == path[0] else -1),
               A=[round(A[0]), round(A[1])], B=[round(B[0]), round(B[1])], goal=nb, ctrl=ctrl, best=round(total))
-    L2.update({k: L[k] for k in ('em', 'lab', 'failmsg') if k in L})
+    L2.update({k: L[k] for k in ('em', 'lab', 'failmsg', 'pacos') if k in L})
     levels.append(L2)
     print(f"{L['name']:24s} {total/1000:4.1f} km  calles: " + ' → '.join(dict.fromkeys(names[EDGES[ei]['name']] for ei in eis)), file=sys.stderr)
 

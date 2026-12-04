@@ -25,13 +25,14 @@
   },
   {
    "id": "helado",
-   "name": "Helados antes que se derritan",
+   "name": "El paco perdido",
    "frm": "Ecoferia de la Reina",
    "to": "Parque Tobalaba - Canal San Carlos",
    "cargo": "especial",
-   "em": "🍦",
-   "lab": "HELADO SIN DERRETIR",
-   "failmsg": "Llegó una sopa de helado."
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "pizza",
@@ -108,7 +109,7 @@
    "michi": "Un michi se arrancó en Metro Simón Bolívar y su dueña lo espera en Parque La Reina con un churu. Si frenas fuerte o chocas, se asusta... y salta del auto.",
    "compl2": "Llueve en La Reina y en Huertas urbanas de La Reina esperan completos de Metro Fernando Castillo Velasco. La lluvia los enfría el doble.",
    "torta2": "Matrimonio en Parque Mahuida y la torta sale de Patio Las Brujas en plena hora punta. ¡Que llegue entera!",
-   "helado": "Hace 34 grados en La Reina. Lleva los helados de Ecoferia de la Reina a Parque Tobalaba - Canal San Carlos antes de que sean jugo.",
+   "helado": "Un paco se perdió persiguiendo a un michi y terminó en Ecoferia de la Reina. Llévalo a Parque Tobalaba - Canal San Carlos, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "pizza": "La familia espera la pizza en Estadio Municipal de La Reina. Sale calientita de Centro Comercial Plaza La Reina: si se ladea, el queso se va pa un lado.",
    "propia": "Su Majestad necesita su corona en Parque La Quintrala para inaugurar algo. Está en Casa Museo Delia del Carril, recién pulida.",
    "puesto": "Alcalde Palacios-Presidente instaló su puesto \"SU MAJESTAD LA REINA\" en Museo Herencia Campesina y se le acabó la mercadería. Llévala desde Mercadito La Reina: \"¡Que les corten la... cinta inaugural!\""
@@ -118,7 +119,7 @@
    "michi": "😺 ¡Michi en casa y con su churu! 🎖️",
    "compl2": "🌭 ¡Calientitos pese a la lluvia! 🎖️",
    "torta2": "🎂 ¡Torta entera y novios felices! 🎖️",
-   "helado": "🍦 ¡Heladitos para todos! 🎖️",
+   "helado": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "pizza": "🍕 ¡Pizza perfecta! 🎖️",
    "propia": "👑 ¡Larga vida a la Reina! 🎖️",
    "puesto": "👑 ¡Puesto abastecido! 🎖️"

@@ -115,6 +115,19 @@ Decisión del usuario: las 34 comunas del Gran Santiago (32 de la provincia de S
 - Gráficos "auto" baja la resolución y la lluvia si caen los FPS (<38 durante 3 s). Caché del ajuste de texto (`TXTFIT`).
 - Datos: no se redondean más (GitHub Pages ya los comprime: el más grande descarga 0,49 MB; redondear arriesga calles de largo 0).
 
+
+### 2026-12-03 (noche): Mejoras tanda 4 (humor y juego)
+- 📯 **Bocina** (botón sobre FRENO o tecla H, cada 4 s): frena los autos cercanos y asusta a los pacos, pero estresa al michi y a las cargas impacientes.
+- 🚧 **Obra eterna** en los niveles 2, 5 y 8: a mitad de camino se cierra una calle de la ruta y el GPS recalcula. Entrar igual cuesta +3 s.
+- 👮 **Misión inversa** "El paco perdido" (nivel 4 de cada comuna, `tools/niveles/inversa.py`; **correrla de nuevo** si se regenera con `ocho_niveles.py`): las patrullas te persiguen "para ayudar".
+- 🕳️ Hoyos con apodo (solo los simulados, marcados "(apodo)") y hoyos que crecen si caes 2 veces en el mismo.
+- 📻 Radio SHILE (40 titulares) en la presentación de cada nivel. 👷 Don Bache explica lo básico la primera vez.
+- 🎖️ Al vencer al General Bigotón eliges a qué se dedica.
+- 📤 Compartir ahora adjunta una **tarjeta con imagen** del resultado; en el último nivel de una comuna, desafía a la **comuna vecina**.
+- 📸 **Postal** desde la pausa (imagen sin HUD). 📲 **Sticker** del alcalde de tu comuna en Mi SHILE → Álbum.
+- Corregido: el viaje en metro decía "LÍNEA 5" en todas las comunas.
+- **Pendiente de decisión de Papote:** donación ("Tapa un hoyo") y auspicio local.
+
 ## Controles
 - **Táctil:** el auto acelera solo. Arrastra el dedo para moverte de pista. En cada cruce aparecen ⬅ ⬆ ➡ con el nombre de la calle; si no eliges, sigue el GPS (que respeta los sentidos). Botón **FRENO** (o dos dedos).
 - **Teclado:** ← → pista · ↑ acelerar · ↓ / Espacio frenar · A / W / D girar en el cruce · P pausa · M sonido.

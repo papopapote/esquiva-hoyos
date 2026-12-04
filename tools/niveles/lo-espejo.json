@@ -28,13 +28,14 @@
   },
   {
    "id": "plantas",
-   "name": "Las plantas de la vecina",
+   "name": "El paco perdido",
    "frm": "Parque Las Américas",
    "to": "Iglesia del Nazareno Lo Espejo",
    "cargo": "especial",
-   "em": "🪴",
-   "lab": "TIERRA EN LA MACETA",
-   "failmsg": "Llegaron puros palitos."
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "trofeo",
@@ -112,7 +113,7 @@
    "sopa": "Llueve y se anegan los pasos bajo nivel. Lleva sopaipillas crocantes de la Estación Lo Espejo al Parque Las Américas sin que se pongan aguachentas.",
    "noche": "De noche, el michi de la Muni se arrancó al Estadio Clara Estrella. Hay patrullas por todos lados... y aparece el JEFE FINAL: el General Bigotón.",
    "sillon": "La tía se cambia de casa: el sillón va de Feria Cooperación a Estadio Cardenal Caro en el techo.",
-   "plantas": "La vecina se cambió a Iglesia del Nazareno Lo Espejo y sus plantas siguen en Parque Las Américas. Que no se caiga la tierra.",
+   "plantas": "Un paco se perdió persiguiendo a un michi y terminó en Parque Las Américas. Llévalo a Iglesia del Nazareno Lo Espejo, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "trofeo": "El equipo del barrio salió campeón. Lleva la copa de Parque Central Avenida Salvador Allende a Iglesia Apostólica Amada de Jesucristo para la celebración.",
    "propia": "La abuela mandó a enmarcar su espejo en Parque Pablo Neruda y lo espera en Parque Central Avenida Salvador Allende. Si se triza, son 7 años de mala suerte... y de baches.",
    "puesto": "Alcaldesa Planillez instaló su puesto \"ESPEJITO, ESPEJITO\" en Parque Autopista Central y se le acabó la mercadería. Llévala desde Feria Santa Olga: \"¡Espejito, espejito: ¿quién tiene menos hoyos?\""
@@ -122,7 +123,7 @@
    "sopa": "🟠 ¡Sopaipillas crocantes, retorno social positivo!",
    "noche": "😼 ¡Michi en casa! (anotado en la planilla)",
    "sillon": "🛋️ ¡Sillón instalado! 📊",
-   "plantas": "🪴 ¡Plantas felices! 📊",
+   "plantas": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "trofeo": "🏆 ¡Campeones! 📊",
    "propia": "🪞 ¡Espejito sano y brillante! 📊",
    "puesto": "🪞 ¡Puesto abastecido! 📊"

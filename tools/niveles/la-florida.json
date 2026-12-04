@@ -25,13 +25,14 @@
   },
   {
    "id": "helado",
-   "name": "Helados antes que se derritan",
+   "name": "El paco perdido",
    "frm": "Metro Rojas Magallanes",
    "to": "Parque El Pelicano",
    "cargo": "especial",
-   "em": "🍦",
-   "lab": "HELADO SIN DERRETIR",
-   "failmsg": "Llegó una sopa de helado."
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "pizza",
@@ -117,7 +118,7 @@
    "michi": "Un michi se arrancó en Metro Vicuña Mackenna y su dueña lo espera en Parque Eduardo Frei Montalva con un churu. Si frenas fuerte o chocas, se asusta... y salta del auto.",
    "compl2": "Llueve en La Florida y en Parque Ignacio Carrera Pinto esperan completos de Metro Santa Julia. La lluvia los enfría el doble.",
    "torta2": "Matrimonio en Parque Mónaco y la torta sale de Metro Los Quillayes en plena hora punta. ¡Que llegue entera!",
-   "helado": "Hace 34 grados en La Florida. Lleva los helados de Metro Rojas Magallanes a Parque El Pelicano antes de que sean jugo.",
+   "helado": "Un paco se perdió persiguiendo a un michi y terminó en Metro Rojas Magallanes. Llévalo a Parque El Pelicano, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "pizza": "La familia espera la pizza en Parque Paseo los Arcos. Sale calientita de Metro Vicente Valdés: si se ladea, el queso se va pa un lado.",
    "propia": "Lleva el ramo de Casa del Viejito Pascuero a Parque Almendral: La Florida florece... si no lo machucas.",
    "puesto": "Alcalde Reyes Backstreet instaló su puesto \"LA FLORIDA FLORECE\" en Parque Paraíso y se le acabó la mercadería. Llévala desde Espacio Vicente Valdés: \"¡Florcitas para cada bache!\""
@@ -127,7 +128,7 @@
    "michi": "😺 ¡Michi en casa y con su churu! 🕺",
    "compl2": "🌭 ¡Calientitos pese a la lluvia! 🕺",
    "torta2": "🎂 ¡Torta entera y novios felices! 🕺",
-   "helado": "🍦 ¡Heladitos para todos! 🕺",
+   "helado": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "pizza": "🍕 ¡Pizza perfecta! 🕺",
    "propia": "💐 ¡La Florida florece! 🕺",
    "puesto": "🌸 ¡Puesto abastecido! 🕺"

@@ -27,13 +27,14 @@
   },
   {
    "id": "quiltro",
-   "name": "El quiltro adoptado",
+   "name": "El paco perdido",
    "frm": "Parque Santiago Amengual",
    "to": "Parque Gabriela Mistral",
    "cargo": "especial",
-   "em": "🐶",
-   "lab": "CALMA DEL QUILTRO",
-   "failmsg": "El quiltro se bajó a perseguir una micro."
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "loro",
@@ -110,7 +111,7 @@
    "sopa": "Llueve en Pudahuel y el Parque Claudio Arrau hace lo que mejor sabe: inundarse. Lleva sopaipillas crocantes desde el Mall Chino. Ojo con los charcos.",
    "noche": "De noche, el michi verde del alcalde (hincha del Audax, obvio) se escapó de la Muni y su dueña lo espera en Laguna Sur. A mitad de camino aparece el JEFE FINAL: el General Bigotón.",
    "pez": "El pez dorado se cambia de casa: de Metro Pudahuel a Parque Serrano. Cada hoyo bota agua de la pecera.",
-   "quiltro": "Un quiltro de Parque Santiago Amengual fue adoptado y su nueva familia lo espera en Parque Gabriela Mistral. Se marea en las curvas.",
+   "quiltro": "Un paco se perdió persiguiendo a un michi y terminó en Parque Santiago Amengual. Llévalo a Parque Gabriela Mistral, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "loro": "Lleva al loro de Parque Siglo XXI a Paseo Barrancas. Ya aprendió a decir \"¡hoyo!\" y \"¡Alcalde Ítalo Audaxvo!\".",
    "propia": "Un pudú apareció en Museo Patrimonial Pudahuel y quiere volver a su refugio en Parque Centenario. Es chiquitito y se asusta con cada bache.",
    "puesto": "Alcalde Ítalo Audaxvo instaló su puesto \"PUDÚ-AHUEL\" en Parque San Andrés y se le acabó la mercadería. Llévala desde Metro Barrancas: \"¡Adopte un pudú, es el emblema!\""
@@ -120,7 +121,7 @@
    "sopa": "🟠 ¡Sopaipillas crocantes en el parque inundable!",
    "noche": "😼 ¡Michi en casa y General sin medallas!",
    "pez": "🐠 ¡Pez feliz en su nueva casa! ⚽",
-   "quiltro": "🐶 ¡Quiltro con familia nueva! ⚽",
+   "quiltro": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "loro": "🦜 ¡Loro entregado (y hablando)! ⚽",
    "propia": "🦌 ¡Pudú a salvo en Pudú-ahuel! ⚽",
    "puesto": "🦌 ¡Puesto abastecido! ⚽"

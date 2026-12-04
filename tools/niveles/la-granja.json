@@ -33,13 +33,14 @@
   },
   {
    "id": "volantin",
-   "name": "El volantín",
+   "name": "El paco perdido",
    "frm": "Feria Malaquías Concha",
    "to": "Parque Avenida Estadio",
    "cargo": "especial",
-   "em": "🪁",
-   "lab": "PAPEL SIN ROMPER",
-   "failmsg": "Se rompió el volantín. Quedó la pura cola."
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "arbolito",
@@ -116,7 +117,7 @@
    "remedios": "El tata necesita sus remedios en Parque Vespucio a la hora. Están en Metro Santa Rosa.",
    "lentes": "El tata dejó los lentes en Metro La Granja y no puede leer el diario en Parque Esteban Gumucio Oriente.",
    "chupallas": "Se viene el 18: las chupallas van de Comercial Acar a la ramada en Estadio San Gregorio.",
-   "volantin": "Hay viento en Parque Avenida Estadio y el volantín está en Feria Malaquías Concha. ¡Que no se rompa el papel!",
+   "volantin": "Un paco se perdió persiguiendo a un michi y terminó en Feria Malaquías Concha. Llévalo a Parque Avenida Estadio, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "arbolito": "Se viene la Navidad. El arbolito va de Feria Tacora a Parque Esteban Gumucio con todos los adornos puestos.",
    "propia": "El campesino de La Granja vende gallinas en Parque San Gregorio. Llévalas de Museo Interactivo Mirador sin que se asusten (ni pongan huevos en el auto).",
    "puesto": "Alcalde Arriagada-Volví instaló su puesto \"LA GRANJA (LITERAL)\" en Plaza Solar Cruz del Sur y se le acabó la mercadería. Llévala desde Mercado Modelo San Gregorio: \"¡Huevos de campo y leche al pie de la vaca!\""
@@ -126,7 +127,7 @@
    "remedios": "💊 ¡A tiempo, tata! 🔁",
    "lentes": "👓 ¡El tata ya puede leer! 🔁",
    "chupallas": "👒 ¡Viva Chile! 🔁",
-   "volantin": "🪁 ¡Volantín al cielo! 🔁",
+   "volantin": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "arbolito": "🎄 ¡Feliz Navidad! 🔁",
    "propia": "🐔 ¡Cocorocó! 🔁",
    "puesto": "🐔 ¡Puesto abastecido! 🔁"

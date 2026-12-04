@@ -33,13 +33,14 @@
   },
   {
    "id": "globos",
-   "name": "Globos del cumpleaños",
+   "name": "El paco perdido",
    "frm": "Parque Noruega",
    "to": "Iglesia Nain",
    "cargo": "especial",
-   "em": "🎈",
-   "lab": "GLOBOS INFLADOS",
-   "failmsg": "Reventaron todos. Fiesta fome."
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "tele",
@@ -117,7 +118,7 @@
    "hamster": "El hámster del curso pasa el fin de semana en Parque Avenida Pedro Fontova. Lo recoges en Vuelo en parapente.",
    "tortuga": "La tortuga de la familia tiene hora en Parroquia de Santa Inés. Por primera vez en su vida va apurada.",
    "pollitos": "Los pollitos de la clase de ciencias van de Parque Huechuraba a Templo Eden. Pío, pío, ¡cuidado con los baches!",
-   "globos": "El cumpleaños es en Iglesia Nain y los globos están en Parque Noruega. Con cada choque revienta uno.",
+   "globos": "Un paco se perdió persiguiendo a un michi y terminó en Parque Noruega. Llévalo a Iglesia Nain, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "tele": "La final es hoy y la tele nueva está en Museo de la Vivienda Tradicional Local. Llévala a Santuario Nuestra Señora de los Pobres sin trizarla.",
    "propia": "Alcalde Luksic-Títere quiere hacer un truco en Museo de la Vivienda Tradicional Local y olvidó el skate en Planetario Huechuraba \"Aristarco de Samos\". Llévalo... y que no se caiga de nuevo.",
    "puesto": "Alcalde Luksic-Títere instaló su puesto \"HUECO-RABA: COLECCIÓN DE HUECOS\" en Azuda de Larmahue y se le acabó la mercadería. Llévala desde Parque Noruega: \"¡Tenemos el hueco más grande del norte!\""
@@ -127,7 +128,7 @@
    "hamster": "🐹 ¡Hámster de vacaciones! 🧸",
    "tortuga": "🐢 ¡La tortuga más rápida de Huechuraba! 🧸",
    "pollitos": "🐣 ¡Pollitos a salvo! 🧸",
-   "globos": "🎈 ¡Fiesta con globos! 🧸",
+   "globos": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "tele": "📺 ¡A ver la final! 🧸",
    "propia": "🛹 ¡Kickflip... y porrazo! 🧸",
    "puesto": "🕳 ¡Puesto abastecido! 🧸"

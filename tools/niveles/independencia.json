@@ -33,13 +33,14 @@
   },
   {
    "id": "churrasco",
-   "name": "Churrascos con palta",
+   "name": "El paco perdido",
    "frm": "Estadio Santa Laura-Universidad SEK",
    "to": "Iglesia de Santo Tomas de Aquino",
    "cargo": "especial",
-   "em": "🍔",
-   "lab": "PALTA EN SU LUGAR",
-   "failmsg": "La palta quedó en el asiento."
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "calzones",
@@ -117,7 +118,7 @@
    "kuchen": "La vecina mandó un kuchen de Estadio Santa Laura-Universidad SEK para la reunión de la junta de vecinos en Museo Nacional de Medicina Dr. Enrique Laval.",
    "empanadas": "Domingo de empanadas: salen de Metro Plaza Chacabuco y la familia espera en Plaza Vivaceta. Se enfrían rápido.",
    "chori": "Es el clásico en Templo Monte de Sion. Los choripanes salen de Feria El Pino: ¡rápido, que parte el partido!",
-   "churrasco": "Pedido de churrascos con palta de Estadio Santa Laura-Universidad SEK a Iglesia de Santo Tomas de Aquino. Si saltas un hoyo, la palta se escapa.",
+   "churrasco": "Un paco se perdió persiguiendo a un michi y terminó en Estadio Santa Laura-Universidad SEK. Llévalo a Iglesia de Santo Tomas de Aquino, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "calzones": "La tía frió calzones rotos en Plaza Vivaceta para el té de Parroquia Nuestra Señora de Fátima. Ojo con el azúcar flor.",
    "propia": "Para el desfile se necesita la bandera gigante. Llévala planchadita de Museo de Anatomía a Parque de la Sustentabilidad Juan Antonio Ríos.",
    "puesto": "Alcalde Iglesias-Multón instaló su puesto \"¡INDEPENDÍZATE!\" en Parque Los Castaños y se le acabó la mercadería. Llévala desde Mall Barrio Independencia: \"¡Viva la independencia... de los hoyos!\""
@@ -127,7 +128,7 @@
    "kuchen": "🍰 ¡Kuchen para la junta! 🧾",
    "empanadas": "🥟 ¡Empanadas calientitas! 🧾",
    "chori": "🥪 ¡Choripán y gol! 🧾",
-   "churrasco": "🍔 ¡Churrasco palta-tomate! 🧾",
+   "churrasco": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "calzones": "🍩 ¡Calzones rotos para el té! 🧾",
    "propia": "🇨🇱 ¡Viva la independencia (de los hoyos)! 🧾",
    "puesto": "🎆 ¡Puesto abastecido! 🧾"

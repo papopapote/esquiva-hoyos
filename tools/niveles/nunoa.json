@@ -33,13 +33,14 @@
   },
   {
    "id": "volantin",
-   "name": "El volantín",
+   "name": "El paco perdido",
    "frm": "Metro Estadio Nacional",
    "to": "Parque MinistroBenjamín Teplinzky Lijavetzky",
    "cargo": "especial",
-   "em": "🪁",
-   "lab": "PAPEL SIN ROMPER",
-   "failmsg": "Se rompió el volantín. Quedó la pura cola."
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "arbolito",
@@ -119,7 +120,7 @@
    "remedios": "El tata necesita sus remedios en Parque Alcalde Ramón Cruz a la hora. Están en Metro Ñuñoa.",
    "lentes": "El tata dejó los lentes en Metro Villa Frei y no puede leer el diario en Parque Canal San Carlos.",
    "chupallas": "Se viene el 18: las chupallas van de Metro Monseñor Eyzaguirre a la ramada en Parque Germán Picó Cañas.",
-   "volantin": "Hay viento en Parque MinistroBenjamín Teplinzky Lijavetzky y el volantín está en Metro Estadio Nacional. ¡Que no se rompa el papel!",
+   "volantin": "Un paco se perdió persiguiendo a un michi y terminó en Metro Estadio Nacional. Llévalo a Parque MinistroBenjamín Teplinzky Lijavetzky, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "arbolito": "Se viene la Navidad. El arbolito va de Metro Plaza Egaña a Parque Juan XXIII con todos los adornos puestos.",
    "propia": "La reunión de la asamblea en Museo Geológico Sernageomin no parte sin café de avena. Llévalo de Casa de la Memoria José Domingo Cañas sin derramar: ¡bájate del auto... no, todavía no!",
    "puesto": "Alcalde Sichelfie instaló su puesto \"ÑUÑORK · CAFÉ VEGANO\" en Parque Casa de la Cultura y se le acabó la mercadería. Llévala desde Feria Emilia Téllez: \"¡Bájate del auto y súbete a la bici, vecino!\""
@@ -129,7 +130,7 @@
    "remedios": "💊 ¡A tiempo, tata! 🤳",
    "lentes": "👓 ¡El tata ya puede leer! 🤳",
    "chupallas": "👒 ¡Viva Chile! 🤳",
-   "volantin": "🪁 ¡Volantín al cielo! 🤳",
+   "volantin": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "arbolito": "🎄 ¡Feliz Navidad! 🤳",
    "propia": "☕ ¡Café vegano y asamblea feliz! 🤳",
    "puesto": "🚲 ¡Puesto abastecido! 🤳"

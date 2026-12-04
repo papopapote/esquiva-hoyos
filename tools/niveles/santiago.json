@@ -27,13 +27,14 @@
   },
   {
    "id": "mote",
-   "name": "Mote con huesillo",
+   "name": "El paco perdido",
    "frm": "Metro Puente Cal y Canto",
    "to": "Parque San Borja",
    "cargo": "especial",
-   "em": "🍑",
-   "lab": "MOTE SIN DERRAMAR",
-   "failmsg": "Se derramó el jugo. Quedó puro mote."
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "pastel",
@@ -109,7 +110,7 @@
    "novia": "La novia salió del Metro Los Héroes en plena hora punta y el novio la espera en la Catedral. Alameda con taco, desvíos y pacos: ¡que no se arranque el novio!",
    "noche": "De noche, un michi del Barrio Brasil quiere ver la ciudad desde el Cerro Santa Lucía. Morochito ladra, los pacos persiguen... y aparece el JEFE FINAL: el General Bigotón.",
    "marraqueta": "Son las 6 y en Parque Portales no hay pan. Lleva las marraquetas calientitas de Gata Negra Fabrika.",
-   "mote": "Lleva el mote con huesillo de Metro Puente Cal y Canto a Parque San Borja sin derramar ni una gota de jugo.",
+   "mote": "Un paco se perdió persiguiendo a un michi y terminó en Metro Puente Cal y Canto. Llévalo a Parque San Borja, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "pastel": "El almuerzo del domingo es en Parque Almagro y el pastel de choclo sale del horno en Metro Rondizzoni.",
    "propia": "Morochito, el perro jefe de seguridad, tiene hora de peluquería en DuocUC Sede Alonso de Ovalle. Lo recoges en Monumento a los Héroes de Iquique. Si lo zarandeas, se baja a perseguir palomas.",
    "puesto": "Alcalde Cuecabordes instaló su puesto \"SOPAIPILLAS $300\" en Ilustre Municipalidad de Santiago y se le acabó la mercadería. Llévala desde Feria Coquimbo: \"¡Sopaipillas calientitas, casera!\""
@@ -119,7 +120,7 @@
    "novia": "💒 ¡Sí, acepto! (y pie de cueca a la salida)",
    "noche": "😼 ¡Michi en el cerro y General sin medallas!",
    "marraqueta": "🥖 ¡Once con pan calentito! 🐕",
-   "mote": "🍑 ¡Mote con huesillo al pie! 🐕",
+   "mote": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "pastel": "🥧 ¡Pastel de choclo con azuquita! 🐕",
    "propia": "🐕 ¡Morochito regio y peinado! 🐕",
    "puesto": "🟠 ¡Puesto abastecido! 🐕"

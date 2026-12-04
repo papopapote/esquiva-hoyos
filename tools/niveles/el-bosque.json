@@ -34,14 +34,15 @@
   },
   {
    "id": "celular",
-   "name": "El celular olvidado",
+   "name": "El paco perdido",
    "frm": "Ilustre Municipalidad de El Bosque",
    "to": "Templo Getsemani",
    "cargo": "especial",
-   "rush": true,
-   "em": "📱",
-   "lab": "BATERÍA",
-   "failmsg": "Se apagó. Tu primo perdió la racha."
+   "rush": false,
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "bici",
@@ -127,7 +128,7 @@
    "frutillas": "Frutillas recién llegadas a Feria El Sauce. Llévalas a Parque El Esfuerzo sin machucarlas.",
    "te": "El termo de té va de Feria Capitán Ávalos a la once de Parroquia del Espíritu Santo. Llueve: que llegue calientito.",
    "pruebas": "El profe corrigió las pruebas en Metro El Bosque y la reunión de apoderados es en Iglesia Pueblo de Dios. ¡Que no se vuelen!",
-   "celular": "Tu primo dejó el celular en Ilustre Municipalidad de El Bosque y lo necesita en Templo Getsemani. Le queda poca batería.",
+   "celular": "Un paco se perdió persiguiendo a un michi y terminó en Ilustre Municipalidad de El Bosque. Llévalo a Templo Getsemani, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "bici": "Al cartero se le pinchó la rueda. Lleva su bici de Parque Sevilla a Parroquia San Marcos.",
    "propia": "Caperucita te encargó la canasta para la abuelita: sale de Metro Observatorio y la abuela espera en Parque Sevilla. No tomes atajos: el lobo maneja un colectivo.",
    "puesto": "Alcalde Zúñiga-Carnaval instaló su puesto \"CUIDADO CON EL LOBO\" en Ilustre Municipalidad de El Bosque y se le acabó la mercadería. Llévala desde Feria Arturo Prat: \"¡Caperucita, no te vayas por el atajo!\""
@@ -137,7 +138,7 @@
    "frutillas": "🍓 ¡Frutillas con crema! 🎉",
    "te": "🫖 ¡Once con té calentito! 🎉",
    "pruebas": "📄 ¡Todos aprobados! 🎉",
-   "celular": "📱 ¡Con 1% de batería! 🎉",
+   "celular": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "bici": "🚲 ¡Cartero sobre ruedas! 🎉",
    "propia": "🧺 ¡La abuelita feliz y el lobo a dieta! 🎉",
    "puesto": "🌲 ¡Puesto abastecido! 🎉"

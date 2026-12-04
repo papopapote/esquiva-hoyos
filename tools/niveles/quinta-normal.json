@@ -27,13 +27,14 @@
   },
   {
    "id": "empanadas",
-   "name": "Empanadas del domingo",
+   "name": "El paco perdido",
    "frm": "Estadio Municipal Bernardo O'Higgins",
    "to": "Iglesia Medalla Milagrosa",
    "cargo": "especial",
-   "em": "🥟",
-   "lab": "EMPANADAS CALIENTES",
-   "failmsg": "Llegaron frías. Drama familiar."
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "chori",
@@ -112,7 +113,7 @@
    "sopa": "Llueve en Quinta Normal: tiempo de sopaipillas. Llévalas crocantes del Metro Gruta de Lourdes al Parque Lo Franco. Ojo con los charcos y las obras de la Línea 7.",
    "noche": "De noche, el michi del municipio animalista se escapó al Estadio Esparta. Llévalo al Metro Gruta de Lourdes. Pacos, guanaco... y el JEFE FINAL: el General Bigotón.",
    "kuchen": "La vecina mandó un kuchen de Estadio José Climent para la reunión de la junta de vecinos en Parque Mapocho Río Tramo 2.",
-   "empanadas": "Domingo de empanadas: salen de Estadio Municipal Bernardo O'Higgins y la familia espera en Iglesia Medalla Milagrosa. Se enfrían rápido.",
+   "empanadas": "Un paco se perdió persiguiendo a un michi y terminó en Estadio Municipal Bernardo O'Higgins. Llévalo a Iglesia Medalla Milagrosa, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "chori": "Es el clásico en Parroquia San José. Los choripanes salen de Metro Blanqueado: ¡rápido, que parte el partido!",
    "propia": "Un hueso de dinosaurio se fue a la licitación por error. Llévalo de Tajamares del Mapocho a Parque Mapocho Río Tramo 1 antes de que lo liciten de nuevo.",
    "puesto": "Alcaldesa Licitino instaló su puesto \"AQUÍ TODO NORMAL\" en Parque Cultural Casona Dubois y se le acabó la mercadería. Llévala desde Metro Blanqueado: \"¡Circule, circule, aquí todo normal!\""
@@ -122,7 +123,7 @@
    "sopa": "🟠 ¡Sopaipillas crocantes! Licitación aprobada",
    "noche": "😼 ¡Michi animalista rescatado!",
    "kuchen": "🍰 ¡Kuchen para la junta! 📄",
-   "empanadas": "🥟 ¡Empanadas calientitas! 📄",
+   "empanadas": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "chori": "🥪 ¡Choripán y gol! 📄",
    "propia": "🦕 ¡Dinosaurio completo y licitado! 📄",
    "puesto": "🦕 ¡Puesto abastecido! 📄"

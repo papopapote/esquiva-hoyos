@@ -24,11 +24,15 @@
   },
   {
    "id": "sopa",
-   "name": "Sopaipillas con lluvia",
+   "name": "El paco perdido",
    "frm": "Parque El Ombú",
    "to": "Santuario Sagrado Corazón de Jesús",
-   "cargo": "sopaipillas",
-   "rain": true
+   "cargo": "especial",
+   "rain": false,
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "michi",
@@ -112,7 +116,7 @@
    "novia": "La novia se quedó dormida en Parque El Roble. El novio espera en Iglesia La Pintana y se le acaba la paciencia. Hora punta en La Pintana: ¡suerte!",
    "compl": "Hay partido en Parque Mapuhue y la galería quiere completos de Parque Pablo de Rokha. Se enfrían con el tiempo y con los charcos.",
    "torta": "La tía cumple 80 en Parroquia Santo Tomás y llevas la torta de 3 pisos desde Parque Cortés-Fernández. Cada hoyo y cada choque la desarman.",
-   "sopa": "Llueve en La Pintana: tiempo de sopaipillas. Llévalas crocantes de Parque El Ombú a Santuario Sagrado Corazón de Jesús. Ojo con las calles que se anegan.",
+   "sopa": "Un paco se perdió persiguiendo a un michi y terminó en Parque El Ombú. Llévalo a Santuario Sagrado Corazón de Jesús, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "michi": "Un michi se arrancó en Parque Santa Rosa y su dueña lo espera en Museo Entomológico Luis Peña Guzmán con un churu. Si frenas fuerte o chocas, se asusta... y salta del auto.",
    "propia": "La Pintana pinta hasta los hoyos. Lleva los tarros de Museo Entomológico Luis Peña Guzmán a Parque Avenida Observatorio.",
    "puesto": "Alcaldesa Pizarro-Koleston instaló su puesto \"LA PINTANA PINTA\" en Ilustre Municipalidad de La Pintana y se le acabó la mercadería. Llévala desde Estación Experimental: \"¡Pinto hasta los hoyos de colores!\""
@@ -122,7 +126,7 @@
    "novia": "💒 ¡Sí, acepto! 🐦",
    "compl": "🌭 ¡Completos calientes y con palta! 🐦",
    "torta": "🎂 ¡Feliz cumpleaños, tía! 🐦",
-   "sopa": "🟠 ¡Sopaipillas crocantes! 🐦",
+   "sopa": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "michi": "😺 ¡Michi en casa y con su churu! 🐦",
    "propia": "🎨 ¡Hoyos de colores! 🐦",
    "puesto": "🎨 ¡Puesto abastecido! 🐦"

@@ -163,7 +163,7 @@ function route(from, goal){
     if (l < heap.length && heap[l][0] < heap[m][0]) m = l; if (r < heap.length && heap[r][0] < heap[m][0]) m = r; if (m === i) break; [heap[m], heap[i]] = [heap[i], heap[m]]; i = m; } } return top; };
   while (heap.length){
     const [, u] = pop(); if (done[u]) continue; done[u] = 1; if (u === goal) break;
-    for (const [eid, v, dir, c] of OUT[u]){ const nd = g[u] + c; if (nd < g[v]){ g[v] = nd; pe[v] = eid; pd[v] = dir; pn[v] = u; push([nd + h(v), v]); } }
+    for (const [eid, v, dir, c] of OUT[u]){ if (G.obra && eid === G.obra.e) continue; const nd = g[u] + c; if (nd < g[v]){ g[v] = nd; pe[v] = eid; pd[v] = dir; pn[v] = u; push([nd + h(v), v]); } }
   }
   if (pe[goal] < 0) return null;
   const path = []; let n = goal; while (n !== from){ path.push({ e:pe[n], dir:pd[n] }); n = pn[n]; }
@@ -184,7 +184,7 @@ const CARGO = {
 const PERFIL = {   // personalidad de las cargas especiales, según su emoji
   frio:{ em:'🍦🍕🥖🥟🥪🍔🌽🍩🍫🍢🫖☕🍲🥧', d:{ hoyo:4, choque:7, curva:3, agua:10, decay:0.5 }, tip:'Se enfría o se derrite: ve directo y evita los charcos.' },
   fragil:{ em:'🎹📺🪞🍰🎈🪐🛋️👓🍞🎄🏆🐠🥚🍉🦕✈️👑🔤💐🍓🍑🥤💧🎨🎸🛹🪴🎿🚀🧺🐷🍾', d:{ hoyo:11, choque:15, curva:7, agua:3, decay:0.05 }, tip:'Es frágil: frena antes de los hoyos y no choques.' },
-  impaciente:{ em:'👵👶🎺💊📱🧻🐢📄🦜🐹🐣🐶🐑🦌🐔🦇🐉🐇🐕🎭🩹🇨🇱🔥📦🚲🎁⚽🥑', d:{ hoyo:3, choque:6, curva:3, agua:3, decay:0.42 }, tip:'Se impacienta: el tiempo corre, toma el camino más corto.' } };
+  impaciente:{ em:'👮👵👶🎺💊📱🧻🐢📄🦜🐹🐣🐶🐑🦌🐔🦇🐉🐇🐕🎭🩹🇨🇱🔥📦🚲🎁⚽🥑', d:{ hoyo:3, choque:6, curva:3, agua:3, decay:0.42 }, tip:'Se impacienta: el tiempo corre, toma el camino más corto.' } };
 const perfilDe = em => { for (const k in PERFIL) if (em && Array.from(PERFIL[k].em).includes(em)) return k; return null; };
 const cargoDe = L => { if (L.cargo !== 'especial') return CARGO[L.cargo]; const pf = perfilDe(L.em);
   return Object.assign({}, CARGO.especial, pf && PERFIL[pf].d, pf && { perfil:pf }, L.em && { ico:L.em }, L.lab && { lab:L.lab }, L.failmsg && { fail:L.failmsg }); };
@@ -210,8 +210,33 @@ function metroInit(){ if (METRO) return; METRO = L5.map(n => D.pois.find(p => p.
   let best = 0, bd = 1e9; for (let k = 0; k < NN; k++){ if (!OUT[k].length || OUT[k].every(o => ED[o[0]].cls >= 6)) continue; const d = Math.hypot(NX[k] - p.x, NY[k] - p.y); if (d < bd){ bd = d; best = k; } }
   return { n:p.n.replace('Metro ', ''), x:NX[best], y:NY[best], node:best }; }); }
 const COPNAMES = ['ACAB', '1312', 'PACOS QL', 'CABO DONUT', 'SGTO. SOPAIPA', 'TTE. LENTO', 'PATRULLA ZZZ', 'PACO SIESTA', 'CABO GPS'];
+const RADIO = ['Bagatela decreta que los hoyos son Patrimonio de la Humanidad... de SHILE', 'El General Bigotón lanza el tomo 7 de sus memorias: "Casi te pillo"',
+  'Se perdió un cono en Pajaritos: si lo ve, no lo toque, es obra pública', 'Estudio revela que 9 de cada 10 hoyos prefieren autos amarillos',
+  'Vecinos piden semáforo para los michis que cruzan sin mirar', 'Abre la primera escuela de bacheo: matrícula gratis, profesores en terreno',
+  'Nuevo récord: un hoyo cumplió 15 años y lo celebró con torta', 'Pronóstico: lluvia de 3 mm, se esperan anegamientos de 3 metros',
+  'Alcalde promete tapar todos los hoyos "esta semana" por décimo año consecutivo', 'Paco pide traslado: "Quiero perseguir a alguien que frene"',
+  'Feria libre declara la palta "producto de lujo nacional"', 'Encuesta: el 100 % de los hoyos se siente discriminado',
+  'Se busca dueño de una sopaipilla encontrada en el techo de un Tico', 'Ministerio de Temas Poco Importantes funciona a toda máquina',
+  'Taco en la Alameda cumple su primer aniversario', 'Científicos de SHILE descubren hoyo con wifi gratis',
+  'El michi sin churu presenta demanda colectiva', 'Hoyo de Gran Avenida pide que le digan "evento"',
+  'Micro llega a la hora: expertos investigan el fenómeno', 'Tía de 80 recibe su torta entera por primera vez en la historia',
+  'El Metro anuncia línea al Mall de los Hoyos', 'Récord de bocinazos en un semáforo en verde',
+  'Pareman pide aumento: "Pararse cansa"', 'Se inaugura la inauguración de la próxima inauguración',
+  'Ministro Bagatela firma decreto que prohíbe los decretos (lo deroga al rato)', 'Chofer de colectivo da vuelto exacto: lo nombran Hijo Ilustre',
+  'Vecino tapa hoyo con un sillón: "Es temporal"', 'Lanzan app para reportar hoyos: se cae al primer bache',
+  'Escuela de manejo de SHILE incorpora ramo "Esquive avanzado"', 'Ola de calor derrite el asfalto: los hoyos se mudan solos',
+  'Abuela del bingo gana por tercera vez: investigan cartón', 'Se busca guagua que siguió durmiendo en un hoyo de 2 metros',
+  'Récord Guinness: 47 hoyos en una sola cuadra (y ninguno con nombre)', 'Alcaldes de SHILE se reúnen para decidir quién inaugura qué',
+  'Hoyo pide asilo en otra comuna: "Allá me tratan mejor"', 'Mañana: 0 % de probabilidad de que tapen tu hoyo',
+  'Pacos estrenan GPS: sigue sin funcionar', 'La Primera Línea organiza clases de cueca para pacos',
+  'Furgón escolar llega con todos los niños: alegría nacional', 'Nuevo deporte olímpico: esquive de hoyos en Tico'];
+const APODOS = ['El Cráter de la Esquina', 'Hoyo Fundador 1998', 'La Piscina del Barrio', 'El Hoyo Viajero', 'Don Bache', 'El Agujero Negro Comunal',
+  'La Fosa de las Marianas Chica', 'El Hoyo con Wifi', 'El Abuelo de los Hoyos', 'El Hoyo Patrimonial', 'La Trampa del Colectivo', 'El Hoyo Sin Licitar',
+  'El Que Nadie Tapa', 'Hoyo VIP', 'El Hoyo de la Discordia', 'El Hoyo Turístico', 'La Olla del Vecino', 'El Hoyo Eterno'];
+const DESTINOS = [['📖', 'A escribir sus memorias'], ['🚦', 'A dirigir el tránsito en Pajaritos'], ['🦺', 'A tapar hoyos con el alcalde']];
 const BUB = {
   spawn: ['¡Alto ahí... ay, mi espalda!', '¡Deténgase en nombre de... eh... se me olvidó!', '¡Pare, pare! ¿Me puede esperar?', '¡Ese auto! ¿O era el otro?'],
+  bocina: ['¡Ay, qué susto!', '¡No me toque la bocina!', '¡Casi se me cae la gorra!', '¡Respeto a la autoridad... y a mis oídos!'],
   hoyo: ['¡Ay, mi espalda!', '¡¿Quién dejó este hoyo?!', '¡Llamen a la muni!', '¡Se me cayó la gorra al hoyo!'],
   sopaipa: ['¡Una sopaipa con pebre, porfa!', 'Pausa pa\'l cafecito', '¿Tiene mostaza?', 'Un completito y sigo...'],
   gps: ['¿Y esta calle pa\' dónde va?', '¿La derecha es la del lápiz?', 'Recalculando... recalculando...'],
@@ -499,11 +524,20 @@ addEventListener('keydown', e => {
   if (scene === 'play'){
     if (G.comic && ['Space', 'Enter'].includes(e.code)) skipComic();
     if (e.code === 'KeyP' || e.code === 'Escape') togglePause();
+    if (e.code === 'KeyH') bocina();
     if (e.code === 'KeyA') chooseTurn('L'); if (e.code === 'KeyW') chooseTurn('S'); if (e.code === 'KeyD') chooseTurn('R');
   } else if (e.code === 'Enter' || e.code === 'Space'){ const b = UI.find(b => b.main); if (b) b.fn(); }
 });
 addEventListener('keyup', e => keys[e.code] = false);
 document.addEventListener('visibilitychange', () => { if (document.hidden && scene === 'play' && !G.paused && G.state !== 'done') togglePause(); });
+function bocina(){
+  if (scene !== 'play' || !G.P || G.state !== 'run' || G.comic || G.hornCD > 0) return;
+  G.hornCD = 4; SFX.horn(); const P = G.P; let n = 0;
+  for (const c of G.cars) if (Math.hypot(c.x - P.vx, c.y - P.vy) < 28){ c.stun = Math.max(c.stun, 1.3); n++; }
+  for (const c of G.cops) if (!c.boss && c.state === 'chase' && Math.hypot(c.x - P.x, c.y - P.y) < 40){ blunder(c, 'bocina', 1.3); n++; }
+  if (G.L.cargo === 'gato' || (G.C.perfil === 'impaciente')){ damage('choque', 0.3); pop(G.L.cargo === 'gato' ? '¡MIAU! (no le gustó)' : '¡Shhh!', P.vx, P.vy - 4, '#ffb3b3', 15); }
+  else pop(n ? '¡PIIII! Se corrieron' : '¡PIIII!', P.vx, P.vy - 4, '#ffe14d', 16);
+}
 function togglePause(){ G.paused = !G.paused; }
 function chooseTurn(k){ if (!G.opts || !G.opts.cat[k]) return; G.choice = G.choice === k ? null : k; SFX.click(); }
 
@@ -530,6 +564,8 @@ function startLevel(i){
   setupRevuelta(i, st, r);
   G.decay = G.C.decay ? G.C.decay * 100 / G.par : 0;
   scene = 'play'; menuT = 0;
+  G.obra = null; G.obraOn = i % 3 === 1 && !/^ruta-/.test(window.COMUNA); G.hornCD = 0;
+  if (!GLOB.tuto){ GLOB.tuto = 1; saveGlob(); msg('👷 DON BACHE, CONSERJE DE SHILE', 3, 18, '#ffd23f', 100, 'Arrastra para cambiar de pista; FRENO abajo a la derecha'); msg('📯 ¡Prueba la BOCINA!', 3, 18, '#ffd23f', 100, 'Asusta a los pacos y abre paso... pero estresa al michi'); msg('⚙️ Opciones en la portada', 3, 18, '#ffd23f', 100, 'Viñetas cortas, modo tranquilo y más'); }
   msg(L.name, 2.2, 30, '#ffe14d', -60, `${L.frm} → ${L.to}`);
 }
 // ---------- Personajes del estallido: aliados (Negro Matapacos, Tía Pikachu, Pareman, Primera Línea) y el guanaco/zorrillo ----------
@@ -661,6 +697,15 @@ function updateMinistro(dt, run){
 }
 function updateMayor(dt, run){
   const P = G.P;
+  G.hornCD = Math.max(0, (G.hornCD || 0) - dt);
+  if (run && G.obraOn && !G.obra && G.gps.length > 4 && remaining() < G.L.best * 0.62){   // obra eterna: se cierra una calle de la ruta
+    G.obraOn = false;
+    const k = G.gps.findIndex((o, j) => j >= 2 && j < G.gps.length - 2 && ED[o.e].len > 30 && o.e !== P.e);
+    if (k >= 0){ const e = G.gps[k].e, ee = ED[e], p = pointAt(ee, ee.len / 2, 0); G.obra = { e, x:p.x, y:p.y };
+      const r = route(nodeAhead(P.e, P.dir), G.goal.n);
+      if (r && r.length){ G.gps = r; for (const o of r) G.routeSet.add(o.e); msg('🚧 ¡OBRA ETERNA!', 2.2, 22, '#ff9f43', 100, 'Cerraron ' + (ee.name || 'una calle') + ' (término: 2019). El GPS recalcula...'); }
+      else G.obra = null; } }
+  if (run && G.L.pacos){ G.pacoT = (G.pacoT === undefined ? 6 : G.pacoT) - dt; if (G.pacoT <= 0 && G.cops.length < 2){ G.pacoT = rnd(16, 24); spawnCop(null, null, '🚨 ¡Devuélvanos a nuestro colega! (te persiguen para «ayudar»)'); } }
   G.flash = Math.max(0, G.flash - dt); G.paint = Math.max(0, G.paint - dt);
   for (const m of G.mayor){
     m.bubT -= dt;
@@ -894,6 +939,7 @@ function update(dt){
     const rel = op.list.find(o => o.e === nx.e) ? op.list.find(o => o.e === nx.e).rel : Math.PI;
     if (Math.abs(rel) > 1.0 && P.v > 16 && run){ damage('curva', (P.v - 14) / 8); P.spin = 0.5; SFX.squeal(); pop(pick(['¡Derrape!', '¡Curva a lo loco!', '¡Uuuuy!']), P.vx, P.vy - 3, '#ffe14d', 16); if (G.L.cargo === 'gato') SFX.meow(); }
     if (run && G.decree && G.decree.k === 'noIzq' && rel < -0.6){ G.pen += 3; msg('¡VIOLASTE EL DECRETO!', 1.3, 22, '#ff6b6b', 140, 'Doblaste a la izquierda: +3 s'); }
+    if (run && G.obra && nx.e === G.obra.e && !G.obra.multa){ G.obra.multa = true; G.pen += 3; msg('🚧 ¡TE METISTE A LA OBRA ETERNA!', 1.6, 20, '#ff9f43', 120, 'Multa: +3 s (y los obreros siguen tomando once)'); }
     P.e = nx.e; P.dir = nx.dir; P.s = nx.dir > 0 ? over : ED[nx.e].len - over;
     G.choice = null;
     if (G.gps.length && G.gps[0].e === nx.e && G.gps[0].dir === nx.dir) G.gps.shift();
@@ -934,6 +980,8 @@ function update(dt){
         if (G.decree && G.decree.k === 'patrimonio'){ G.pen += 2; msg('¡DAÑASTE PATRIMONIO NACIONAL!', 1.3, 18, '#ffd23f', 140, '+2 s, por decreto'); }
         pop(pick(['¡PLOP!', '¡Chuta el hoyo!', '¡Auch!', '¡Mi suspensión!', `¡Hoyo ${GENT}!`, `¡Evento ${GENT}!`, '¡Otro evento!', '¡Ese evento era profundo!']), P.vx, P.vy - 3, '#ffe14d', 22);
         if (h.real) msg('HOYO REAL', 2.2, 18, '#ff9f43', 120, h.n + ' — ' + h.src);
+        else { if (h.apodo === undefined) h.apodo = Math.random() < 0.22 ? pick(APODOS) : ''; if (h.apodo) pop('«' + h.apodo + '» (apodo)', P.vx, P.vy - 7, '#9fd8ff', 14); }
+        h.veces = (h.veces || 0) + 1; h.r0 = h.r0 || h.r; if (h.veces >= 2 && h.r < h.r0 * 1.8){ h.r *= 1.25; pop('¡El hoyo te reconoció y creció!', P.vx, P.vy - 10, '#ff9f43', 14); }
         if (G.L.cargo === 'gato') SFX.meow();
       } else if (h.t === 'agua'){
         P.v *= 0.75; damage('agua'); SFX.splash(); G.fx.push({ k:'splash', x:P.vx, y:P.vy, t:0, life:0.7 });
@@ -1529,6 +1577,7 @@ function drawPlay(){
   }
   for (const f of G.foes){ const [x, y] = toScreen(f.x, f.y); if (y < -60 || y > H + 60) continue; tag(f.t === 'guanaco' ? 'GUANACO' : 'ZORRILLO', x, y + 34, CARAB, '#fff'); if (f.bubT > 0) bubble(f.bub, x, y - 34); }
   if (G.dog){ const [x, y] = toScreen(G.dog.x, G.dog.y); dogFig(x, y, 1.2); }
+  if (G.obra){ const [x, y] = toScreen(G.obra.x, G.obra.y); if (x > -60 && x < W + 60 && y > -80 && y < H + 60){ emoji('🚧', x - 16, y, 28); emoji('🚧', x + 16, y, 28); tag('OBRA ETERNA · TÉRMINO 2019', x, y + 26, '#ff9f43', '#1a1a1a'); } }
   for (const m of G.mayor){ const [x, y] = toScreen(m.x, m.y); if (x < -60 || x > W + 60 || y < -80 || y > H + 60) continue;
     MC = m.c || CFG; if (CFG.comuna) alcaldeFig(x, y); else mayorFig(x, y, m.t, m.lit); tag((MC.alcalde || ALC).toUpperCase(), x, y + 44, MC.color || '#ff8c1a', txtOn(MC.color || '#ff8c1a')); MC = CFG; if (m.bubT > 0) bubble(m.bub, x, y - 58, '#fff4e0'); }
   if (G.inaug){ const I = G.inaug, [x, y] = toScreen(I.mx, I.my);
@@ -1556,7 +1605,7 @@ function drawPlay(){
     if (f.k === 'fly'){ const u = f.t / f.life, [x, y] = toScreen(f.x + f.vx * f.t, f.y + f.vy * f.t); emoji(f.em, x, y - Math.sin(u * Math.PI) * 50, 22); } }
   if (G.L.rain) drawRain();
   ctx.restore();
-  drawHUD();
+  if (!G.postalNow) drawHUD();
 }
 function tag(s, x, y, bg, fg){ ctx.font = '900 10px Arial, sans-serif'; const w = ctx.measureText(s).width + 10; ctx.fillStyle = bg; ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.2; rr(x - w / 2, y - 8, w, 15, 4); ctx.fill(); ctx.stroke(); ctx.fillStyle = fg; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(s, x, y); }
 // Negro Matapacos: quiltro negro con pañoleta roja
@@ -1872,14 +1921,17 @@ function drawHUD(){
   if (G.ride){ const u = G.ride.t / 2.6; ctx.fillStyle = '#10151c'; ctx.fillRect(0, 0, W, H);
     const x = -260 + u * (W + 520); ctx.fillStyle = '#e8414c'; for (let k = 0; k < 3; k++){ rr(x - k * 150, H * 0.45, 140, 60, 14); ctx.fill(); ctx.fillStyle = '#9fd8ff'; for (let w = 0; w < 4; w++) ctx.fillRect(x - k * 150 + 12 + w * 32, H * 0.45 + 12, 22, 20); ctx.fillStyle = '#e8414c'; }
     ctx.fillStyle = '#555'; ctx.fillRect(0, H * 0.45 + 62, W, 6);
-    txt('LÍNEA 5', W / 2, H * 0.3, 30, '#e8414c'); txt(`Próxima estación: ${G.ride.to.n}`, W / 2, H * 0.62, 18, '#fff', 'center', true, W - 30);
+    txt(METRO_LINEA.toUpperCase(), W / 2, H * 0.3, 30, '#e8414c', 'center', true, W - 30); txt(`Próxima estación: ${G.ride.to.n}`, W / 2, H * 0.62, 18, '#fff', 'center', true, W - 30);
     ctx.font = '700 13px Arial'; ctx.fillStyle = '#ccd'; ctx.textAlign = 'center'; ctx.fillText('Pagaste con la Bip! · Los pacos no tienen tarjeta', W / 2, H * 0.68); }
+  // bocina
+  { const bx = W - 104, y = by - 58; UI.push({ x:bx, y, w:96, h:50, fn:bocina }); ctx.fillStyle = G.hornCD > 0 ? 'rgba(90,90,90,.75)' : 'rgba(255,190,40,.9)'; rr(bx, y, 96, 50, 14); ctx.fill(); ctx.strokeStyle = '#fff'; ctx.lineWidth = 2; ctx.stroke(); txt('📯 BOCINA', bx + 48, y + 25, 13, '#fff', 'center', true, 90); }
   // freno
   const bx = W - 104, bh = 84; UI.push({ x:bx, y:by, w:96, h:bh, id:'brake', hold:true });
   ctx.fillStyle = brakeHeld ? '#ff2a2a' : 'rgba(200,40,40,.85)'; rr(bx, by, 96, bh, 18); ctx.fill(); ctx.strokeStyle = '#fff'; ctx.lineWidth = 3; ctx.stroke();
   txt('FRENO', bx + 48, by + bh / 2, 17, '#fff');
   drawComic();
-  if (G.paused) drawPause();
+  if (G.postalNow){ G.postalNow = false; UI = []; txt('ESQUIVA HOYOS · ' + CNAME, W / 2, H - SAFE_B - 24, 16, '#ffd23f', 'center', true, W - 20); guardarImagen(cv, 'postal-' + window.COMUNA + '.png', 'Postal de ' + CNAME + ' en Esquiva Hoyos ' + URL_JUEGO); }
+  else if (G.paused) drawPause();
 }
 function drawPause(){
   UI = [];
@@ -1888,7 +1940,11 @@ function drawPause(){
   button('SEGUIR', W / 2, H * 0.45, 220, 56, '#7dff8a', togglePause, true);
   button('REINICIAR', W / 2, H * 0.45 + 72, 220, 50, '#ffd23f', () => startLevel(G.i));
   button('NIVELES', W / 2, H * 0.45 + 136, 220, 50, '#9fd8ff', () => { scene = 'levels'; menuT = 0; });
+  button('📸 POSTAL', W / 2, H * 0.45 + 200, 220, 46, '#ffb3e6', () => { G.postalNow = true; });
 }
+function guardarImagen(cnv, nombre, texto){ cnv.toBlob(b => { if (!b) return; const f = new File([b], nombre, { type:'image/png' });
+  if (navigator.canShare && navigator.canShare({ files:[f] })) navigator.share({ files:[f], text:texto }).catch(() => {});
+  else { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = nombre; document.body.appendChild(a); a.click(); a.remove(); } }, 'image/png'); }
 function button(label, x, y, w, h, col, fn, main){
   ctx.fillStyle = 'rgba(0,0,0,.35)'; rr(x - w / 2 + 3, y - h / 2 + 5, w, h, 14); ctx.fill();
   ctx.fillStyle = col; ctx.strokeStyle = '#1a1a1a'; ctx.lineWidth = 3; rr(x - w / 2, y - h / 2, w, h, 14); ctx.fill(); ctx.stroke();
@@ -1913,13 +1969,30 @@ function retoDe(fecha){   // mismo desafío para todos el mismo día: comuna + n
 const RETO_HOY = retoDe(hoyStr());
 const RETO = (() => { const q = new URLSearchParams(location.search).get('reto'); return q && q === RETO_HOY.fecha && RETO_HOY.c.s === window.COMUNA ? RETO_HOY : null; })();
 let RETO_ON = !!RETO, shareMsg = '', shareT = 0;
+function vecina(){ const yo = window.COMUNAS.find(c => c.s === window.COMUNA); if (!yo || !yo.la) return null;
+  return window.COMUNAS.filter(c => c.ok && c.s !== yo.s && c.la).sort((a, b) => Math.hypot(a.la - yo.la, a.lo - yo.lo) - Math.hypot(b.la - yo.la, b.lo - yo.lo))[0]; }
+function hacerTarjeta(){   // imagen 600×600 con el resultado, para compartir por WhatsApp
+  const c = document.createElement('canvas'); c.width = c.height = 600; const x = c.getContext('2d');
+  const g = x.createLinearGradient(0, 0, 0, 600); g.addColorStop(0, '#2b2f36'); g.addColorStop(1, '#3a4a5e'); x.fillStyle = g; x.fillRect(0, 0, 600, 600);
+  x.fillStyle = '#1a1a1a'; x.fillRect(0, 430, 600, 90); x.fillStyle = '#ffd23f'; for (let i = 0; i < 6; i++) x.fillRect(20 + i * 100, 470, 60, 8);
+  x.fillStyle = '#111'; x.beginPath(); x.ellipse(440, 476, 60, 18, 0, 0, Math.PI * 2); x.fill();
+  const T = (t, y, sz, col, w = 560) => { x.font = '900 ' + sz + 'px Arial'; while (x.measureText(t).width > w && sz > 12) x.font = '900 ' + (--sz) + 'px Arial'; x.textAlign = 'center'; x.lineWidth = sz / 5; x.strokeStyle = '#1a1a1a'; x.lineJoin = 'round'; x.strokeText(t, 300, y); x.fillStyle = col; x.fillText(t, 300, y); };
+  T('ESQUIVA HOYOS', 70, 56, '#ffd23f'); T(CNAME.toUpperCase(), 125, 30, '#9fd8ff'); T('«' + G.L.name + '»', 175, 28, '#fff');
+  T('⭐'.repeat(G.stars) + '☆'.repeat(3 - G.stars), 245, 54, '#ffd23f'); T('⏱ ' + fmtT(G.total) + '   🕳️ ' + G.hits + ' hoyos', 310, 34, '#fff');
+  if (G.destino) T('🎖️ El General se fue: ' + G.destino.toLowerCase(), 360, 20, '#ffb347'); else if (G.orgullo) T(ALC + ': "' + G.orgullo + '"', 360, 18, '#ffb347');
+  T('¿ME GANAS?', 410, 34, '#7dff8a'); T('papopapote.github.io/esquiva-hoyos', 565, 20, '#cde');
+  c.toBlob(b => { if (b) G.cardFile = new File([b], 'esquiva-hoyos.png', { type:'image/png' }); }, 'image/png');
+}
 function compartir(){
   const reto = RETO_ON && RETO_HOY.c.s === window.COMUNA && G.i === Math.min(RETO_HOY.lv, LV.length - 1) ? '📅 Desafío del día ' + RETO.fecha.slice(8) + '/' + RETO.fecha.slice(5, 7) + ': ' : '';
   const text = G.ok ? `${reto}Entregué «${G.L.name}» en ${CNAME} en ${fmtT(G.total)} ${'⭐'.repeat(G.stars)} y caí en ${G.hits} hoyos 🕳️🚗 ¿Me ganas?`
                     : `${reto}Los hoyos de ${CNAME} me ganaron en «${G.L.name}» 🕳️😵 ¿Tú puedes?`;
-  const url = URL_JUEGO + '?c=' + window.COMUNA + (reto ? '&reto=' + RETO_HOY.fecha : '');
-  if (navigator.share) navigator.share({ title:'Esquiva Hoyos', text, url }).catch(() => {});
-  else if (navigator.clipboard) navigator.clipboard.writeText(text + ' ' + url).then(() => { shareMsg = '¡Copiado! Pégalo donde quieras'; shareT = 2.5; }, () => { shareMsg = text; shareT = 4; });
+  const vec = G.ok && G.i === LV.length - 1 && !reto ? vecina() : null;
+  const text2 = text + (G.destino ? ' 🎖️ Mandé al General Bigotón ' + G.destino.toLowerCase() + '.' : '') + (vec ? ` ⚔️ Desafío a ${vec.n}: ¿esquivan más hoyos allá?` : '');
+  const url = URL_JUEGO + '?c=' + (vec ? vec.s : window.COMUNA) + (reto ? '&reto=' + RETO_HOY.fecha : '');
+  const files = G.cardFile && navigator.canShare && navigator.canShare({ files:[G.cardFile] }) ? [G.cardFile] : null;
+  if (navigator.share) navigator.share(files ? { files, text:text2 + ' ' + url } : { title:'Esquiva Hoyos', text:text2, url }).catch(() => {});
+  else if (navigator.clipboard) navigator.clipboard.writeText(text2 + ' ' + url).then(() => { shareMsg = '¡Copiado! Pégalo donde quieras'; shareT = 2.5; }, () => { shareMsg = text; shareT = 4; });
   else { shareMsg = text; shareT = 4; }
 }
 let RANK = null;   // [{s, n, v}] desde el contador público de GoatCounter (requiere "Allow adding visitor counts" en su configuración)
@@ -1996,14 +2069,23 @@ function drawShile(){
       ctx.font = '800 11px Arial'; ctx.fillStyle = on ? '#fff' : '#99a'; ctx.textAlign = 'left'; ctx.fillText(nm, x + 34, y + rh * 0.42, bw - 40);
       ctx.font = '600 9px Arial'; ctx.fillStyle = on ? '#cfe' : '#778'; ctx.fillText(d, x + 34, y + rh * 0.78, bw - 40); });
   } else {
-    const L = window.COMUNAS, cols = 5, bw = (W - 32 - 4 * 6) / cols, bh = Math.min(64, (bot - top - 60) / Math.ceil(L.length / cols) - 6), nv = L.filter(c => GLOB.album[c.s]).length;
+    const L = window.COMUNAS, cols = 5, bw = (W - 32 - 4 * 6) / cols, bh = Math.min(64, (bot - top - 110) / Math.ceil(L.length / cols) - 6), nv = L.filter(c => GLOB.album[c.s]).length;
     txt('Alcaldes vistos: ' + nv + ' / ' + L.length + '   ·   Decretos vividos: ' + Object.keys(GLOB.decretos).length + ' / ' + DECRETOS.length, W / 2, top + 4, 12, '#cde', 'center', true, W - 20);
     L.forEach((c, i) => { const x = 16 + (i % cols) * (bw + 6), y = top + 20 + Math.floor(i / cols) * (bh + 6), on = !!GLOB.album[c.s];
       ctx.fillStyle = on ? 'rgba(255,248,225,.95)' : 'rgba(30,36,46,.8)'; ctx.strokeStyle = on ? '#ffb347' : '#445'; ctx.lineWidth = 2; rr(x, y, bw, bh, 8); ctx.fill(); ctx.stroke();
       emoji(on ? (c.s === 'maipu' ? '💪' : (ALB_PROP[c.s] || '🎩')) : '❔', x + bw / 2, y + bh * 0.4, Math.min(24, bh * 0.45));
       ctx.font = '700 8px Arial'; ctx.fillStyle = on ? '#333' : '#889'; ctx.textAlign = 'center'; ctx.fillText(c.n, x + bw / 2, y + bh * 0.86, bw - 4); });
+    button('📲 STICKER DE MI ALCALDE', W / 2, H - SAFE_B - 96, 280, 40, '#ffb3e6', sticker);
   }
   button('VOLVER', W / 2, H - SAFE_B - 40, 180, 44, '#9fd8ff', () => { scene = 'levels'; menuT = 0; });
+}
+function sticker(){   // PNG con fondo transparente del alcalde de esta comuna (caricatura propia del juego)
+  ctx.save(); ctx.setTransform(KPX, 0, 0, KPX, 0, 0); ctx.clearRect(0, 0, W, H); MC = CFG;
+  ctx.save(); ctx.translate(W / 2 + (CFG.comuna ? 80 : 0), H / 2); ctx.scale(2, 2); if (CFG.comuna) alcaldeFig(0, 0); else mayorFig(0, 0, 'pala', false); ctx.restore();
+  tag(ALC.toUpperCase(), W / 2, H / 2 + 120, CFG.color || '#ff8c1a', txtOn(CFG.color || '#ff8c1a')); ctx.restore();
+  const c2 = document.createElement('canvas'); c2.width = c2.height = 512; const S = 360 * KPX;
+  c2.getContext('2d').drawImage(cv, (W / 2 - 180) * KPX, (H / 2 - 170) * KPX, S, S, 0, 0, 512, 512);
+  guardarImagen(c2, 'sticker-' + window.COMUNA + '.png', ALC + ' — caricatura del multiverso de SHILE (Esquiva Hoyos)');
 }
 function respaldo(){ const o = {}; for (let i = 0; i < localStorage.length; i++){ const k = localStorage.key(i); if (k.startsWith('eh2_')) o[k] = localStorage.getItem(k); }
   const code = btoa(unescape(encodeURIComponent(JSON.stringify(o))));
@@ -2109,6 +2191,7 @@ function drawIntro(){
   UI = []; menuBg();
   const L = LV[G.i], C = cargoDe(L);
   ctx.fillStyle = 'rgba(25,30,38,.94)'; ctx.strokeStyle = '#ffd23f'; ctx.lineWidth = 3; const y0 = SAFE_T + 40, ch = H - y0 - SAFE_B - 130; rr(16, y0, W - 32, ch, 18); ctx.fill(); ctx.stroke();
+  if (G.radio === undefined) G.radio = pick(RADIO); txt('📻 Radio SHILE: ' + G.radio, W / 2, y0 - 16, 11, '#9fd8ff', 'center', true, W - 20);
   emoji(C.ico === '🟠' ? '🍩' : C.ico, W / 2, y0 + 50, 56);
   txt(`NIVEL ${G.i + 1}: ${L.name.toUpperCase()}`, W / 2, y0 + 112, 22, '#ffd23f', 'center', true, W - 60);
   streetSign(`A: ${L.frm}  →  B: ${L.to}`, W / 2, y0 + 148, 12, W - 60);
@@ -2139,6 +2222,11 @@ function drawEnd(){
     if (G.bossDown) lines.push('🎖️ ¡Derrotaste al General Bigotón!'); else if (G.bossOn) lines.push('El General Bigotón conservó alguna medalla');
     if (G.L.cargo === 'gato' && G.escaped) lines.push(`El michi se arrancó ${G.escaped} ${G.escaped > 1 ? 'veces' : 'vez'}`);
     for (const l of lines){ ctx.font = '800 15px Arial'; ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.fillText(l, W / 2, y); y += 26; }
+    if (G.bossDown){ if (!G.destino){ ctx.font = '800 13px Arial'; ctx.fillStyle = '#ffd23f'; ctx.fillText('¿Qué hace ahora el General Bigotón?', W / 2, y); y += 10; const bw = (W - 52) / 3;
+        DESTINOS.forEach(([e, t], k) => { const bx = 20 + k * (bw + 6); ctx.fillStyle = 'rgba(255,210,63,.18)'; ctx.strokeStyle = '#ffd23f'; ctx.lineWidth = 1.5; rr(bx, y, bw, 40, 8); ctx.fill(); ctx.stroke(); emoji(e, bx + 14, y + 20, 16);
+          ctx.font = '700 9px Arial'; ctx.fillStyle = '#fff'; ctx.textAlign = 'left'; wrap(t, bw - 32, 9, 700).slice(0, 2).forEach((l, j) => ctx.fillText(l, bx + 26, y + 17 + j * 11)); UI.push({ x:bx, y, w:bw, h:40, fn:() => { G.destino = t; G.cardFile = null; G.cardReq = false; } }); });
+        y += 50; } else { txt('🎖️ El General se fue: ' + G.destino.toLowerCase(), W / 2, y, 13, '#ffb347', 'center', true, W - 50); y += 22; } }
+    if (!G.cardReq){ G.cardReq = true; try { hacerTarjeta(); } catch(e){} }
     if (!G.orgullo) G.orgullo = pick(ORGULLO);
     const fin = Object.assign({ feria:'🥚 ¡Huevos sanos para la abuela!', abrazo:'🤝 ¡Abrazo de Maipú! «¡Gloria al salvador de Chile!»', michi:'😻 ¡El michi tiene su churu!', torta:'🎂 ¡Feliz cumpleaños, tía!', compl:'🌭 ¡La galería feliz!', novia:'💒 ¡Sí, acepto!', sopa:'🟠 ¡Sopaipillas crocantes!', noche:'😼 Michi rescatado y pacos perdidos' }, CFG.fin || {})[G.L.id];
     y += 8; txt(fin, W / 2, y, 18, '#ffd23f', 'center', true, W - 60);

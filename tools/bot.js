@@ -8,7 +8,7 @@
     for (let n = 0; n < 400; n++){
       const G = EH.G;
       if (G.state === 'done' || steps > 60 * 900){
-        out.push(`nivel ${li + 1} ${G.L.name}: ${G.ok ? 'OK' : 'FALLA'} t=${Math.round(G.t || 0)}s pen=${G.pen} hoyos=${G.hits} km=${(G.L.best / 1000).toFixed(1)}${G.ok ? '' : ' (' + (G.why || 'tiempo de prueba agotado; a ' + Math.round(Math.hypot(G.goal.x - G.P.x, G.goal.y - G.P.y)) + ' m de la meta, gps ' + G.gps.length + ', calle ' + EH.ED[G.P.e].name + ', v ' + G.P.v.toFixed(1)) + ')'}`);
+        out.push(`nivel ${li + 1} ${G.L.name}: ${G.ok ? 'OK' : 'FALLA'} t=${Math.round(G.t || 0)}s pen=${G.pen} hoyos=${G.hits} km=${(G.L.best / 1000).toFixed(1)}${G.obra ? " obra" : ""}${G.ok ? '' : ' (' + (G.why || 'tiempo de prueba agotado; a ' + Math.round(Math.hypot(G.goal.x - G.P.x, G.goal.y - G.P.y)) + ' m de la meta, gps ' + G.gps.length + ', calle ' + EH.ED[G.P.e].name + ', v ' + G.P.v.toFixed(1)) + ')'}`);
         if (braking){ key('Space', false); braking = false; }
         li++; if (li >= Math.min(window.MAIPU.levels.length, +(new URLSearchParams(location.search).get('n') || 99))){ done(); return; } start(); break;
       }

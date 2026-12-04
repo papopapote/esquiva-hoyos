@@ -33,13 +33,14 @@
   },
   {
    "id": "globos",
-   "name": "Globos del cumpleaños",
+   "name": "El paco perdido",
    "frm": "Estadio San Joaquín Oriente",
    "to": "Parroquia Santa Cristina",
    "cargo": "especial",
-   "em": "🎈",
-   "lab": "GLOBOS INFLADOS",
-   "failmsg": "Reventaron todos. Fiesta fome."
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "tele",
@@ -114,7 +115,7 @@
    "hamster": "El hámster del curso pasa el fin de semana en Parque Intercomunal Victor Jara. Lo recoges en Metro Carlos Valdovinos.",
    "tortuga": "La tortuga de la familia tiene hora en Metro Rodrigo de Araya. Por primera vez en su vida va apurada.",
    "pollitos": "Los pollitos de la clase de ciencias van de Persa Departamental 100 a Parque La Castrina. Pío, pío, ¡cuidado con los baches!",
-   "globos": "El cumpleaños es en Parroquia Santa Cristina y los globos están en Estadio San Joaquín Oriente. Con cada choque revienta uno.",
+   "globos": "Un paco se perdió persiguiendo a un michi y terminó en Estadio San Joaquín Oriente. Llévalo a Parroquia Santa Cristina, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "tele": "La final es hoy y la tele nueva está en Ilustre Municipalidad de San Joaquín. Llévala a Iglesia Visión Mundial para la Familia sin trizarla.",
    "propia": "El circo municipal empieza en Parque Maihue y el conejo del mago está en Parque Isabel Riquelme. Sin conejo no hay magia.",
    "puesto": "Alcalde Labra-Cadabra instaló su puesto \"CIRCO MUNICIPAL\" en Parque Avenida Estadio y se le acabó la mercadería. Llévala desde Feria La Castrina: \"¡Damas y caballeros, el hoyo invisible!\""
@@ -124,7 +125,7 @@
    "hamster": "🐹 ¡Hámster de vacaciones! 🎩",
    "tortuga": "🐢 ¡La tortuga más rápida de San Joaquín! 🎩",
    "pollitos": "🐣 ¡Pollitos a salvo! 🎩",
-   "globos": "🎈 ¡Fiesta con globos! 🎩",
+   "globos": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "tele": "📺 ¡A ver la final! 🎩",
    "propia": "🐇 ¡Ta-dá! 🎩",
    "puesto": "🎪 ¡Puesto abastecido! 🎩"

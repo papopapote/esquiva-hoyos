@@ -32,14 +32,15 @@
   },
   {
    "id": "abuela",
-   "name": "La abuela al bingo",
+   "name": "El paco perdido",
    "frm": "Cenco El Llano",
    "to": "Iglesia Ministerio Familiar Cristiano",
    "cargo": "especial",
-   "rush": true,
-   "em": "👵",
-   "lab": "PACIENCIA DE LA ABUELA",
-   "failmsg": "La abuela se fue en micro y te retó."
+   "rush": false,
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "guagua",
@@ -116,7 +117,7 @@
    "pez": "El pez dorado se cambia de casa: de Metro Lo Vial a Parque Intercomunal Victor Jara. Cada hoyo bota agua de la pecera.",
    "quiltro": "Un quiltro de Metro Ciudad del Niño fue adoptado y su nueva familia lo espera en Parque Llano Subercaseaux. Se marea en las curvas.",
    "loro": "Lleva al loro de Metro Bío Bío a Metro San Miguel. Ya aprendió a decir \"¡hoyo!\" y \"¡Alcaldesa Bown-Letreros!\".",
-   "abuela": "El bingo de la parroquia empieza en Iglesia Ministerio Familiar Cristiano y la abuela está en Cenco El Llano. Si llega tarde, pierde el cartón ganador.",
+   "abuela": "Un paco se perdió persiguiendo a un michi y terminó en Cenco El Llano. Llévalo a Iglesia Ministerio Familiar Cristiano, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "guagua": "La guagua por fin se durmió en Metro El Llano. Llévala a Metro Departamental sin despertarla: cada hoyo es un riesgo.",
    "propia": "San Miguel venció al dragón, pero quedó un dragoncito guagua en Paseo Vial. Llévalo al refugio en Parque Inundable Víctor Jara.",
    "puesto": "Alcaldesa Bown-Letreros instaló su puesto \"SAN MIGUEL VS. EL DRAGÓN\" en Ilustre Municipalidad de San Miguel y se le acabó la mercadería. Llévala desde Espacio Urbano Gran Avenida: \"¡Derroto al dragón del bache!\""
@@ -126,7 +127,7 @@
    "pez": "🐠 ¡Pez feliz en su nueva casa! 🪧",
    "quiltro": "🐶 ¡Quiltro con familia nueva! 🪧",
    "loro": "🦜 ¡Loro entregado (y hablando)! 🪧",
-   "abuela": "👵 ¡BINGO! 🪧",
+   "abuela": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "guagua": "👶 ¡Siguió durmiendo! 🪧",
    "propia": "🐉 ¡Dragoncito a salvo! 🪧",
    "puesto": "🐉 ¡Puesto abastecido! 🪧"

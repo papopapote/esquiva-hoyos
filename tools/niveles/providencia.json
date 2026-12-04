@@ -32,13 +32,14 @@
   },
   {
    "id": "piano",
-   "name": "El piano del colegio",
+   "name": "El paco perdido",
    "frm": "Metro Pedro de Valdivia",
    "to": "Parque Inés de Suárez",
    "cargo": "especial",
-   "em": "🎹",
-   "lab": "PIANO AFINADO",
-   "failmsg": "El piano sonó como gato con hipo."
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "maqueta",
@@ -115,7 +116,7 @@
    "sillon": "La tía se cambia de casa: el sillón va de Metro Inés de Suárez a Parque Uruguay en el techo.",
    "plantas": "La vecina se cambió a Parque República de Ecuador y sus plantas siguen en Metro Salvador. Que no se caiga la tierra.",
    "trofeo": "El equipo del barrio salió campeón. Lleva la copa de Metro Los Leones a Parque Balmaceda para la celebración.",
-   "piano": "El acto del colegio es en Parque Inés de Suárez y el piano viene desde Metro Pedro de Valdivia. Cada hoyo lo desafina.",
+   "piano": "Un paco se perdió persiguiendo a un michi y terminó en Metro Pedro de Valdivia. Llévalo a Parque Inés de Suárez, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "maqueta": "La maqueta del sistema solar se entrega hoy en Parque Bustamante. Está en Metro Manuel Montt: ¡que no se caiga Saturno!",
    "propia": "Se juega la Batalla del Anticucho en Patio Bellavista. Llévalos calentitos desde Museo Nacional de Bomberos de Chile.",
    "puesto": "Alcalde Bellolio-Pincho instaló su puesto \"DIVINA PROVIDENCIA\" en Museo del Hongo y se le acabó la mercadería. Llévala desde Mini Market Matin: \"¡Que la Providencia tape este hoyo!\""
@@ -125,7 +126,7 @@
    "sillon": "🛋️ ¡Sillón instalado! 🍢",
    "plantas": "🪴 ¡Plantas felices! 🍢",
    "trofeo": "🏆 ¡Campeones! 🍢",
-   "piano": "🎹 ¡Concierto afinado! 🍢",
+   "piano": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "maqueta": "🪐 ¡Nota 7! 🍢",
    "propia": "🍢 ¡Anticucho nota 7! 🍢",
    "puesto": "😇 ¡Puesto abastecido! 🍢"

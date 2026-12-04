@@ -32,14 +32,15 @@
   },
   {
    "id": "abuela",
-   "name": "La abuela al bingo",
+   "name": "El paco perdido",
    "frm": "Metro Zapadores",
    "to": "Parque Vespucio Norte",
    "cargo": "especial",
-   "rush": true,
-   "em": "👵",
-   "lab": "PACIENCIA DE LA ABUELA",
-   "failmsg": "La abuela se fue en micro y te retó."
+   "rush": false,
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "guagua",
@@ -116,7 +117,7 @@
    "pez": "El pez dorado se cambia de casa: de Metro Einstein a Parque Mahuidahue. Cada hoyo bota agua de la pecera.",
    "quiltro": "Un quiltro de Metro Dorsal fue adoptado y su nueva familia lo espera en Parque Metropolitano de Santiago. Se marea en las curvas.",
    "loro": "Lleva al loro de Metro Cerro Blanco a Parque Central. Ya aprendió a decir \"¡hoyo!\" y \"¡Alcalde Farmacius Popular!\".",
-   "abuela": "El bingo de la parroquia empieza en Parque Vespucio Norte y la abuela está en Metro Zapadores. Si llega tarde, pierde el cartón ganador.",
+   "abuela": "Un paco se perdió persiguiendo a un michi y terminó en Metro Zapadores. Llévalo a Parque Vespucio Norte, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "guagua": "La guagua por fin se durmió en Metro Patronato. Llévala a Antigua tumba Víctor Jara sin despertarla: cada hoyo es un riesgo.",
    "propia": "La once popular necesita una sandía gigante de Museo Histórico Dominico. Llévala entera a Galería Histórica del Regimiento Buin.",
    "puesto": "Alcalde Farmacius Popular instaló su puesto \"RECOLETA RECOLECTA\" en Tumba Violeta Parra y se le acabó la mercadería. Llévala desde Mercado de Abastos Tirso de Molina: \"¡Recolecto todo, hasta los hoyos!\""
@@ -126,7 +127,7 @@
    "pez": "🐠 ¡Pez feliz en su nueva casa! 💊",
    "quiltro": "🐶 ¡Quiltro con familia nueva! 💊",
    "loro": "🦜 ¡Loro entregado (y hablando)! 💊",
-   "abuela": "👵 ¡BINGO! 💊",
+   "abuela": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "guagua": "👶 ¡Siguió durmiendo! 💊",
    "propia": "🍉 ¡Sandía popular, a precio popular! 💊",
    "puesto": "♻ ¡Puesto abastecido! 💊"

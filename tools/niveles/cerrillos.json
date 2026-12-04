@@ -26,10 +26,14 @@
   },
   {
    "id": "compl",
-   "name": "Completos para el partido",
+   "name": "El paco perdido",
    "frm": "Feria El Mirador",
    "to": "Parque Lo Errázuriz",
-   "cargo": "completos"
+   "cargo": "especial",
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "torta",
@@ -104,7 +108,7 @@
    "sopa": "Llueve sobre el ex aeródromo y el alcalde pidió refuerzos... de sopaipillas. Llévalas crocantes desde la Muni al Centro de Arte Contemporáneo. Ojo con los charcos.",
    "noche": "De noche, un michi se subió a la Línea 6 creyéndose piloto. Llévalo del Metro Cerrillos al Parque Bicentenario. A mitad de camino aparece el JEFE FINAL: el General Bigotón.",
    "novia": "La novia se quedó dormida en Feria Libre Portal Oeste. El novio espera en Iglesia Cristo Tu Única Esperanza y se le acaba la paciencia. Hora punta en Cerrillos: ¡suerte!",
-   "compl": "Hay partido en Parque Lo Errázuriz y la galería quiere completos de Feria El Mirador. Se enfrían con el tiempo y con los charcos.",
+   "compl": "Un paco se perdió persiguiendo a un michi y terminó en Feria El Mirador. Llévalo a Parque Lo Errázuriz, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "torta": "La tía cumple 80 en Parque San Luis de Orione y llevas la torta de 3 pisos desde Museo Nacional Aeronáutico y del Espacio. Cada hoyo y cada choque la desarman.",
    "propia": "El museo de aviación necesita la maqueta para la expo. Llévala de Barco Pirata a Museo Tradicional José Morales: los hoyos le arrancan las alas.",
    "puesto": "Alcalde Johnny Gallitez instaló su puesto \"EXPEDICIÓN A LOS CERRILLOS\" en Parque El Pajonal y se le acabó la mercadería. Llévala desde Feria San Martín: \"¡Hicimos cumbre en un cerrillo de 2 metros!\""
@@ -114,7 +118,7 @@
    "sopa": "🟠 ¡Sopaipillas crocantes con aterrizaje perfecto!",
    "noche": "😼 ¡Michi aterrizado y General sin medallas!",
    "novia": "💒 ¡Sí, acepto! 🐓",
-   "compl": "🌭 ¡Completos calientes y con palta! 🐓",
+   "compl": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "torta": "🎂 ¡Feliz cumpleaños, tía! 🐓",
    "propia": "✈️ ¡Aterrizaje perfecto! 🐓",
    "puesto": "⛰ ¡Puesto abastecido! 🐓"

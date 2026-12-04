@@ -33,13 +33,14 @@
   },
   {
    "id": "churrasco",
-   "name": "Churrascos con palta",
+   "name": "El paco perdido",
    "frm": "Mall del Microempresario",
    "to": "Parque Raúl Hernandez Urra",
    "cargo": "especial",
-   "em": "🍔",
-   "lab": "PALTA EN SU LUGAR",
-   "failmsg": "La palta quedó en el asiento."
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "calzones",
@@ -125,7 +126,7 @@
    "kuchen": "La vecina mandó un kuchen de Estación San Bernardo para la reunión de la junta de vecinos en Parque Metropolitano Sur Cerro Chena.",
    "empanadas": "Domingo de empanadas: salen de Estación Maestranza y la familia espera en Parque Colón. Se enfrían rápido.",
    "chori": "Es el clásico en Parque Martín de Solís. Los choripanes salen de Estación Freire: ¡rápido, que parte el partido!",
-   "churrasco": "Pedido de churrascos con palta de Mall del Microempresario a Parque Raúl Hernandez Urra. Si saltas un hoyo, la palta se escapa.",
+   "churrasco": "Un paco se perdió persiguiendo a un michi y terminó en Mall del Microempresario. Llévalo a Parque Raúl Hernandez Urra, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "calzones": "La tía frió calzones rotos en Mallplaza Sur para el té de Parque Cerro Las Alamedas. Ojo con el azúcar flor.",
    "propia": "El perro rescatista necesita su barrilito en Parque Villa Maestranza. Está en Homenaje a Don Domingo Eyzaguirre Arechavala, recién llenado.",
    "puesto": "Alcalde White A-y-B instaló su puesto \"RESCATE SAN BERNARDO\" en Parque Ernesto Merino y se le acabó la mercadería. Llévala desde Feria Marcelino Lorca Ferrada: \"¡El perro San Bernardo rescata conductores!\""
@@ -135,7 +136,7 @@
    "kuchen": "🍰 ¡Kuchen para la junta! 🅰️",
    "empanadas": "🥟 ¡Empanadas calientitas! 🅰️",
    "chori": "🥪 ¡Choripán y gol! 🅰️",
-   "churrasco": "🍔 ¡Churrasco palta-tomate! 🅰️",
+   "churrasco": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "calzones": "🍩 ¡Calzones rotos para el té! 🅰️",
    "propia": "🐕 ¡Rescate perfecto! 🅰️",
    "puesto": "🐕 ¡Puesto abastecido! 🅰️"

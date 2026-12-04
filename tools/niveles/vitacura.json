@@ -35,13 +35,14 @@
   },
   {
    "id": "bici",
-   "name": "La bici del cartero",
+   "name": "El paco perdido",
    "frm": "Sendero de las Esculturas",
    "to": "Parque de Negocios Lo Recabarren",
    "cargo": "especial",
-   "em": "🚲",
-   "lab": "BICI SIN PINCHAR",
-   "failmsg": "Se pinchó la otra rueda."
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "novia",
@@ -125,7 +126,7 @@
    "te": "El termo de té va de Ilustre Municipalidad de Vitacura a la once de Parque Vespucio Oriente. Llueve: que llegue calientito.",
    "pruebas": "El profe corrigió las pruebas en Museo Judío Alemán de Santiago y la reunión de apoderados es en Parque Monseñor Escrivá de Balaguer. ¡Que no se vuelen!",
    "celular": "Tu primo dejó el celular en Parque Estoril y lo necesita en Parque Cuauhtémoc. Le queda poca batería.",
-   "bici": "Al cartero se le pinchó la rueda. Lleva su bici de Sendero de las Esculturas a Parque de Negocios Lo Recabarren.",
+   "bici": "Un paco se perdió persiguiendo a un michi y terminó en Sendero de las Esculturas. Llévalo a Parque de Negocios Lo Recabarren, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "novia": "La novia se quedó dormida en Parque Bicentenario. El novio espera en Parroquia San Juan Apóstol y se le acaba la paciencia. Hora punta en Vitacura: ¡suerte!",
    "propia": "Vita-Cura necesita su batido de vitaminas en Museo de Historia Natural 'Flaminio Ruiz'. Llévalo de Museo Ralli sin derramar.",
    "puesto": "Alcaldesa Merino-Sáquela instaló su puesto \"VITA-CURA: VITAMINAS\" en Museo de la Moda y se le acabó la mercadería. Llévala desde Pausa Pasteur: \"¡Vitamina C para la calle!\""
@@ -135,7 +136,7 @@
    "te": "🫖 ¡Once con té calentito! 🧹",
    "pruebas": "📄 ¡Todos aprobados! 🧹",
    "celular": "📱 ¡Con 1% de batería! 🧹",
-   "bici": "🚲 ¡Cartero sobre ruedas! 🧹",
+   "bici": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "novia": "💒 ¡Sí, acepto! 🧹",
    "propia": "🥤 ¡Vitamina C para todos! 🧹",
    "puesto": "🍊 ¡Puesto abastecido! 🧹"

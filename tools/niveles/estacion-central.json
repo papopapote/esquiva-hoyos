@@ -25,11 +25,15 @@
   },
   {
    "id": "torta2",
-   "name": "La torta en hora punta",
+   "name": "El paco perdido",
    "frm": "Estación Central",
    "to": "Parque Bernardo Leighton",
-   "cargo": "torta",
-   "rush": true
+   "cargo": "especial",
+   "rush": false,
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "helado",
@@ -106,7 +110,7 @@
    "sopa": "Llueve en Estación Central y en el Persa Estación salieron sopaipillas recién fritas. Llévalas crocantes al Museo Artequin. Charcos, buses y pasos bajo nivel: ¡ojo!",
    "noche": "De noche, el michi mascota de la USACH se fue de carrete y lo esperan en el Estadio Las Rejas. Pacos, guanaco... y el JEFE FINAL: el General Bigotón.",
    "compl2": "Llueve en Estación Central y en Parque del Cristo esperan completos de Metro San Alberto Hurtado. La lluvia los enfría el doble.",
-   "torta2": "Matrimonio en Parque Bernardo Leighton y la torta sale de Estación Central en plena hora punta. ¡Que llegue entera!",
+   "torta2": "Un paco se perdió persiguiendo a un michi y terminó en Estación Central. Llévalo a Parque Bernardo Leighton, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "helado": "Hace 34 grados en Estación Central. Lleva los helados de Espacio Urbano Las Rejas a Parque Central Alameda Bernardo O'Higgins antes de que sean jugo.",
    "propia": "El toldo azul de Alcalde Pelukín Vallejos se quedó sin calcetines ni cargadores. Lleva las cajas de Museo Jedimar a Cub de Rayuela la Estrella Roja antes de que cierre el comercio.",
    "puesto": "Alcalde Pelukín Vallejos instaló su puesto \"TODO A LUCA\" en Museo del Automóvil y se le acabó la mercadería. Llévala desde Importaciones Gallarda: \"¡A luca, a luca, llévelo!\""
@@ -116,7 +120,7 @@
    "sopa": "🟠 ¡Sopaipillas crocantes en el Artequin!",
    "noche": "😼 ¡Michi universitario rescatado!",
    "compl2": "🌭 ¡Calientitos pese a la lluvia! ✂️",
-   "torta2": "🎂 ¡Torta entera y novios felices! ✂️",
+   "torta2": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "helado": "🍦 ¡Heladitos para todos! ✂️",
    "propia": "📦 ¡Todo a luca otra vez! ✂️",
    "puesto": "🧦 ¡Puesto abastecido! ✂️"

@@ -33,14 +33,15 @@
   },
   {
    "id": "confort",
-   "name": "El confort de emergencia",
+   "name": "El paco perdido",
    "frm": "Metro El Golf",
    "to": "Parque Vespucio Oriente",
    "cargo": "especial",
-   "rush": true,
-   "em": "🧻",
-   "lab": "ROLLOS EN LA BOLSA",
-   "failmsg": "Se desarmaron los rollos por toda la calle."
+   "rush": false,
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "gas",
@@ -118,7 +119,7 @@
    "panpascua": "El pan de Pascua de Metro Escuela Militar es para la cena en Parque Titanium. Que no se le caigan las frutas confitadas.",
    "chocolates": "Hoy es el día del amor. Los chocolates van de Metro Manquehue a Parque Avenida Presidente Errázuriz antes de que se derritan.",
    "mariachis": "Serenata sorpresa en Parque Brasilia. Los mariachis van en el auto desde Metro Hernando de Magallanes y no pueden llegar tarde.",
-   "confort": "Emergencia en Parque Vespucio Oriente: se acabó el papel. Lleva el paquete de Metro El Golf. ¡Urgente!",
+   "confort": "Un paco se perdió persiguiendo a un michi y terminó en Metro El Golf. Llévalo a Parque Vespucio Oriente, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "gas": "Hace frío y en Parque Araucano se acabó el gas. Lleva el balón desde Metro Alcántara, bien amarrado.",
    "propia": "El Conde perdió a su mascota en Museo de Ilusiones y Ciencia. Llévala al castillo en Monumento Ecuestre al Libertador General antes de que salga el sol.",
    "puesto": "Alcaldesa San Martín-Salgan instaló su puesto \"CASTILLO DEL CONDE\" en Museo Militar y se le acabó la mercadería. Llévala desde All Food Market: \"¡Bienvenidos a mi castillo... salgan de mi castillo!\""
@@ -128,7 +129,7 @@
    "panpascua": "🍞 ¡Pan de Pascua entero! 🚪",
    "chocolates": "🍫 ¡Amor con chocolate! 🚪",
    "mariachis": "🎺 ¡Ay, ay, ay, ay! 🚪",
-   "confort": "🧻 ¡Emergencia resuelta! 🚪",
+   "confort": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "gas": "🔥 ¡Calefacción para todos! 🚪",
    "propia": "🦇 ¡Bienvenido al castillo... ahora sálgase! 🚪",
    "puesto": "🏰 ¡Puesto abastecido! 🚪"

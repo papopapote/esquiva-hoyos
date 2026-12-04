@@ -25,10 +25,14 @@
   },
   {
    "id": "torta",
-   "name": "La torta de la tía",
+   "name": "El paco perdido",
    "frm": "Parque Óscar Castro",
    "to": "Parque de la Alegría",
-   "cargo": "torta"
+   "cargo": "especial",
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "sopa",
@@ -101,7 +105,7 @@
    "feria": "La abuela necesita una docena de huevos de Feria Condell y los espera en Parque Metropolitano Cerros de Renca. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran!",
    "novia": "La novia se quedó dormida en Feria Las Margaritas. El novio espera en Iglesia del Señor de Renca y se le acaba la paciencia. Hora punta en Renca: ¡suerte!",
    "compl": "Hay partido en Estadio Los Tilos y la galería quiere completos de Feria Bulnes. Se enfrían con el tiempo y con los charcos.",
-   "torta": "La tía cumple 80 en Parque de la Alegría y llevas la torta de 3 pisos desde Parque Óscar Castro. Cada hoyo y cada choque la desarman.",
+   "torta": "Un paco se perdió persiguiendo a un michi y terminó en Parque Óscar Castro. Llévalo a Parque de la Alegría, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "sopa": "Llueve en Renca: tiempo de sopaipillas. Llévalas crocantes de Parque Las Palmeras a Iglesia de San Joaquín. Ojo con las calles que se anegan.",
    "propia": "Las letras del cerro fueron a pintura. Llévalas de Letrero de Renca a Parque Los Helechos sin perder ninguna: ¡Renca la lleva!",
    "puesto": "Alcalde Castro-Cartel instaló su puesto \"RENCA LA _ _ _ _ _\" en Parque Lo Varas y se le acabó la mercadería. Llévala desde Feria Chilectra: \"¡Vendo letras usadas del cartel del cerro!\""
@@ -111,7 +115,7 @@
    "feria": "🥚 ¡Huevos sanos para la abuela! 🪧",
    "novia": "💒 ¡Sí, acepto! 🪧",
    "compl": "🌭 ¡Completos calientes y con palta! 🪧",
-   "torta": "🎂 ¡Feliz cumpleaños, tía! 🪧",
+   "torta": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "sopa": "🟠 ¡Sopaipillas crocantes! 🪧",
    "propia": "🔤 ¡RENCA LA LLEVA, completito! 🪧",
    "puesto": "⛰ ¡Puesto abastecido! 🪧"

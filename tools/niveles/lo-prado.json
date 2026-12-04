@@ -34,14 +34,15 @@
   },
   {
    "id": "celular",
-   "name": "El celular olvidado",
+   "name": "El paco perdido",
    "frm": "Metro Neptuno",
    "to": "Metro Las Rejas",
    "cargo": "especial",
-   "rush": true,
-   "em": "📱",
-   "lab": "BATERÍA",
-   "failmsg": "Se apagó. Tu primo perdió la racha."
+   "rush": false,
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "bici",
@@ -118,7 +119,7 @@
    "frutillas": "Frutillas recién llegadas a Metro Las Rejas. Llévalas a Municipalidad de Lo Prado sin machucarlas.",
    "te": "El termo de té va de Metro Lo Prado a la once de Metro Neptuno. Llueve: que llegue calientito.",
    "pruebas": "El profe corrigió las pruebas en Parque de los Niños y la reunión de apoderados es en Templo Lo Prado. ¡Que no se vuelen!",
-   "celular": "Tu primo dejó el celular en Metro Neptuno y lo necesita en Metro Las Rejas. Le queda poca batería.",
+   "celular": "Un paco se perdió persiguiendo a un michi y terminó en Metro Neptuno. Llévalo a Metro Las Rejas, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "bici": "Al cartero se le pinchó la rueda. Lleva su bici de Feria Nº 1 Las Torres a Templo Lo Prado.",
    "propia": "Una oveja del prado se arrancó a Metro San Pablo. Devuélvela a Parque Santiago Bueras antes de que se coma las plazas.",
    "puesto": "Alcalde Guaudo Ríos instaló su puesto \"UN PRADO DE VERDAD\" en Parque Neptuno y se le acabó la mercadería. Llévala desde Feria Nº 1 Las Torres: \"¡Aquí pastan las vacas, como debe ser!\""
@@ -128,7 +129,7 @@
    "frutillas": "🍓 ¡Frutillas con crema! 🐶",
    "te": "🫖 ¡Once con té calentito! 🐶",
    "pruebas": "📄 ¡Todos aprobados! 🐶",
-   "celular": "📱 ¡Con 1% de batería! 🐶",
+   "celular": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "bici": "🚲 ¡Cartero sobre ruedas! 🐶",
    "propia": "🐑 ¡Beee-nvenida a casa! 🐶",
    "puesto": "🐄 ¡Puesto abastecido! 🐶"

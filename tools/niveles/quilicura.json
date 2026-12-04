@@ -25,13 +25,14 @@
   },
   {
    "id": "helado",
-   "name": "Helados antes que se derritan",
+   "name": "El paco perdido",
    "frm": "Mall Arauco Quilicura",
    "to": "Parque Central",
    "cargo": "especial",
-   "em": "🍦",
-   "lab": "HELADO SIN DERRETIR",
-   "failmsg": "Llegó una sopa de helado."
+   "em": "👮",
+   "lab": "PACIENCIA DEL PACO",
+   "failmsg": "El paco se bajó a pedir indicaciones y se perdió de nuevo.",
+   "pacos": true
   },
   {
    "id": "pizza",
@@ -108,7 +109,7 @@
    "michi": "Un michi se arrancó en Metro Ferrocarril y su dueña lo espera en Parque Wilson Henríquez con un churu. Si frenas fuerte o chocas, se asusta... y salta del auto.",
    "compl2": "Llueve en Quilicura y en Parque Teniente Merino esperan completos de Metro Plaza Quilicura. La lluvia los enfría el doble.",
    "torta2": "Matrimonio en Parque Villa Recsa y la torta sale de Metro Los Libertadores en plena hora punta. ¡Que llegue entera!",
-   "helado": "Hace 34 grados en Quilicura. Lleva los helados de Mall Arauco Quilicura a Parque Central antes de que sean jugo.",
+   "helado": "Un paco se perdió persiguiendo a un michi y terminó en Mall Arauco Quilicura. Llévalo a Parque Central, donde lo espera su patrulla. Sus colegas te persiguen... para «ayudar».",
    "pizza": "La familia espera la pizza en Parque Central Lo Campino. Sale calientita de Ilustre Municipalidad de Quilicura: si se ladea, el queso se va pa un lado.",
    "propia": "Alcaldesa Bobadilla-Viral quiere ponerle una curita a cada hoyo. Lleva la caja gigante de Parque El Mañío a Parque Las torres Norte.",
    "puesto": "Alcaldesa Bobadilla-Viral instaló su puesto \"QUILI-CURITAS\" en Mimbres Teresa San Ignacio y se le acabó la mercadería. Llévala desde Easton Outlet Mall: \"¡Le pongo una curita a cada hoyo!\""
@@ -118,7 +119,7 @@
    "michi": "😺 ¡Michi en casa y con su churu! 📱",
    "compl2": "🌭 ¡Calientitos pese a la lluvia! 📱",
    "torta2": "🎂 ¡Torta entera y novios felices! 📱",
-   "helado": "🍦 ¡Heladitos para todos! 📱",
+   "helado": "👮 ¡Paco devuelto! Te dieron las gracias... y un parte de cortesía.",
    "pizza": "🍕 ¡Pizza perfecta! 📱",
    "propia": "🩹 ¡Hoyos curados! 📱",
    "puesto": "🩹 ¡Puesto abastecido! 📱"
