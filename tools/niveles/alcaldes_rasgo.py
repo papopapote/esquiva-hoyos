@@ -119,14 +119,15 @@ for slug, f in MEME.items():
 print('memes', len(MEME))
 
 # Gentilicio para los gritos al pasar por un hoyo ("¡Hoyo sanbernardino!", "¡Evento sanbernardino!") — 2026-12-03
-GENT = {'santiago': 'santiaguino', 'cerrillos': 'cerrillano', 'estacion-central': 'estacioncentralino', 'quinta-normal': 'quintanormalino',
- 'pudahuel': 'pudahuelino', 'padre-hurtado': 'padrehurtadino', 'lo-espejo': 'loespejino', 'pedro-aguirre-cerda': 'pedroaguirrecerdino',
+GENT = {   # fuente: es.wikipedia.org, ficha 'Gentilicio' (investigacion/comunas/_gentilicios.md, 2026-12-03) [SIN VERIFICAR con BCN]
+'santiago': 'santiaguino', 'cerrillos': 'cerrillano', 'estacion-central': 'centralino', 'quinta-normal': 'quintanormalino',
+ 'pudahuel': 'pudahuelino', 'padre-hurtado': 'padrehurtadino', 'lo-espejo': 'espejino', 'pedro-aguirre-cerda': 'aguirrino',
  'cerro-navia': 'cerronavino', 'lo-prado': 'lopradino', 'renca': 'renquino', 'quilicura': 'quilicurano', 'conchali': 'conchalino',
- 'independencia': 'independino', 'recoleta': 'recoletano', 'huechuraba': 'huechurabino', 'providencia': 'providenciano', 'nunoa': 'ñuñoíno',
+ 'independencia': 'independencino', 'recoleta': 'recoletano', 'huechuraba': 'huechurabense', 'providencia': 'providenciano', 'nunoa': 'ñuñoíno',
  'las-condes': 'condino', 'vitacura': 'vitacurano', 'lo-barnechea': 'barnecheíno', 'la-reina': 'reinino', 'penalolen': 'peñalolino',
- 'macul': 'maculino', 'san-miguel': 'sanmiguelino', 'san-joaquin': 'sanjoaquino', 'la-cisterna': 'cisternino', 'la-granja': 'granjino',
+ 'macul': 'maculino', 'san-miguel': 'sanmiguelino', 'san-joaquin': 'sanjoaquinense', 'la-cisterna': 'cisternino', 'la-granja': 'granjino',
  'san-ramon': 'sanramonino', 'el-bosque': 'bosquino', 'la-pintana': 'pintanino', 'la-florida': 'floridano', 'puente-alto': 'puentealtino',
- 'san-bernardo': 'sanbernardino'}
+ 'san-bernardo': 'sambernardino'}
 for slug, g in GENT.items():
     p = os.path.join(HERE, slug + '.json'); d = json.load(open(p, encoding='utf-8')); d['cfg']['gent'] = g
     json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
