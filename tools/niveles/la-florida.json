@@ -1,20 +1,67 @@
 {
  "levels": [
   {
-   "id": "feria",
-   "name": "Huevos de Espacio Vicente Valdés",
-   "frm": "Espacio Vicente Valdés",
-   "to": "Parque Paraíso",
-   "cargo": "huevos",
-   "feria": true
+   "id": "michi",
+   "name": "Michi sin churu",
+   "frm": "Metro Vicuña Mackenna",
+   "to": "Parque Eduardo Frei Montalva",
+   "cargo": "gato"
   },
   {
-   "id": "novia",
-   "name": "La novia atrasada de La Florida",
-   "frm": "Metro Vicuña Mackenna",
-   "to": "Iglesia del Seminario Pontificio Mayor",
-   "cargo": "novia",
+   "id": "compl2",
+   "name": "Completos bajo la lluvia",
+   "frm": "Metro Santa Julia",
+   "to": "Parque Ignacio Carrera Pinto",
+   "cargo": "completos",
+   "rain": true
+  },
+  {
+   "id": "torta2",
+   "name": "La torta en hora punta",
+   "frm": "Metro Los Quillayes",
+   "to": "Parque Mónaco",
+   "cargo": "torta",
    "rush": true
+  },
+  {
+   "id": "helado",
+   "name": "Helados antes que se derritan",
+   "frm": "Metro Rojas Magallanes",
+   "to": "Parque El Pelicano",
+   "cargo": "especial",
+   "em": "🍦",
+   "lab": "HELADO SIN DERRETIR",
+   "failmsg": "Llegó una sopa de helado."
+  },
+  {
+   "id": "pizza",
+   "name": "Pizza familiar",
+   "frm": "Metro Vicente Valdés",
+   "to": "Parque Paseo los Arcos",
+   "cargo": "especial",
+   "em": "🍕",
+   "lab": "PIZZA CALIENTE",
+   "failmsg": "Llegó todo el queso en una esquina."
+  },
+  {
+   "id": "propia",
+   "name": "El ramo de flores",
+   "frm": "Casa del Viejito Pascuero",
+   "to": "Parque Almendral",
+   "cargo": "especial",
+   "em": "💐",
+   "lab": "FLORES FRESCAS",
+   "failmsg": "Llegaron puros tallos."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde Reyes Backstreet",
+   "frm": "Espacio Vicente Valdés",
+   "to": "Parque Paraíso",
+   "cargo": "especial",
+   "em": "🌸",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -66,14 +113,32 @@
    "gorro": "🌼"
   },
   "story": {
-   "feria": "La abuela necesita una docena de huevos de Espacio Vicente Valdés y los espera en Parque Paraíso. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Reyes Backstreet anda por ahí haciendo de todo.",
-   "novia": "La novia se quedó dormida en Metro Vicuña Mackenna. El novio espera en Iglesia del Seminario Pontificio Mayor y se le acaba la paciencia. Hora punta en La Florida: ¡suerte!",
-   "noche": "De noche, un michi sin churu se escapó a Metro San José de la Estrella y su dueña lo espera en Estadio Bicentenario Municipal de La Florida. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Metro San José de la Estrella y su dueña lo espera en Estadio Bicentenario Municipal de La Florida. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "michi": "Un michi se arrancó en Metro Vicuña Mackenna y su dueña lo espera en Parque Eduardo Frei Montalva con un churu. Si frenas fuerte o chocas, se asusta... y salta del auto.",
+   "compl2": "Llueve en La Florida y en Parque Ignacio Carrera Pinto esperan completos de Metro Santa Julia. La lluvia los enfría el doble.",
+   "torta2": "Matrimonio en Parque Mónaco y la torta sale de Metro Los Quillayes en plena hora punta. ¡Que llegue entera!",
+   "helado": "Hace 34 grados en La Florida. Lleva los helados de Metro Rojas Magallanes a Parque El Pelicano antes de que sean jugo.",
+   "pizza": "La familia espera la pizza en Parque Paseo los Arcos. Sale calientita de Metro Vicente Valdés: si se ladea, el queso se va pa un lado.",
+   "propia": "Lleva el ramo de Casa del Viejito Pascuero a Parque Almendral: La Florida florece... si no lo machucas.",
+   "puesto": "Alcalde Reyes Backstreet instaló su puesto \"LA FLORIDA FLORECE\" en Parque Paraíso y se le acabó la mercadería. Llévala desde Espacio Vicente Valdés: \"¡Florcitas para cada bache!\""
   },
   "fin": {
-   "feria": "🥚 ¡Huevos sanos para la abuela! 🕺",
-   "novia": "💒 ¡Sí, acepto! 🕺",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 🕺"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🕺",
+   "michi": "😺 ¡Michi en casa y con su churu! 🕺",
+   "compl2": "🌭 ¡Calientitos pese a la lluvia! 🕺",
+   "torta2": "🎂 ¡Torta entera y novios felices! 🕺",
+   "helado": "🍦 ¡Heladitos para todos! 🕺",
+   "pizza": "🍕 ¡Pizza perfecta! 🕺",
+   "propia": "💐 ¡La Florida florece! 🕺",
+   "puesto": "🌸 ¡Puesto abastecido! 🕺"
+  },
+  "mision": {
+   "name": "El ramo de flores",
+   "em": "💐",
+   "lab": "FLORES FRESCAS",
+   "fail": "Llegaron puros tallos.",
+   "story": "Lleva el ramo de {A} a {B}: La Florida florece... si no lo machucas.",
+   "fin": "💐 ¡La Florida florece!"
   }
  }
 }

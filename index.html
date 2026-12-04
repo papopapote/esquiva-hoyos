@@ -171,6 +171,7 @@ const CARGO = {
   novia:     { ico:'👰', lab:'PACIENCIA DEL NOVIO', hoyo:3, choque:5, curva:2, agua:3,  paco:8, decay:0.35,  churu:1, fail:'¡El novio se arrancó del Templo!' },
   huevos:    { ico:'🥚', lab:'HUEVOS SANOS',      hoyo:8, choque:10, curva:5, agua:2, paco:7,  decay:0,    churu:2, fail:'Llegó puro omelette. La abuela no está contenta.' },
   procer:    { ico:'🫡', lab:'ÁNIMO DEL PRÓCER',  hoyo:2.5, choque:4, curva:2, agua:3, paco:6,  decay:0.22,  churu:1, fail:'O’Higgins llegó tarde y San Martín se fue a almorzar.' },
+  especial:  { ico:'🎁', lab:'ENCARGO',           hoyo:6,  choque:9,  curva:4, agua:3, paco:7,  decay:0.15, churu:2, fail:'¡El encargo llegó hecho pebre!' },
   sopaipillas:{ ico:'🟠', lab:'CROCANCIA',        hoyo:3,  choque:5,  curva:2, agua:4, paco:5,  decay:0.18, churu:1, fail:'Sopaipillas aguachentas. Fome.' },
 };
 const STORY = {
@@ -488,7 +489,7 @@ function chooseTurn(k){ if (!G.opts || !G.opts.cat[k]) return; G.choice = G.choi
 // ---------- Partida ----------
 function startLevel(i){
   const L = LV[i]; HZ.clear(); metroInit(); SFX.music(i);
-  G = { i, L, C:CARGO[L.cargo], seed:1234 + i * 977, time:0, t:0, pen:0, state:'count', cd:2.4, paused:false,
+  G = { i, L, C:L.cargo === 'especial' ? Object.assign({}, CARGO.especial, L.em && { ico:L.em }, L.lab && { lab:L.lab }, L.failmsg && { fail:L.failmsg }) : CARGO[L.cargo], seed:1234 + i * 977, time:0, t:0, pen:0, state:'count', cd:2.4, paused:false,
         meter:100, churus:0, caught:0, escaped:0, hits:0, cars:[], cops:[], trail:[], trailD:0, fx:[], msgs:[], shake:0,
         copName:0, choice:null, opts:null, wrongT:0, copCool:0, nightT:20, spawnT:0, Z:13, cat:null };
   const st = L.start, e = ED[st.e];
@@ -1487,6 +1488,7 @@ function drawPlay(){
   // carga sobre el auto
   { const [x, y] = toScreen(P.vx, P.vy, VEH[VSEL].hgt + 0.2), m = G.meter;
     if (G.L.cargo === 'huevos'){ for (let k = 0; k < 3; k++) emoji(k < Math.ceil(m / 34) ? '🥚' : '🍳', x - 12 + k * 12, y + 6 - (k % 2) * 4, 16); }
+    if (G.L.cargo === 'especial'){ ctx.save(); ctx.translate(x, y + 6); ctx.rotate(Math.sin(G.time * 4) * (1 - m / 100) * 0.35); emoji(G.C.ico, 0, 0, 26); ctx.restore(); }
     if (G.L.cargo === 'procer') emoji(m > 50 ? '🫡' : '🤕', x, y + 6, 26);
     if (G.L.cargo === 'gato' && !G.cat) emoji(m > 60 ? '😺' : m > 30 ? '😾' : '🙀', x, y + 6, 28);
     if (G.L.cargo === 'completos'){ emoji('🌭', x, y + 6, 26); if (m > 40) for (let i = -1; i <= 1; i++){ ctx.strokeStyle = 'rgba(255,255,255,.7)'; ctx.lineWidth = 2; ctx.beginPath(); const yy = y - 12 - (G.time * 20 + i * 7) % 18; ctx.moveTo(x + i * 8, yy + 8); ctx.quadraticCurveTo(x + i * 8 + 4, yy + 4, x + i * 8, yy); ctx.stroke(); } }

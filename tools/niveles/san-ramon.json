@@ -1,20 +1,77 @@
 {
  "levels": [
   {
-   "id": "feria",
-   "name": "Huevos de Feria Mayo",
-   "frm": "Feria Mayo",
-   "to": "Parque La Bandera",
-   "cargo": "huevos",
-   "feria": true
-  },
-  {
-   "id": "sopa",
-   "name": "Sopaipillas con lluvia en San Ramón",
+   "id": "panpascua",
+   "name": "Pan de Pascua",
    "frm": "Metro San Ramón",
    "to": "Parque El Crepúsculo",
-   "cargo": "sopaipillas",
-   "rain": true
+   "cargo": "especial",
+   "em": "🍞",
+   "lab": "PAN ENTERO",
+   "failmsg": "Quedó en migas."
+  },
+  {
+   "id": "chocolates",
+   "name": "Chocolates del día del amor",
+   "frm": "Feria Libertad/Bolivia",
+   "to": "Parque Monitor",
+   "cargo": "especial",
+   "em": "🍫",
+   "lab": "CHOCOLATES ENTEROS",
+   "failmsg": "Se derritieron. Amor líquido."
+  },
+  {
+   "id": "mariachis",
+   "name": "Serenata con mariachis",
+   "frm": "Parque Genaro Rodríguez",
+   "to": "Parque Américo Vespucio con Santa Rosa",
+   "cargo": "especial",
+   "rush": true,
+   "em": "🎺",
+   "lab": "MARIACHIS AFINADOS",
+   "failmsg": "Llegaron tarde y desafinados."
+  },
+  {
+   "id": "confort",
+   "name": "El confort de emergencia",
+   "frm": "Estadio Municipal de San Ramón",
+   "to": "Iglesia \"Jesús, Señor de la Vida\"",
+   "cargo": "especial",
+   "rush": true,
+   "em": "🧻",
+   "lab": "ROLLOS EN LA BOLSA",
+   "failmsg": "Se desarmaron los rollos por toda la calle."
+  },
+  {
+   "id": "gas",
+   "name": "El balón de gas",
+   "frm": "Parque Fernández Albano",
+   "to": "Iglesia del Barrio San Ramón",
+   "cargo": "especial",
+   "rain": true,
+   "em": "🔥",
+   "lab": "BALÓN BIEN AMARRADO",
+   "failmsg": "El balón se soltó y rodó dos cuadras."
+  },
+  {
+   "id": "propia",
+   "name": "Las máscaras del doble",
+   "frm": "Parque San Andrés",
+   "to": "Parque La Alborada",
+   "cargo": "especial",
+   "em": "🎭",
+   "lab": "MÁSCARAS ENTERAS",
+   "failmsg": "Se rompieron las máscaras. Nadie sabe quién es quién."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde Toro (¿el verdadero?)",
+   "frm": "Feria Mayo",
+   "to": "Parque La Bandera",
+   "cargo": "especial",
+   "em": "🪞",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -64,14 +121,32 @@
    "gorro": ""
   },
   "story": {
-   "feria": "La abuela necesita una docena de huevos de Feria Mayo y los espera en Parque La Bandera. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Toro (¿el verdadero?) anda por ahí haciendo de todo.",
-   "sopa": "Llueve en San Ramón: tiempo de sopaipillas. Llévalas crocantes de Metro San Ramón a Parque El Crepúsculo sin que se pongan aguachentas. Ojo con las calles que se anegan.",
-   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de San Ramón y su dueña lo espera en Parque Fernández Albano. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de San Ramón y su dueña lo espera en Parque Fernández Albano. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "panpascua": "El pan de Pascua de Metro San Ramón es para la cena en Parque El Crepúsculo. Que no se le caigan las frutas confitadas.",
+   "chocolates": "Hoy es el día del amor. Los chocolates van de Feria Libertad/Bolivia a Parque Monitor antes de que se derritan.",
+   "mariachis": "Serenata sorpresa en Parque Américo Vespucio con Santa Rosa. Los mariachis van en el auto desde Parque Genaro Rodríguez y no pueden llegar tarde.",
+   "confort": "Emergencia en Iglesia \"Jesús, Señor de la Vida\": se acabó el papel. Lleva el paquete de Estadio Municipal de San Ramón. ¡Urgente!",
+   "gas": "Hace frío y en Iglesia del Barrio San Ramón se acabó el gas. Lleva el balón desde Parque Fernández Albano, bien amarrado.",
+   "propia": "¿Cuál es el alcalde verdadero? Lleva las máscaras de Parque San Andrés a Parque La Alborada para resolver el misterio.",
+   "puesto": "Alcalde Toro (¿el verdadero?) instaló su puesto \"¿CUÁL SOY YO?\" en Parque La Bandera y se le acabó la mercadería. Llévala desde Feria Mayo: \"¡Yo soy el original, el del espejo es el otro!\""
   },
   "fin": {
-   "feria": "🥚 ¡Huevos sanos para la abuela! 🎭",
-   "sopa": "🟠 ¡Sopaipillas crocantes! 🎭",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 🎭"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🎭",
+   "panpascua": "🍞 ¡Pan de Pascua entero! 🎭",
+   "chocolates": "🍫 ¡Amor con chocolate! 🎭",
+   "mariachis": "🎺 ¡Ay, ay, ay, ay! 🎭",
+   "confort": "🧻 ¡Emergencia resuelta! 🎭",
+   "gas": "🔥 ¡Calefacción para todos! 🎭",
+   "propia": "🎭 ¡Misterio resuelto... o no! 🎭",
+   "puesto": "🪞 ¡Puesto abastecido! 🎭"
+  },
+  "mision": {
+   "name": "Las máscaras del doble",
+   "em": "🎭",
+   "lab": "MÁSCARAS ENTERAS",
+   "fail": "Se rompieron las máscaras. Nadie sabe quién es quién.",
+   "story": "¿Cuál es el alcalde verdadero? Lleva las máscaras de {A} a {B} para resolver el misterio.",
+   "fin": "🎭 ¡Misterio resuelto... o no!"
   }
  }
 }

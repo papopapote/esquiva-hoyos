@@ -16,6 +16,57 @@
    "rush": true
   },
   {
+   "id": "hamster",
+   "name": "El hámster del curso",
+   "frm": "Estación Padre Hurtado",
+   "to": "Parroquia Santa Rosa",
+   "cargo": "especial",
+   "em": "🐹",
+   "lab": "CALMA DEL HÁMSTER",
+   "failmsg": "El hámster se escapó por el tablero."
+  },
+  {
+   "id": "tortuga",
+   "name": "La tortuga apurada",
+   "frm": "Parque Las Carboneras",
+   "to": "Templo Shaddai",
+   "cargo": "especial",
+   "rush": true,
+   "em": "🐢",
+   "lab": "CALMA DE LA TORTUGA",
+   "failmsg": "La tortuga se escondió y no sale más."
+  },
+  {
+   "id": "pollitos",
+   "name": "Los pollitos del colegio",
+   "frm": "Parque Las Compuertas",
+   "to": "Ilustre Municipalidad de Padre Hurtado",
+   "cargo": "especial",
+   "em": "🐣",
+   "lab": "POLLITOS TRANQUILOS",
+   "failmsg": "Los pollitos se arrancaron por la ventana."
+  },
+  {
+   "id": "propia",
+   "name": "¡¡¡Leche fresca!!!",
+   "frm": "Parque Las Carboneras",
+   "to": "Parque Benigna Ortúzar Gandarillas",
+   "cargo": "especial",
+   "em": "🥛",
+   "lab": "LECHE SIN DERRAMAR",
+   "failmsg": "¡¡¡Se derramó toda la leche!!!"
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde Exclamaciónez",
+   "frm": "Parque del Sol",
+   "to": "Templo Israel",
+   "cargo": "especial",
+   "em": "👶",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
+  },
+  {
    "id": "noche",
    "name": "El michi de la Muni",
    "frm": "Ilustre Municipalidad de Padre Hurtado",
@@ -58,12 +109,22 @@
   "story": {
    "torta": "El alcalde cumple años y quiere su torta \"¡¡¡YA!!!\". Llévala de la Plaza al Parque Las Compuertas. Cada hoyo la desarma, y él lo va a twittear con tres signos de exclamación.",
    "novia": "La novia esperó el tren a Santiago... que todavía no llega. Ahora es hora punta y el novio la espera en el Terminal de Buses para arrancarse de luna de miel. ¡Suerte con el taco de la única salida!",
-   "noche": "El michi de la Muni se escapó por la ventana y lo esperan en Laguna del Sol. De noche hay patrullas... y aparece el JEFE FINAL: el General Bigotón."
+   "noche": "El michi de la Muni se escapó por la ventana y lo esperan en Laguna del Sol. De noche hay patrullas... y aparece el JEFE FINAL: el General Bigotón.",
+   "hamster": "El hámster del curso pasa el fin de semana en Parroquia Santa Rosa. Lo recoges en Estación Padre Hurtado.",
+   "tortuga": "La tortuga de la familia tiene hora en Templo Shaddai. Por primera vez en su vida va apurada.",
+   "pollitos": "Los pollitos de la clase de ciencias van de Parque Las Compuertas a Ilustre Municipalidad de Padre Hurtado. Pío, pío, ¡cuidado con los baches!",
+   "propia": "¡¡¡La lechería necesita llevar los tarros de Parque Las Carboneras a Parque Benigna Ortúzar Gandarillas!!! ¡¡¡Cada hoyo bota un poco!!!",
+   "puesto": "Alcalde Exclamaciónez instaló su puesto \"PAPÁ DEL AÑO!!!\" en Templo Israel y se le acabó la mercadería. Llévala desde Parque del Sol: \"¡¡¡Soy padre de toda la comuna!!!\""
   },
   "fin": {
    "torta": "🎂 ¡¡¡Feliz cumpleaños, alcalde!!!",
    "novia": "💒 ¡Sí, acepto!!! (el tren sigue sin llegar)",
-   "noche": "😼 ¡¡¡Michi rescatado!!!"
+   "noche": "😼 ¡¡¡Michi rescatado!!!",
+   "hamster": "🐹 ¡Hámster de vacaciones! ❗",
+   "tortuga": "🐢 ¡La tortuga más rápida de Padre Hurtado! ❗",
+   "pollitos": "🐣 ¡Pollitos a salvo! ❗",
+   "propia": "🥛 ¡¡¡Leche fresquita!!! ❗",
+   "puesto": "👶 ¡Puesto abastecido! ❗"
   },
   "prop": "❗",
   "efecto": "selfie",
@@ -74,6 +135,14 @@
    "items": "👶🍼🧸",
    "cartel": "PAPÁ DEL AÑO!!!",
    "gorro": ""
+  },
+  "mision": {
+   "name": "¡¡¡Leche fresca!!!",
+   "em": "🥛",
+   "lab": "LECHE SIN DERRAMAR",
+   "fail": "¡¡¡Se derramó toda la leche!!!",
+   "story": "¡¡¡La lechería necesita llevar los tarros de {A} a {B}!!! ¡¡¡Cada hoyo bota un poco!!!",
+   "fin": "🥛 ¡¡¡Leche fresquita!!!"
   }
  }
 }

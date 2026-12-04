@@ -1,20 +1,67 @@
 {
  "levels": [
   {
-   "id": "feria",
-   "name": "Huevos de Feria Tobalaba",
-   "frm": "Feria Tobalaba",
+   "id": "michi",
+   "name": "Michi sin churu",
+   "frm": "Metro Simón Bolívar",
    "to": "Parque La Reina",
-   "cargo": "huevos",
-   "feria": true
+   "cargo": "gato"
   },
   {
-   "id": "sopa",
-   "name": "Sopaipillas con lluvia en La Reina",
-   "frm": "Metro Simón Bolívar",
-   "to": "Parque La Quintrala",
-   "cargo": "sopaipillas",
+   "id": "compl2",
+   "name": "Completos bajo la lluvia",
+   "frm": "Metro Fernando Castillo Velasco",
+   "to": "Huertas urbanas de La Reina",
+   "cargo": "completos",
    "rain": true
+  },
+  {
+   "id": "torta2",
+   "name": "La torta en hora punta",
+   "frm": "Patio Las Brujas",
+   "to": "Parque Mahuida",
+   "cargo": "torta",
+   "rush": true
+  },
+  {
+   "id": "helado",
+   "name": "Helados antes que se derritan",
+   "frm": "Ecoferia de la Reina",
+   "to": "Parque Tobalaba - Canal San Carlos",
+   "cargo": "especial",
+   "em": "🍦",
+   "lab": "HELADO SIN DERRETIR",
+   "failmsg": "Llegó una sopa de helado."
+  },
+  {
+   "id": "pizza",
+   "name": "Pizza familiar",
+   "frm": "Centro Comercial Plaza La Reina",
+   "to": "Estadio Municipal de La Reina",
+   "cargo": "especial",
+   "em": "🍕",
+   "lab": "PIZZA CALIENTE",
+   "failmsg": "Llegó todo el queso en una esquina."
+  },
+  {
+   "id": "propia",
+   "name": "La corona de la Reina",
+   "frm": "Casa Museo Delia del Carril",
+   "to": "Parque La Quintrala",
+   "cargo": "especial",
+   "em": "👑",
+   "lab": "CORONA BRILLANTE",
+   "failmsg": "Se cayeron las joyas. ¡Que les corten la cinta!"
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde Palacios-Presidente",
+   "frm": "Mercadito La Reina",
+   "to": "Museo Herencia Campesina",
+   "cargo": "especial",
+   "em": "👑",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -57,14 +104,24 @@
   ],
   "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
   "story": {
-   "feria": "La abuela necesita una docena de huevos de Feria Tobalaba y los espera en Parque La Reina. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Palacios-Presidente anda por ahí haciendo de todo.",
-   "sopa": "Llueve en La Reina: tiempo de sopaipillas. Llévalas crocantes de Metro Simón Bolívar a Parque La Quintrala sin que se pongan aguachentas. Ojo con las calles que se anegan.",
-   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de La Reina y su dueña lo espera en Parque Padre Hurtado. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de La Reina y su dueña lo espera en Parque Padre Hurtado. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "michi": "Un michi se arrancó en Metro Simón Bolívar y su dueña lo espera en Parque La Reina con un churu. Si frenas fuerte o chocas, se asusta... y salta del auto.",
+   "compl2": "Llueve en La Reina y en Huertas urbanas de La Reina esperan completos de Metro Fernando Castillo Velasco. La lluvia los enfría el doble.",
+   "torta2": "Matrimonio en Parque Mahuida y la torta sale de Patio Las Brujas en plena hora punta. ¡Que llegue entera!",
+   "helado": "Hace 34 grados en La Reina. Lleva los helados de Ecoferia de la Reina a Parque Tobalaba - Canal San Carlos antes de que sean jugo.",
+   "pizza": "La familia espera la pizza en Estadio Municipal de La Reina. Sale calientita de Centro Comercial Plaza La Reina: si se ladea, el queso se va pa un lado.",
+   "propia": "Su Majestad necesita su corona en Parque La Quintrala para inaugurar algo. Está en Casa Museo Delia del Carril, recién pulida.",
+   "puesto": "Alcalde Palacios-Presidente instaló su puesto \"SU MAJESTAD LA REINA\" en Museo Herencia Campesina y se le acabó la mercadería. Llévala desde Mercadito La Reina: \"¡Que les corten la... cinta inaugural!\""
   },
   "fin": {
-   "feria": "🥚 ¡Huevos sanos para la abuela! 🎖️",
-   "sopa": "🟠 ¡Sopaipillas crocantes! 🎖️",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 🎖️"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🎖️",
+   "michi": "😺 ¡Michi en casa y con su churu! 🎖️",
+   "compl2": "🌭 ¡Calientitos pese a la lluvia! 🎖️",
+   "torta2": "🎂 ¡Torta entera y novios felices! 🎖️",
+   "helado": "🍦 ¡Heladitos para todos! 🎖️",
+   "pizza": "🍕 ¡Pizza perfecta! 🎖️",
+   "propia": "👑 ¡Larga vida a la Reina! 🎖️",
+   "puesto": "👑 ¡Puesto abastecido! 🎖️"
   },
   "efecto": "escritorio",
   "color": "#9b59b6",
@@ -74,6 +131,14 @@
    "items": "👑🏰💎",
    "cartel": "SU MAJESTAD LA REINA",
    "gorro": "👑"
+  },
+  "mision": {
+   "name": "La corona de la Reina",
+   "em": "👑",
+   "lab": "CORONA BRILLANTE",
+   "fail": "Se cayeron las joyas. ¡Que les corten la cinta!",
+   "story": "Su Majestad necesita su corona en {B} para inaugurar algo. Está en {A}, recién pulida.",
+   "fin": "👑 ¡Larga vida a la Reina!"
   }
  }
 }

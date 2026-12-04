@@ -72,6 +72,13 @@ Decisión del usuario: las 34 comunas del Gran Santiago (32 de la provincia de S
 
 **Próximos pasos:** revisar a mano los puntos de partida y meta automáticos para usar lugares más emblemáticos; buscar hoyos reales fuera de Maipú (hoy la mayoría son simulados); monetización opcional (botón de donación, espacio para auspiciador), pendiente de confirmar.
 
+
+### 2026-12-03 (noche): 8 niveles por comuna y catálogo de 50 misiones
+- Cada comuna (fuera de Maipú) tiene 8 niveles: misiones del catálogo rotativo (`tools/niveles/catalogo.py`, 50 misiones; cada una sale en 3–4 comunas) + misión propia de la comuna (`tools/niveles/misiones.py`) + puesto del alcalde + michi de noche (jefe final). La tanda 1 conserva sus 2 niveles hechos a mano.
+- Carga nueva `especial` en `index.html`: usa el emoji, la barra y el mensaje de falla de cada misión.
+- Regenerar: `python3 -I tools/niveles/ocho_niveles.py [slug ...]` (usa `EXTRA=8 ROT=n` en `build_comuna.py`; si faltan lugares nuevos, reutiliza lugares con un par partida→meta distinto).
+- Bot: 34 comunas × 8 niveles OK (272/272).
+
 ## Controles
 - **Táctil:** el auto acelera solo. Arrastra el dedo para moverte de pista. En cada cruce aparecen ⬅ ⬆ ➡ con el nombre de la calle; si no eliges, sigue el GPS (que respeta los sentidos). Botón **FRENO** (o dos dedos).
 - **Teclado:** ← → pista · ↑ acelerar · ↓ / Espacio frenar · A / W / D girar en el cruce · P pausa · M sonido.

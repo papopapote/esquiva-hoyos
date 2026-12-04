@@ -1,20 +1,75 @@
 {
  "levels": [
   {
-   "id": "feria",
-   "name": "Huevos de Feria El Pino",
-   "frm": "Feria El Pino",
-   "to": "Estadio Santa Laura-Universidad SEK",
-   "cargo": "huevos",
-   "feria": true
+   "id": "kuchen",
+   "name": "Kuchen de la vecina",
+   "frm": "Estadio Santa Laura-Universidad SEK",
+   "to": "Museo Nacional de Medicina Dr. Enrique Laval",
+   "cargo": "especial",
+   "em": "🍰",
+   "lab": "KUCHEN ENTERO",
+   "failmsg": "El kuchen quedó como migas."
   },
   {
-   "id": "sopa",
-   "name": "Sopaipillas con lluvia en Independencia",
+   "id": "empanadas",
+   "name": "Empanadas del domingo",
    "frm": "Metro Plaza Chacabuco",
+   "to": "Plaza Vivaceta",
+   "cargo": "especial",
+   "em": "🥟",
+   "lab": "EMPANADAS CALIENTES",
+   "failmsg": "Llegaron frías. Drama familiar."
+  },
+  {
+   "id": "chori",
+   "name": "Choripanes del clásico",
+   "frm": "Feria El Pino",
+   "to": "Templo Monte de Sion",
+   "cargo": "especial",
+   "rush": true,
+   "em": "🥪",
+   "lab": "CHORIPANES CALIENTES",
+   "failmsg": "Llegaron fríos y perdimos."
+  },
+  {
+   "id": "churrasco",
+   "name": "Churrascos con palta",
+   "frm": "Estadio Santa Laura-Universidad SEK",
+   "to": "Iglesia de Santo Tomas de Aquino",
+   "cargo": "especial",
+   "em": "🍔",
+   "lab": "PALTA EN SU LUGAR",
+   "failmsg": "La palta quedó en el asiento."
+  },
+  {
+   "id": "calzones",
+   "name": "Calzones rotos",
+   "frm": "Plaza Vivaceta",
+   "to": "Parroquia Nuestra Señora de Fátima",
+   "cargo": "especial",
+   "em": "🍩",
+   "lab": "AZÚCAR FLOR",
+   "failmsg": "Se voló todo el azúcar flor."
+  },
+  {
+   "id": "propia",
+   "name": "La bandera gigante",
+   "frm": "Museo de Anatomía",
    "to": "Parque de la Sustentabilidad Juan Antonio Ríos",
-   "cargo": "sopaipillas",
-   "rain": true
+   "cargo": "especial",
+   "em": "🇨🇱",
+   "lab": "BANDERA PLANCHADITA",
+   "failmsg": "La bandera quedó arrugada. ¡Independízate de la plancha!"
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde Iglesias-Multón",
+   "frm": "Mall Barrio Independencia",
+   "to": "Parque Los Castaños",
+   "cargo": "especial",
+   "em": "🎆",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -58,14 +113,24 @@
   ],
   "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
   "story": {
-   "feria": "La abuela necesita una docena de huevos de Feria El Pino y los espera en Estadio Santa Laura-Universidad SEK. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Iglesias-Multón anda por ahí haciendo de todo.",
-   "sopa": "Llueve en Independencia: tiempo de sopaipillas. Llévalas crocantes de Metro Plaza Chacabuco a Parque de la Sustentabilidad Juan Antonio Ríos sin que se pongan aguachentas. Ojo con las calles que se anegan.",
-   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Independencia y su dueña lo espera en Hipódromo Chile. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Independencia y su dueña lo espera en Hipódromo Chile. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "kuchen": "La vecina mandó un kuchen de Estadio Santa Laura-Universidad SEK para la reunión de la junta de vecinos en Museo Nacional de Medicina Dr. Enrique Laval.",
+   "empanadas": "Domingo de empanadas: salen de Metro Plaza Chacabuco y la familia espera en Plaza Vivaceta. Se enfrían rápido.",
+   "chori": "Es el clásico en Templo Monte de Sion. Los choripanes salen de Feria El Pino: ¡rápido, que parte el partido!",
+   "churrasco": "Pedido de churrascos con palta de Estadio Santa Laura-Universidad SEK a Iglesia de Santo Tomas de Aquino. Si saltas un hoyo, la palta se escapa.",
+   "calzones": "La tía frió calzones rotos en Plaza Vivaceta para el té de Parroquia Nuestra Señora de Fátima. Ojo con el azúcar flor.",
+   "propia": "Para el desfile se necesita la bandera gigante. Llévala planchadita de Museo de Anatomía a Parque de la Sustentabilidad Juan Antonio Ríos.",
+   "puesto": "Alcalde Iglesias-Multón instaló su puesto \"¡INDEPENDÍZATE!\" en Parque Los Castaños y se le acabó la mercadería. Llévala desde Mall Barrio Independencia: \"¡Viva la independencia... de los hoyos!\""
   },
   "fin": {
-   "feria": "🥚 ¡Huevos sanos para la abuela! 🧾",
-   "sopa": "🟠 ¡Sopaipillas crocantes! 🧾",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 🧾"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🧾",
+   "kuchen": "🍰 ¡Kuchen para la junta! 🧾",
+   "empanadas": "🥟 ¡Empanadas calientitas! 🧾",
+   "chori": "🥪 ¡Choripán y gol! 🧾",
+   "churrasco": "🍔 ¡Churrasco palta-tomate! 🧾",
+   "calzones": "🍩 ¡Calzones rotos para el té! 🧾",
+   "propia": "🇨🇱 ¡Viva la independencia (de los hoyos)! 🧾",
+   "puesto": "🎆 ¡Puesto abastecido! 🧾"
   },
   "efecto": "transito",
   "color": "#2d3436",
@@ -75,6 +140,14 @@
    "items": "🎆🇨🇱🥁",
    "cartel": "¡INDEPENDÍZATE!",
    "gorro": ""
+  },
+  "mision": {
+   "name": "La bandera gigante",
+   "em": "🇨🇱",
+   "lab": "BANDERA PLANCHADITA",
+   "fail": "La bandera quedó arrugada. ¡Independízate de la plancha!",
+   "story": "Para el desfile se necesita la bandera gigante. Llévala planchadita de {A} a {B}.",
+   "fin": "🇨🇱 ¡Viva la independencia (de los hoyos)!"
   }
  }
 }

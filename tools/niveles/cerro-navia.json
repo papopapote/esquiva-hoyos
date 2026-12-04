@@ -1,20 +1,77 @@
 {
  "levels": [
   {
-   "id": "feria",
-   "name": "Huevos de Feria El Anillo",
-   "frm": "Feria El Anillo",
-   "to": "Parque Mapocho Río Tramo 5",
-   "cargo": "huevos",
-   "feria": true
+   "id": "panpascua",
+   "name": "Pan de Pascua",
+   "frm": "Parque La Africana",
+   "to": "Parque Mapocho Río Tramo 6",
+   "cargo": "especial",
+   "em": "🍞",
+   "lab": "PAN ENTERO",
+   "failmsg": "Quedó en migas."
   },
   {
-   "id": "novia",
-   "name": "La novia atrasada de Cerro Navia",
+   "id": "chocolates",
+   "name": "Chocolates del día del amor",
+   "frm": "Parque La Hondonada",
+   "to": "Iglesia del Senor de Nazaret",
+   "cargo": "especial",
+   "em": "🍫",
+   "lab": "CHOCOLATES ENTEROS",
+   "failmsg": "Se derritieron. Amor líquido."
+  },
+  {
+   "id": "mariachis",
+   "name": "Serenata con mariachis",
+   "frm": "Feria El Anillo",
+   "to": "Iglesia de Cristo",
+   "cargo": "especial",
+   "rush": true,
+   "em": "🎺",
+   "lab": "MARIACHIS AFINADOS",
+   "failmsg": "Llegaron tarde y desafinados."
+  },
+  {
+   "id": "confort",
+   "name": "El confort de emergencia",
    "frm": "Parque Mapocho Río Tramo 3",
    "to": "Iglesia del Senor de Nazaret",
-   "cargo": "novia",
-   "rush": true
+   "cargo": "especial",
+   "rush": true,
+   "em": "🧻",
+   "lab": "ROLLOS EN LA BOLSA",
+   "failmsg": "Se desarmaron los rollos por toda la calle."
+  },
+  {
+   "id": "gas",
+   "name": "El balón de gas",
+   "frm": "Parque Javiera Carrera",
+   "to": "Iglesia de Cristo",
+   "cargo": "especial",
+   "rain": true,
+   "em": "🔥",
+   "lab": "BALÓN BIEN AMARRADO",
+   "failmsg": "El balón se soltó y rodó dos cuadras."
+  },
+  {
+   "id": "propia",
+   "name": "El cohete escolar",
+   "frm": "Parque Mapocho Río Tramo 5",
+   "to": "Parque Mapocho Río Tramo 3",
+   "cargo": "especial",
+   "em": "🚀",
+   "lab": "COHETE ARMADO",
+   "failmsg": "El cohete despegó solo. Lo buscan en Marte."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde Tamayolo",
+   "frm": "Feria El Anillo",
+   "to": "Parque Mapocho Río Tramo 4",
+   "cargo": "especial",
+   "em": "🚀",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -57,14 +114,24 @@
   ],
   "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
   "story": {
-   "feria": "La abuela necesita una docena de huevos de Feria El Anillo y los espera en Parque Mapocho Río Tramo 5. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Tamayolo anda por ahí haciendo de todo.",
-   "novia": "La novia se quedó dormida en Parque Mapocho Río Tramo 3. El novio espera en Iglesia del Senor de Nazaret y se le acaba la paciencia. Hora punta en Cerro Navia: ¡suerte!",
-   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Cerro Navia y su dueña lo espera en Parque Javiera Carrera. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Cerro Navia y su dueña lo espera en Parque Javiera Carrera. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "panpascua": "El pan de Pascua de Parque La Africana es para la cena en Parque Mapocho Río Tramo 6. Que no se le caigan las frutas confitadas.",
+   "chocolates": "Hoy es el día del amor. Los chocolates van de Parque La Hondonada a Iglesia del Senor de Nazaret antes de que se derritan.",
+   "mariachis": "Serenata sorpresa en Iglesia de Cristo. Los mariachis van en el auto desde Feria El Anillo y no pueden llegar tarde.",
+   "confort": "Emergencia en Iglesia del Senor de Nazaret: se acabó el papel. Lleva el paquete de Parque Mapocho Río Tramo 3. ¡Urgente!",
+   "gas": "Hace frío y en Iglesia de Cristo se acabó el gas. Lleva el balón desde Parque Javiera Carrera, bien amarrado.",
+   "propia": "El colegio armó un cohete para la feria científica. Llévalo de Parque Mapocho Río Tramo 5 a Parque Mapocho Río Tramo 3 sin que se le caigan las aletas.",
+   "puesto": "Alcalde Tamayolo instaló su puesto \"CERRO NAVE-ESPACIAL\" en Parque Mapocho Río Tramo 4 y se le acabó la mercadería. Llévala desde Feria El Anillo: \"¡Despegamos desde el cerro, vecinos!\""
   },
   "fin": {
-   "feria": "🥚 ¡Huevos sanos para la abuela! 📸",
-   "novia": "💒 ¡Sí, acepto! 📸",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 📸"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 📸",
+   "panpascua": "🍞 ¡Pan de Pascua entero! 📸",
+   "chocolates": "🍫 ¡Amor con chocolate! 📸",
+   "mariachis": "🎺 ¡Ay, ay, ay, ay! 📸",
+   "confort": "🧻 ¡Emergencia resuelta! 📸",
+   "gas": "🔥 ¡Calefacción para todos! 📸",
+   "propia": "🚀 ¡Despegue desde Cerro Nave-ia! 📸",
+   "puesto": "🚀 ¡Puesto abastecido! 📸"
   },
   "efecto": "selfie",
   "color": "#d35400",
@@ -74,6 +141,14 @@
    "items": "🚀🛸🌌",
    "cartel": "CERRO NAVE-ESPACIAL",
    "gorro": "👨‍🚀"
+  },
+  "mision": {
+   "name": "El cohete escolar",
+   "em": "🚀",
+   "lab": "COHETE ARMADO",
+   "fail": "El cohete despegó solo. Lo buscan en Marte.",
+   "story": "El colegio armó un cohete para la feria científica. Llévalo de {A} a {B} sin que se le caigan las aletas.",
+   "fin": "🚀 ¡Despegue desde Cerro Nave-ia!"
   }
  }
 }

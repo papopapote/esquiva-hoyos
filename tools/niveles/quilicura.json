@@ -1,19 +1,67 @@
 {
  "levels": [
   {
-   "id": "torta",
-   "name": "La torta de Quilicura",
-   "frm": "Ilustre Municipalidad de Quilicura",
-   "to": "Parque Central",
-   "cargo": "torta"
+   "id": "michi",
+   "name": "Michi sin churu",
+   "frm": "Metro Ferrocarril",
+   "to": "Parque Wilson Henríquez",
+   "cargo": "gato"
   },
   {
-   "id": "novia",
-   "name": "La novia atrasada de Quilicura",
-   "frm": "Metro Ferrocarril",
-   "to": "Parroquia Nuestra Señora del Carmen",
-   "cargo": "novia",
+   "id": "compl2",
+   "name": "Completos bajo la lluvia",
+   "frm": "Metro Plaza Quilicura",
+   "to": "Parque Teniente Merino",
+   "cargo": "completos",
+   "rain": true
+  },
+  {
+   "id": "torta2",
+   "name": "La torta en hora punta",
+   "frm": "Metro Los Libertadores",
+   "to": "Parque Villa Recsa",
+   "cargo": "torta",
    "rush": true
+  },
+  {
+   "id": "helado",
+   "name": "Helados antes que se derritan",
+   "frm": "Mall Arauco Quilicura",
+   "to": "Parque Central",
+   "cargo": "especial",
+   "em": "🍦",
+   "lab": "HELADO SIN DERRETIR",
+   "failmsg": "Llegó una sopa de helado."
+  },
+  {
+   "id": "pizza",
+   "name": "Pizza familiar",
+   "frm": "Ilustre Municipalidad de Quilicura",
+   "to": "Parque Central Lo Campino",
+   "cargo": "especial",
+   "em": "🍕",
+   "lab": "PIZZA CALIENTE",
+   "failmsg": "Llegó todo el queso en una esquina."
+  },
+  {
+   "id": "propia",
+   "name": "Curitas para los hoyos",
+   "frm": "Parque El Mañío",
+   "to": "Parque Las torres Norte",
+   "cargo": "especial",
+   "em": "🩹",
+   "lab": "CURITAS",
+   "failmsg": "Se acabaron las curitas: los hoyos siguen heridos."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcaldesa Bobadilla-Viral",
+   "frm": "Easton Outlet Mall",
+   "to": "Mimbres Teresa San Ignacio",
+   "cargo": "especial",
+   "em": "🩹",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -56,14 +104,24 @@
   ],
   "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
   "story": {
-   "torta": "La tía cumple 80 en Parque Central y tú llevas la torta de 3 pisos desde Ilustre Municipalidad de Quilicura. Cada hoyo y cada choque la desarman. Alcaldesa Bobadilla-Viral prometió tapar los baches... él mismo.",
-   "novia": "La novia se quedó dormida en Metro Ferrocarril. El novio espera en Parroquia Nuestra Señora del Carmen y se le acaba la paciencia. Hora punta en Quilicura: ¡suerte!",
-   "noche": "De noche, un michi sin churu se escapó a Metro Lo Cruzat y su dueña lo espera en Parque de las Naciones. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Metro Lo Cruzat y su dueña lo espera en Parque de las Naciones. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "michi": "Un michi se arrancó en Metro Ferrocarril y su dueña lo espera en Parque Wilson Henríquez con un churu. Si frenas fuerte o chocas, se asusta... y salta del auto.",
+   "compl2": "Llueve en Quilicura y en Parque Teniente Merino esperan completos de Metro Plaza Quilicura. La lluvia los enfría el doble.",
+   "torta2": "Matrimonio en Parque Villa Recsa y la torta sale de Metro Los Libertadores en plena hora punta. ¡Que llegue entera!",
+   "helado": "Hace 34 grados en Quilicura. Lleva los helados de Mall Arauco Quilicura a Parque Central antes de que sean jugo.",
+   "pizza": "La familia espera la pizza en Parque Central Lo Campino. Sale calientita de Ilustre Municipalidad de Quilicura: si se ladea, el queso se va pa un lado.",
+   "propia": "Alcaldesa Bobadilla-Viral quiere ponerle una curita a cada hoyo. Lleva la caja gigante de Parque El Mañío a Parque Las torres Norte.",
+   "puesto": "Alcaldesa Bobadilla-Viral instaló su puesto \"QUILI-CURITAS\" en Mimbres Teresa San Ignacio y se le acabó la mercadería. Llévala desde Easton Outlet Mall: \"¡Le pongo una curita a cada hoyo!\""
   },
   "fin": {
-   "torta": "🎂 ¡Feliz cumpleaños, tía! 📱",
-   "novia": "💒 ¡Sí, acepto! 📱",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 📱"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 📱",
+   "michi": "😺 ¡Michi en casa y con su churu! 📱",
+   "compl2": "🌭 ¡Calientitos pese a la lluvia! 📱",
+   "torta2": "🎂 ¡Torta entera y novios felices! 📱",
+   "helado": "🍦 ¡Heladitos para todos! 📱",
+   "pizza": "🍕 ¡Pizza perfecta! 📱",
+   "propia": "🩹 ¡Hoyos curados! 📱",
+   "puesto": "🩹 ¡Puesto abastecido! 📱"
   },
   "efecto": "selfie",
   "color": "#e84393",
@@ -73,6 +131,14 @@
    "items": "🩹🩹🩹",
    "cartel": "QUILI-CURITAS",
    "gorro": "👩‍⚕️"
+  },
+  "mision": {
+   "name": "Curitas para los hoyos",
+   "em": "🩹",
+   "lab": "CURITAS",
+   "fail": "Se acabaron las curitas: los hoyos siguen heridos.",
+   "story": "{ALC} quiere ponerle una curita a cada hoyo. Lleva la caja gigante de {A} a {B}.",
+   "fin": "🩹 ¡Hoyos curados!"
   }
  }
 }

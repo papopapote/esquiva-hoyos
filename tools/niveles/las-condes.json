@@ -1,20 +1,77 @@
 {
  "levels": [
   {
-   "id": "feria",
-   "name": "Huevos de All Food Market",
-   "frm": "All Food Market",
-   "to": "Parque Santa Rosa de Apoquindo",
-   "cargo": "huevos",
-   "feria": true
-  },
-  {
-   "id": "sopa",
-   "name": "Sopaipillas con lluvia en Las Condes",
+   "id": "panpascua",
+   "name": "Pan de Pascua",
    "frm": "Metro Escuela Militar",
    "to": "Parque Titanium",
-   "cargo": "sopaipillas",
-   "rain": true
+   "cargo": "especial",
+   "em": "🍞",
+   "lab": "PAN ENTERO",
+   "failmsg": "Quedó en migas."
+  },
+  {
+   "id": "chocolates",
+   "name": "Chocolates del día del amor",
+   "frm": "Metro Manquehue",
+   "to": "Parque Avenida Presidente Errázuriz",
+   "cargo": "especial",
+   "em": "🍫",
+   "lab": "CHOCOLATES ENTEROS",
+   "failmsg": "Se derritieron. Amor líquido."
+  },
+  {
+   "id": "mariachis",
+   "name": "Serenata con mariachis",
+   "frm": "Metro Hernando de Magallanes",
+   "to": "Parque Brasilia",
+   "cargo": "especial",
+   "rush": true,
+   "em": "🎺",
+   "lab": "MARIACHIS AFINADOS",
+   "failmsg": "Llegaron tarde y desafinados."
+  },
+  {
+   "id": "confort",
+   "name": "El confort de emergencia",
+   "frm": "Metro El Golf",
+   "to": "Parque Vespucio Oriente",
+   "cargo": "especial",
+   "rush": true,
+   "em": "🧻",
+   "lab": "ROLLOS EN LA BOLSA",
+   "failmsg": "Se desarmaron los rollos por toda la calle."
+  },
+  {
+   "id": "gas",
+   "name": "El balón de gas",
+   "frm": "Metro Alcántara",
+   "to": "Parque Araucano",
+   "cargo": "especial",
+   "rain": true,
+   "em": "🔥",
+   "lab": "BALÓN BIEN AMARRADO",
+   "failmsg": "El balón se soltó y rodó dos cuadras."
+  },
+  {
+   "id": "propia",
+   "name": "El murciélago del Conde",
+   "frm": "Museo de Ilusiones y Ciencia",
+   "to": "Monumento Ecuestre al Libertador General",
+   "cargo": "especial",
+   "em": "🦇",
+   "lab": "CALMA DEL MURCIÉLAGO",
+   "failmsg": "El murciélago se escapó al Costanera Center."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcaldesa San Martín-Salgan",
+   "frm": "All Food Market",
+   "to": "Museo Militar",
+   "cargo": "especial",
+   "em": "🏰",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -57,14 +114,24 @@
   ],
   "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
   "story": {
-   "feria": "La abuela necesita una docena de huevos de All Food Market y los espera en Parque Santa Rosa de Apoquindo. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcaldesa San Martín-Salgan anda por ahí haciendo de todo.",
-   "sopa": "Llueve en Las Condes: tiempo de sopaipillas. Llévalas crocantes de Metro Escuela Militar a Parque Titanium sin que se pongan aguachentas. Ojo con las calles que se anegan.",
-   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Las Condes y su dueña lo espera en Parque Cerro Colorado. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Las Condes y su dueña lo espera en Parque Cerro Colorado. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "panpascua": "El pan de Pascua de Metro Escuela Militar es para la cena en Parque Titanium. Que no se le caigan las frutas confitadas.",
+   "chocolates": "Hoy es el día del amor. Los chocolates van de Metro Manquehue a Parque Avenida Presidente Errázuriz antes de que se derritan.",
+   "mariachis": "Serenata sorpresa en Parque Brasilia. Los mariachis van en el auto desde Metro Hernando de Magallanes y no pueden llegar tarde.",
+   "confort": "Emergencia en Parque Vespucio Oriente: se acabó el papel. Lleva el paquete de Metro El Golf. ¡Urgente!",
+   "gas": "Hace frío y en Parque Araucano se acabó el gas. Lleva el balón desde Metro Alcántara, bien amarrado.",
+   "propia": "El Conde perdió a su mascota en Museo de Ilusiones y Ciencia. Llévala al castillo en Monumento Ecuestre al Libertador General antes de que salga el sol.",
+   "puesto": "Alcaldesa San Martín-Salgan instaló su puesto \"CASTILLO DEL CONDE\" en Museo Militar y se le acabó la mercadería. Llévala desde All Food Market: \"¡Bienvenidos a mi castillo... salgan de mi castillo!\""
   },
   "fin": {
-   "feria": "🥚 ¡Huevos sanos para la abuela! 🚪",
-   "sopa": "🟠 ¡Sopaipillas crocantes! 🚪",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 🚪"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🚪",
+   "panpascua": "🍞 ¡Pan de Pascua entero! 🚪",
+   "chocolates": "🍫 ¡Amor con chocolate! 🚪",
+   "mariachis": "🎺 ¡Ay, ay, ay, ay! 🚪",
+   "confort": "🧻 ¡Emergencia resuelta! 🚪",
+   "gas": "🔥 ¡Calefacción para todos! 🚪",
+   "propia": "🦇 ¡Bienvenido al castillo... ahora sálgase! 🚪",
+   "puesto": "🏰 ¡Puesto abastecido! 🚪"
   },
   "efecto": "transito",
   "color": "#1e3799",
@@ -74,6 +141,14 @@
    "items": "🏰🦇🍷",
    "cartel": "CASTILLO DEL CONDE",
    "gorro": "🧛"
+  },
+  "mision": {
+   "name": "El murciélago del Conde",
+   "em": "🦇",
+   "lab": "CALMA DEL MURCIÉLAGO",
+   "fail": "El murciélago se escapó al Costanera Center.",
+   "story": "El Conde perdió a su mascota en {A}. Llévala al castillo en {B} antes de que salga el sol.",
+   "fin": "🦇 ¡Bienvenido al castillo... ahora sálgase!"
   }
  }
 }

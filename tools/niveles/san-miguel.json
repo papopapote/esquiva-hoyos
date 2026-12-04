@@ -1,19 +1,75 @@
 {
  "levels": [
   {
-   "id": "torta",
-   "name": "La torta de San Miguel",
-   "frm": "Paseo Vial",
-   "to": "Parque Inundable Víctor Jara",
-   "cargo": "torta"
+   "id": "pez",
+   "name": "El pez dorado",
+   "frm": "Metro Lo Vial",
+   "to": "Parque Intercomunal Victor Jara",
+   "cargo": "especial",
+   "em": "🐠",
+   "lab": "AGUA EN LA PECERA",
+   "failmsg": "Quedó el pez sin agua. ¡Rápido, una taza!"
   },
   {
-   "id": "novia",
-   "name": "La novia atrasada de San Miguel",
-   "frm": "Metro Lo Vial",
-   "to": "Parroquia La Resurreción del Señor",
-   "cargo": "novia",
-   "rush": true
+   "id": "quiltro",
+   "name": "El quiltro adoptado",
+   "frm": "Metro Ciudad del Niño",
+   "to": "Parque Llano Subercaseaux",
+   "cargo": "especial",
+   "em": "🐶",
+   "lab": "CALMA DEL QUILTRO",
+   "failmsg": "El quiltro se bajó a perseguir una micro."
+  },
+  {
+   "id": "loro",
+   "name": "El loro que repite todo",
+   "frm": "Metro Bío Bío",
+   "to": "Metro San Miguel",
+   "cargo": "especial",
+   "em": "🦜",
+   "lab": "CALMA DEL LORO",
+   "failmsg": "El loro se voló gritando \"¡hoyooo!\"."
+  },
+  {
+   "id": "abuela",
+   "name": "La abuela al bingo",
+   "frm": "Cenco El Llano",
+   "to": "Iglesia Ministerio Familiar Cristiano",
+   "cargo": "especial",
+   "rush": true,
+   "em": "👵",
+   "lab": "PACIENCIA DE LA ABUELA",
+   "failmsg": "La abuela se fue en micro y te retó."
+  },
+  {
+   "id": "guagua",
+   "name": "La guagua dormida",
+   "frm": "Metro El Llano",
+   "to": "Metro Departamental",
+   "cargo": "especial",
+   "em": "👶",
+   "lab": "GUAGUA DORMIDA",
+   "failmsg": "¡Se despertó! Llanto nivel jefe final."
+  },
+  {
+   "id": "propia",
+   "name": "El dragoncito",
+   "frm": "Paseo Vial",
+   "to": "Parque Inundable Víctor Jara",
+   "cargo": "especial",
+   "em": "🐉",
+   "lab": "CALMA DEL DRAGÓN",
+   "failmsg": "El dragón se enojó y quemó un letrero."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcaldesa Bown-Letreros",
+   "frm": "Espacio Urbano Gran Avenida",
+   "to": "Ilustre Municipalidad de San Miguel",
+   "cargo": "especial",
+   "em": "🐉",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -56,14 +112,24 @@
   ],
   "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
   "story": {
-   "torta": "La tía cumple 80 en Parque Inundable Víctor Jara y tú llevas la torta de 3 pisos desde Paseo Vial. Cada hoyo y cada choque la desarman. Alcaldesa Bown-Letreros prometió tapar los baches... él mismo.",
-   "novia": "La novia se quedó dormida en Metro Lo Vial. El novio espera en Parroquia La Resurreción del Señor y se le acaba la paciencia. Hora punta en San Miguel: ¡suerte!",
-   "noche": "De noche, un michi sin churu se escapó a Metro Departamental y su dueña lo espera en Estadio El Llano. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Metro Departamental y su dueña lo espera en Estadio El Llano. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "pez": "El pez dorado se cambia de casa: de Metro Lo Vial a Parque Intercomunal Victor Jara. Cada hoyo bota agua de la pecera.",
+   "quiltro": "Un quiltro de Metro Ciudad del Niño fue adoptado y su nueva familia lo espera en Parque Llano Subercaseaux. Se marea en las curvas.",
+   "loro": "Lleva al loro de Metro Bío Bío a Metro San Miguel. Ya aprendió a decir \"¡hoyo!\" y \"¡Alcaldesa Bown-Letreros!\".",
+   "abuela": "El bingo de la parroquia empieza en Iglesia Ministerio Familiar Cristiano y la abuela está en Cenco El Llano. Si llega tarde, pierde el cartón ganador.",
+   "guagua": "La guagua por fin se durmió en Metro El Llano. Llévala a Metro Departamental sin despertarla: cada hoyo es un riesgo.",
+   "propia": "San Miguel venció al dragón, pero quedó un dragoncito guagua en Paseo Vial. Llévalo al refugio en Parque Inundable Víctor Jara.",
+   "puesto": "Alcaldesa Bown-Letreros instaló su puesto \"SAN MIGUEL VS. EL DRAGÓN\" en Ilustre Municipalidad de San Miguel y se le acabó la mercadería. Llévala desde Espacio Urbano Gran Avenida: \"¡Derroto al dragón del bache!\""
   },
   "fin": {
-   "torta": "🎂 ¡Feliz cumpleaños, tía! 🪧",
-   "novia": "💒 ¡Sí, acepto! 🪧",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 🪧"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🪧",
+   "pez": "🐠 ¡Pez feliz en su nueva casa! 🪧",
+   "quiltro": "🐶 ¡Quiltro con familia nueva! 🪧",
+   "loro": "🦜 ¡Loro entregado (y hablando)! 🪧",
+   "abuela": "👵 ¡BINGO! 🪧",
+   "guagua": "👶 ¡Siguió durmiendo! 🪧",
+   "propia": "🐉 ¡Dragoncito a salvo! 🪧",
+   "puesto": "🐉 ¡Puesto abastecido! 🪧"
   },
   "efecto": "escritorio",
   "color": "#e17055",
@@ -73,6 +139,14 @@
    "items": "🐉⚔️🛡️",
    "cartel": "SAN MIGUEL VS. EL DRAGÓN",
    "gorro": "🪖"
+  },
+  "mision": {
+   "name": "El dragoncito",
+   "em": "🐉",
+   "lab": "CALMA DEL DRAGÓN",
+   "fail": "El dragón se enojó y quemó un letrero.",
+   "story": "San Miguel venció al dragón, pero quedó un dragoncito guagua en {A}. Llévalo al refugio en {B}.",
+   "fin": "🐉 ¡Dragoncito a salvo!"
   }
  }
 }

@@ -1,20 +1,74 @@
 {
  "levels": [
   {
-   "id": "feria",
-   "name": "Huevos de Feria Parque Bustamante",
-   "frm": "Feria Parque Bustamante",
-   "to": "Parque Inés de Suárez",
-   "cargo": "huevos",
-   "feria": true
-  },
-  {
-   "id": "sopa",
-   "name": "Sopaipillas con lluvia en Providencia",
+   "id": "sillon",
+   "name": "La mudanza del sillón",
    "frm": "Metro Inés de Suárez",
    "to": "Parque Uruguay",
-   "cargo": "sopaipillas",
-   "rain": true
+   "cargo": "especial",
+   "em": "🛋️",
+   "lab": "SILLÓN ENTERO",
+   "failmsg": "El sillón perdió un brazo."
+  },
+  {
+   "id": "plantas",
+   "name": "Las plantas de la vecina",
+   "frm": "Metro Salvador",
+   "to": "Parque República de Ecuador",
+   "cargo": "especial",
+   "em": "🪴",
+   "lab": "TIERRA EN LA MACETA",
+   "failmsg": "Llegaron puros palitos."
+  },
+  {
+   "id": "trofeo",
+   "name": "El trofeo del campeonato",
+   "frm": "Metro Los Leones",
+   "to": "Parque Balmaceda",
+   "cargo": "especial",
+   "em": "🏆",
+   "lab": "TROFEO BRILLANTE",
+   "failmsg": "La copa quedó abollada."
+  },
+  {
+   "id": "piano",
+   "name": "El piano del colegio",
+   "frm": "Metro Pedro de Valdivia",
+   "to": "Parque Inés de Suárez",
+   "cargo": "especial",
+   "em": "🎹",
+   "lab": "PIANO AFINADO",
+   "failmsg": "El piano sonó como bocina de micro."
+  },
+  {
+   "id": "maqueta",
+   "name": "La maqueta del colegio",
+   "frm": "Metro Manuel Montt",
+   "to": "Parque Bustamante",
+   "cargo": "especial",
+   "em": "🪐",
+   "lab": "MAQUETA ENTERA",
+   "failmsg": "Se cayeron los planetas."
+  },
+  {
+   "id": "propia",
+   "name": "Anticuchos de la batalla",
+   "frm": "Museo Nacional de Bomberos de Chile",
+   "to": "Patio Bellavista",
+   "cargo": "especial",
+   "em": "🍢",
+   "lab": "ANTICUCHOS CALIENTES",
+   "failmsg": "Llegaron fríos. Nota 1 en la batalla del anticucho."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde Bellolio-Pincho",
+   "frm": "Mini Market Matin",
+   "to": "Museo del Hongo",
+   "cargo": "especial",
+   "em": "😇",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -57,14 +111,24 @@
   ],
   "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
   "story": {
-   "feria": "La abuela necesita una docena de huevos de Feria Parque Bustamante y los espera en Parque Inés de Suárez. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Bellolio-Pincho anda por ahí haciendo de todo.",
-   "sopa": "Llueve en Providencia: tiempo de sopaipillas. Llévalas crocantes de Metro Inés de Suárez a Parque Uruguay sin que se pongan aguachentas. Ojo con las calles que se anegan.",
-   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Providencia y su dueña lo espera en Parque Canal San Carlos. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Providencia y su dueña lo espera en Parque Canal San Carlos. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "sillon": "La tía se cambia de casa: el sillón va de Metro Inés de Suárez a Parque Uruguay en el techo.",
+   "plantas": "La vecina se cambió a Parque República de Ecuador y sus plantas siguen en Metro Salvador. Que no se caiga la tierra.",
+   "trofeo": "El equipo del barrio salió campeón. Lleva la copa de Metro Los Leones a Parque Balmaceda para la celebración.",
+   "piano": "El acto del colegio es en Parque Inés de Suárez y el piano viene desde Metro Pedro de Valdivia. Cada hoyo lo desafina.",
+   "maqueta": "La maqueta del sistema solar se entrega hoy en Parque Bustamante. Está en Metro Manuel Montt: ¡que no se caiga Saturno!",
+   "propia": "Se juega la Batalla del Anticucho en Patio Bellavista. Llévalos calentitos desde Museo Nacional de Bomberos de Chile.",
+   "puesto": "Alcalde Bellolio-Pincho instaló su puesto \"DIVINA PROVIDENCIA\" en Museo del Hongo y se le acabó la mercadería. Llévala desde Mini Market Matin: \"¡Que la Providencia tape este hoyo!\""
   },
   "fin": {
-   "feria": "🥚 ¡Huevos sanos para la abuela! 🍢",
-   "sopa": "🟠 ¡Sopaipillas crocantes! 🍢",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 🍢"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🍢",
+   "sillon": "🛋️ ¡Sillón instalado! 🍢",
+   "plantas": "🪴 ¡Plantas felices! 🍢",
+   "trofeo": "🏆 ¡Campeones! 🍢",
+   "piano": "🎹 ¡Concierto afinado! 🍢",
+   "maqueta": "🪐 ¡Nota 7! 🍢",
+   "propia": "🍢 ¡Anticucho nota 7! 🍢",
+   "puesto": "😇 ¡Puesto abastecido! 🍢"
   },
   "efecto": "escritorio",
   "color": "#5f27cd",
@@ -74,6 +138,14 @@
    "items": "😇☁️🌈",
    "cartel": "DIVINA PROVIDENCIA",
    "gorro": "😇"
+  },
+  "mision": {
+   "name": "Anticuchos de la batalla",
+   "em": "🍢",
+   "lab": "ANTICUCHOS CALIENTES",
+   "fail": "Llegaron fríos. Nota 1 en la batalla del anticucho.",
+   "story": "Se juega la Batalla del Anticucho en {B}. Llévalos calentitos desde {A}.",
+   "fin": "🍢 ¡Anticucho nota 7!"
   }
  }
 }

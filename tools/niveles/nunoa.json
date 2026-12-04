@@ -1,20 +1,75 @@
 {
  "levels": [
   {
-   "id": "feria",
-   "name": "Huevos de Feria Emilia Téllez",
-   "frm": "Feria Emilia Téllez",
-   "to": "Parque Casa de la Cultura",
-   "cargo": "huevos",
-   "feria": true
+   "id": "remedios",
+   "name": "Los remedios del tata",
+   "frm": "Metro Ñuñoa",
+   "to": "Parque Alcalde Ramón Cruz",
+   "cargo": "especial",
+   "rush": true,
+   "em": "💊",
+   "lab": "A LA HORA",
+   "failmsg": "Llegaste tarde y el tata te retó."
   },
   {
-   "id": "novia",
-   "name": "La novia atrasada de Ñuñoa",
+   "id": "lentes",
+   "name": "Los lentes del tata",
+   "frm": "Metro Villa Frei",
+   "to": "Parque Canal San Carlos",
+   "cargo": "especial",
+   "em": "👓",
+   "lab": "LENTES SIN RAYAR",
+   "failmsg": "Los lentes quedaron rayados."
+  },
+  {
+   "id": "chupallas",
+   "name": "Chupallas para el 18",
+   "frm": "Metro Monseñor Eyzaguirre",
+   "to": "Parque Germán Picó Cañas",
+   "cargo": "especial",
+   "em": "👒",
+   "lab": "CHUPALLAS SIN APLASTAR",
+   "failmsg": "Quedaron aplastadas como sombrero de copa."
+  },
+  {
+   "id": "volantin",
+   "name": "El volantín",
+   "frm": "Metro Estadio Nacional",
+   "to": "Parque MinistroBenjamín Teplinzky Lijavetzky",
+   "cargo": "especial",
+   "em": "🪁",
+   "lab": "PAPEL SIN ROMPER",
+   "failmsg": "Se rompió el volantín. Quedó la pura cola."
+  },
+  {
+   "id": "arbolito",
+   "name": "El arbolito de Pascua",
    "frm": "Metro Plaza Egaña",
-   "to": "Parroquia Nuestra Señora del Carmen",
-   "cargo": "novia",
-   "rush": true
+   "to": "Parque Juan XXIII",
+   "cargo": "especial",
+   "em": "🎄",
+   "lab": "ADORNOS EN SU LUGAR",
+   "failmsg": "Se cayeron todos los adornos."
+  },
+  {
+   "id": "propia",
+   "name": "Café vegano a la plaza",
+   "frm": "Casa de la Memoria José Domingo Cañas",
+   "to": "Museo Geológico Sernageomin",
+   "cargo": "especial",
+   "em": "☕",
+   "lab": "CAFÉ SIN DERRAMAR",
+   "failmsg": "Se derramó el café de avena. Drama en Ñuñork."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde Sichelfie",
+   "frm": "Feria Emilia Téllez",
+   "to": "Parque Casa de la Cultura",
+   "cargo": "especial",
+   "em": "🚲",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -60,14 +115,24 @@
   ],
   "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
   "story": {
-   "feria": "La abuela necesita una docena de huevos de Feria Emilia Téllez y los espera en Parque Casa de la Cultura. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Sichelfie anda por ahí haciendo de todo.",
-   "novia": "La novia se quedó dormida en Metro Plaza Egaña. El novio espera en Parroquia Nuestra Señora del Carmen y se le acaba la paciencia. Hora punta en Ñuñoa: ¡suerte!",
-   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Ñuñoa y su dueña lo espera en Estadio Nacional Julio Martínez Prádanos. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Ñuñoa y su dueña lo espera en Estadio Nacional Julio Martínez Prádanos. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "remedios": "El tata necesita sus remedios en Parque Alcalde Ramón Cruz a la hora. Están en Metro Ñuñoa.",
+   "lentes": "El tata dejó los lentes en Metro Villa Frei y no puede leer el diario en Parque Canal San Carlos.",
+   "chupallas": "Se viene el 18: las chupallas van de Metro Monseñor Eyzaguirre a la ramada en Parque Germán Picó Cañas.",
+   "volantin": "Hay viento en Parque MinistroBenjamín Teplinzky Lijavetzky y el volantín está en Metro Estadio Nacional. ¡Que no se rompa el papel!",
+   "arbolito": "Se viene la Navidad. El arbolito va de Metro Plaza Egaña a Parque Juan XXIII con todos los adornos puestos.",
+   "propia": "La reunión de la asamblea en Museo Geológico Sernageomin no parte sin café de avena. Llévalo de Casa de la Memoria José Domingo Cañas sin derramar: ¡bájate del auto... no, todavía no!",
+   "puesto": "Alcalde Sichelfie instaló su puesto \"ÑUÑORK · CAFÉ VEGANO\" en Parque Casa de la Cultura y se le acabó la mercadería. Llévala desde Feria Emilia Téllez: \"¡Bájate del auto y súbete a la bici, vecino!\""
   },
   "fin": {
-   "feria": "🥚 ¡Huevos sanos para la abuela! 🤳",
-   "novia": "💒 ¡Sí, acepto! 🤳",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 🤳"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🤳",
+   "remedios": "💊 ¡A tiempo, tata! 🤳",
+   "lentes": "👓 ¡El tata ya puede leer! 🤳",
+   "chupallas": "👒 ¡Viva Chile! 🤳",
+   "volantin": "🪁 ¡Volantín al cielo! 🤳",
+   "arbolito": "🎄 ¡Feliz Navidad! 🤳",
+   "propia": "☕ ¡Café vegano y asamblea feliz! 🤳",
+   "puesto": "🚲 ¡Puesto abastecido! 🤳"
   },
   "efecto": "selfie",
   "color": "#6d8a5a",
@@ -80,6 +145,14 @@
    "ropa": "sweater",
    "lentes": true,
    "barba": true
+  },
+  "mision": {
+   "name": "Café vegano a la plaza",
+   "em": "☕",
+   "lab": "CAFÉ SIN DERRAMAR",
+   "fail": "Se derramó el café de avena. Drama en Ñuñork.",
+   "story": "La reunión de la asamblea en {B} no parte sin café de avena. Llévalo de {A} sin derramar: ¡bájate del auto... no, todavía no!",
+   "fin": "☕ ¡Café vegano y asamblea feliz!"
   }
  }
 }

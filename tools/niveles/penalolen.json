@@ -1,19 +1,75 @@
 {
  "levels": [
   {
-   "id": "torta",
-   "name": "La torta de Peñalolén",
-   "frm": "Ilustre Municipalidad de Peñalolén",
-   "to": "Parque Ciclovía Las Perdices",
-   "cargo": "torta"
+   "id": "mote",
+   "name": "Mote con huesillo",
+   "frm": "Metro Quilín",
+   "to": "Parque Los Encinos",
+   "cargo": "especial",
+   "em": "🍑",
+   "lab": "MOTE SIN DERRAMAR",
+   "failmsg": "Se derramó el jugo. Quedó puro mote."
   },
   {
-   "id": "novia",
-   "name": "La novia atrasada de Peñalolén",
-   "frm": "Metro Quilín",
-   "to": "Iglesia Fuente de Vida",
-   "cargo": "novia",
-   "rush": true
+   "id": "pastel",
+   "name": "Pastel de choclo",
+   "frm": "Museo de Arte Modesto y Expreso Imaginario",
+   "to": "Parque Tobalaba - Canal San Carlos",
+   "cargo": "especial",
+   "em": "🥧",
+   "lab": "PASTEL ENTERO",
+   "failmsg": "El pastel se dio vuelta."
+  },
+  {
+   "id": "cazuela",
+   "name": "Cazuela para el frío",
+   "frm": "Parque Cousiño Macul",
+   "to": "Parque Avenida Quilin",
+   "cargo": "especial",
+   "rain": true,
+   "em": "🍲",
+   "lab": "CALDO EN LA OLLA",
+   "failmsg": "Se derramó el caldo: llegó pura papa."
+  },
+  {
+   "id": "humitas",
+   "name": "Humitas de la abuela",
+   "frm": "Parque Avenida Quilín",
+   "to": "Parque Ciclovía Las Perdices",
+   "cargo": "especial",
+   "em": "🌽",
+   "lab": "HUMITAS AMARRADAS",
+   "failmsg": "Se desamarraron todas."
+  },
+  {
+   "id": "kuchen",
+   "name": "Kuchen de la vecina",
+   "frm": "Museo del Vino",
+   "to": "Metro Quilín",
+   "cargo": "especial",
+   "em": "🍰",
+   "lab": "KUCHEN ENTERO",
+   "failmsg": "El kuchen quedó como migas."
+  },
+  {
+   "id": "propia",
+   "name": "Empanadas para la peña",
+   "frm": "Museo del Vino",
+   "to": "Viña Aquitania",
+   "cargo": "especial",
+   "em": "🥟",
+   "lab": "EMPANADAS CALIENTES",
+   "failmsg": "Llegaron frías. La peña se fue a otra peña."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde Concha-123",
+   "frm": "Mall Chino",
+   "to": "Parque Viña Cousiño Macul",
+   "cargo": "especial",
+   "em": "🎸",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -56,14 +112,24 @@
   ],
   "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
   "story": {
-   "torta": "La tía cumple 80 en Parque Ciclovía Las Perdices y tú llevas la torta de 3 pisos desde Ilustre Municipalidad de Peñalolén. Cada hoyo y cada choque la desarman. Alcalde Concha-123 prometió tapar los baches... él mismo.",
-   "novia": "La novia se quedó dormida en Metro Quilín. El novio espera en Iglesia Fuente de Vida y se le acaba la paciencia. Hora punta en Peñalolén: ¡suerte!",
-   "noche": "De noche, un michi sin churu se escapó a Metro Macul y su dueña lo espera en Parque Avenida Departamental. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Metro Macul y su dueña lo espera en Parque Avenida Departamental. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "mote": "Lleva el mote con huesillo de Metro Quilín a Parque Los Encinos sin derramar ni una gota de jugo.",
+   "pastel": "El almuerzo del domingo es en Parque Tobalaba - Canal San Carlos y el pastel de choclo sale del horno en Museo de Arte Modesto y Expreso Imaginario.",
+   "cazuela": "Llueve y hace frío. Lleva la olla de cazuela de Parque Cousiño Macul a Parque Avenida Quilin sin derramar el caldo.",
+   "humitas": "La abuela hizo humitas en Parque Avenida Quilín y las esperan en Parque Ciclovía Las Perdices. Que no se desamarren.",
+   "kuchen": "La vecina mandó un kuchen de Museo del Vino para la reunión de la junta de vecinos en Metro Quilín.",
+   "propia": "Hay peña folclórica en Viña Aquitania y las empanadas salen de Museo del Vino. Llévalas calientitas.",
+   "puesto": "Alcalde Concha-123 instaló su puesto \"PEÑA-LOLÉN FOLCLÓRICA\" en Parque Viña Cousiño Macul y se le acabó la mercadería. Llévala desde Mall Chino: \"¡Una peña con empanadas y guitarreo!\""
   },
   "fin": {
-   "torta": "🎂 ¡Feliz cumpleaños, tía! 🗳️",
-   "novia": "💒 ¡Sí, acepto! 🗳️",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 🗳️"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🗳️",
+   "mote": "🍑 ¡Mote con huesillo al pie! 🗳️",
+   "pastel": "🥧 ¡Pastel de choclo con azuquita! 🗳️",
+   "cazuela": "🍲 ¡Cazuela calentita! 🗳️",
+   "humitas": "🌽 ¡Humitas con tomate! 🗳️",
+   "kuchen": "🍰 ¡Kuchen para la junta! 🗳️",
+   "propia": "🥟 ¡Empanadas y guitarreo! 🗳️",
+   "puesto": "🎸 ¡Puesto abastecido! 🗳️"
   },
   "efecto": "escritorio",
   "color": "#00b894",
@@ -73,6 +139,14 @@
    "items": "🎸🥟🪕",
    "cartel": "PEÑA-LOLÉN FOLCLÓRICA",
    "gorro": ""
+  },
+  "mision": {
+   "name": "Empanadas para la peña",
+   "em": "🥟",
+   "lab": "EMPANADAS CALIENTES",
+   "fail": "Llegaron frías. La peña se fue a otra peña.",
+   "story": "Hay peña folclórica en {B} y las empanadas salen de {A}. Llévalas calientitas.",
+   "fin": "🥟 ¡Empanadas y guitarreo!"
   }
  }
 }

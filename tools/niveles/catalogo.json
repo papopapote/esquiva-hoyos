@@ -1,0 +1,1331 @@
+[
+ {
+  "id": "feria",
+  "name": "Huevos de {A}",
+  "cargo": "huevos",
+  "story": "La abuela necesita una docena de huevos de {A} y los espera en {B}. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran!",
+  "fin": "🥚 ¡Huevos sanos para la abuela!",
+  "em": null,
+  "lab": null,
+  "fail": null,
+  "fk": [
+   "feria"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ],
+  "feria": true
+ },
+ {
+  "id": "novia",
+  "name": "La novia atrasada de {CN}",
+  "cargo": "novia",
+  "story": "La novia se quedó dormida en {A}. El novio espera en {B} y se le acaba la paciencia. Hora punta en {CN}: ¡suerte!",
+  "fin": "💒 ¡Sí, acepto!",
+  "em": null,
+  "lab": null,
+  "fail": null,
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "iglesia"
+  ],
+  "rush": true
+ },
+ {
+  "id": "compl",
+  "name": "Completos para el partido",
+  "cargo": "completos",
+  "story": "Hay partido en {B} y la galería quiere completos de {A}. Se enfrían con el tiempo y con los charcos.",
+  "fin": "🌭 ¡Completos calientes y con palta!",
+  "em": null,
+  "lab": null,
+  "fail": null,
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "estadio",
+   "parque",
+   "icono",
+   "mall"
+  ]
+ },
+ {
+  "id": "torta",
+  "name": "La torta de la tía",
+  "cargo": "torta",
+  "story": "La tía cumple 80 en {B} y llevas la torta de 3 pisos desde {A}. Cada hoyo y cada choque la desarman.",
+  "fin": "🎂 ¡Feliz cumpleaños, tía!",
+  "em": null,
+  "lab": null,
+  "fail": null,
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "sopa",
+  "name": "Sopaipillas con lluvia",
+  "cargo": "sopaipillas",
+  "story": "Llueve en {CN}: tiempo de sopaipillas. Llévalas crocantes de {A} a {B}. Ojo con las calles que se anegan.",
+  "fin": "🟠 ¡Sopaipillas crocantes!",
+  "em": null,
+  "lab": null,
+  "fail": null,
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ],
+  "rain": true
+ },
+ {
+  "id": "michi",
+  "name": "Michi sin churu",
+  "cargo": "gato",
+  "story": "Un michi se arrancó en {A} y su dueña lo espera en {B} con un churu. Si frenas fuerte o chocas, se asusta... y salta del auto.",
+  "fin": "😺 ¡Michi en casa y con su churu!",
+  "em": null,
+  "lab": null,
+  "fail": null,
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "compl2",
+  "name": "Completos bajo la lluvia",
+  "cargo": "completos",
+  "story": "Llueve en {CN} y en {B} esperan completos de {A}. La lluvia los enfría el doble.",
+  "fin": "🌭 ¡Calientitos pese a la lluvia!",
+  "em": null,
+  "lab": null,
+  "fail": null,
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ],
+  "rain": true
+ },
+ {
+  "id": "torta2",
+  "name": "La torta en hora punta",
+  "cargo": "torta",
+  "story": "Matrimonio en {B} y la torta sale de {A} en plena hora punta. ¡Que llegue entera!",
+  "fin": "🎂 ¡Torta entera y novios felices!",
+  "em": null,
+  "lab": null,
+  "fail": null,
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ],
+  "rush": true
+ },
+ {
+  "id": "helado",
+  "name": "Helados antes que se derritan",
+  "cargo": "especial",
+  "story": "Hace 34 grados en {CN}. Lleva los helados de {A} a {B} antes de que sean jugo.",
+  "fin": "🍦 ¡Heladitos para todos!",
+  "em": "🍦",
+  "lab": "HELADO SIN DERRETIR",
+  "fail": "Llegó una sopa de helado.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "pizza",
+  "name": "Pizza familiar",
+  "cargo": "especial",
+  "story": "La familia espera la pizza en {B}. Sale calientita de {A}: si se ladea, el queso se va pa un lado.",
+  "fin": "🍕 ¡Pizza perfecta!",
+  "em": "🍕",
+  "lab": "PIZZA CALIENTE",
+  "fail": "Llegó todo el queso en una esquina.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "marraqueta",
+  "name": "Marraquetas para la once",
+  "cargo": "especial",
+  "story": "Son las 6 y en {B} no hay pan. Lleva las marraquetas calientitas de {A}.",
+  "fin": "🥖 ¡Once con pan calentito!",
+  "em": "🥖",
+  "lab": "PAN CALENTITO",
+  "fail": "El pan llegó duro como ladrillo.",
+  "fk": [
+   "feria",
+   "mall",
+   "metro"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "mote",
+  "name": "Mote con huesillo",
+  "cargo": "especial",
+  "story": "Lleva el mote con huesillo de {A} a {B} sin derramar ni una gota de jugo.",
+  "fin": "🍑 ¡Mote con huesillo al pie!",
+  "em": "🍑",
+  "lab": "MOTE SIN DERRAMAR",
+  "fail": "Se derramó el jugo. Quedó puro mote.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "pastel",
+  "name": "Pastel de choclo",
+  "cargo": "especial",
+  "story": "El almuerzo del domingo es en {B} y el pastel de choclo sale del horno en {A}.",
+  "fin": "🥧 ¡Pastel de choclo con azuquita!",
+  "em": "🥧",
+  "lab": "PASTEL ENTERO",
+  "fail": "El pastel se dio vuelta.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "cazuela",
+  "name": "Cazuela para el frío",
+  "cargo": "especial",
+  "story": "Llueve y hace frío. Lleva la olla de cazuela de {A} a {B} sin derramar el caldo.",
+  "fin": "🍲 ¡Cazuela calentita!",
+  "em": "🍲",
+  "lab": "CALDO EN LA OLLA",
+  "fail": "Se derramó el caldo: llegó pura papa.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ],
+  "rain": true
+ },
+ {
+  "id": "humitas",
+  "name": "Humitas de la abuela",
+  "cargo": "especial",
+  "story": "La abuela hizo humitas en {A} y las esperan en {B}. Que no se desamarren.",
+  "fin": "🌽 ¡Humitas con tomate!",
+  "em": "🌽",
+  "lab": "HUMITAS AMARRADAS",
+  "fail": "Se desamarraron todas.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "kuchen",
+  "name": "Kuchen de la vecina",
+  "cargo": "especial",
+  "story": "La vecina mandó un kuchen de {A} para la reunión de la junta de vecinos en {B}.",
+  "fin": "🍰 ¡Kuchen para la junta!",
+  "em": "🍰",
+  "lab": "KUCHEN ENTERO",
+  "fail": "El kuchen quedó como migas.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "muni",
+   "parque",
+   "icono"
+  ]
+ },
+ {
+  "id": "empanadas",
+  "name": "Empanadas del domingo",
+  "cargo": "especial",
+  "story": "Domingo de empanadas: salen de {A} y la familia espera en {B}. Se enfrían rápido.",
+  "fin": "🥟 ¡Empanadas calientitas!",
+  "em": "🥟",
+  "lab": "EMPANADAS CALIENTES",
+  "fail": "Llegaron frías. Drama familiar.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "chori",
+  "name": "Choripanes del clásico",
+  "cargo": "especial",
+  "story": "Es el clásico en {B}. Los choripanes salen de {A}: ¡rápido, que parte el partido!",
+  "fin": "🥪 ¡Choripán y gol!",
+  "em": "🥪",
+  "lab": "CHORIPANES CALIENTES",
+  "fail": "Llegaron fríos y perdimos.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "estadio",
+   "parque",
+   "mall"
+  ],
+  "rush": true
+ },
+ {
+  "id": "churrasco",
+  "name": "Churrascos con palta",
+  "cargo": "especial",
+  "story": "Pedido de churrascos con palta de {A} a {B}. Si saltas un hoyo, la palta se escapa.",
+  "fin": "🍔 ¡Churrasco palta-tomate!",
+  "em": "🍔",
+  "lab": "PALTA EN SU LUGAR",
+  "fail": "La palta quedó en el asiento.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "calzones",
+  "name": "Calzones rotos",
+  "cargo": "especial",
+  "story": "La tía frió calzones rotos en {A} para el té de {B}. Ojo con el azúcar flor.",
+  "fin": "🍩 ¡Calzones rotos para el té!",
+  "em": "🍩",
+  "lab": "AZÚCAR FLOR",
+  "fail": "Se voló todo el azúcar flor.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "pez",
+  "name": "El pez dorado",
+  "cargo": "especial",
+  "story": "El pez dorado se cambia de casa: de {A} a {B}. Cada hoyo bota agua de la pecera.",
+  "fin": "🐠 ¡Pez feliz en su nueva casa!",
+  "em": "🐠",
+  "lab": "AGUA EN LA PECERA",
+  "fail": "Quedó el pez sin agua. ¡Rápido, una taza!",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "quiltro",
+  "name": "El quiltro adoptado",
+  "cargo": "especial",
+  "story": "Un quiltro de {A} fue adoptado y su nueva familia lo espera en {B}. Se marea en las curvas.",
+  "fin": "🐶 ¡Quiltro con familia nueva!",
+  "em": "🐶",
+  "lab": "CALMA DEL QUILTRO",
+  "fail": "El quiltro se bajó a perseguir una micro.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "loro",
+  "name": "El loro que repite todo",
+  "cargo": "especial",
+  "story": "Lleva al loro de {A} a {B}. Ya aprendió a decir \"¡hoyo!\" y \"¡{ALC}!\".",
+  "fin": "🦜 ¡Loro entregado (y hablando)!",
+  "em": "🦜",
+  "lab": "CALMA DEL LORO",
+  "fail": "El loro se voló gritando \"¡hoyooo!\".",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "abuela",
+  "name": "La abuela al bingo",
+  "cargo": "especial",
+  "story": "El bingo de la parroquia empieza en {B} y la abuela está en {A}. Si llega tarde, pierde el cartón ganador.",
+  "fin": "👵 ¡BINGO!",
+  "em": "👵",
+  "lab": "PACIENCIA DE LA ABUELA",
+  "fail": "La abuela se fue en micro y te retó.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ],
+  "rush": true
+ },
+ {
+  "id": "guagua",
+  "name": "La guagua dormida",
+  "cargo": "especial",
+  "story": "La guagua por fin se durmió en {A}. Llévala a {B} sin despertarla: cada hoyo es un riesgo.",
+  "fin": "👶 ¡Siguió durmiendo!",
+  "em": "👶",
+  "lab": "GUAGUA DORMIDA",
+  "fail": "¡Se despertó! Llanto nivel jefe final.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "hamster",
+  "name": "El hámster del curso",
+  "cargo": "especial",
+  "story": "El hámster del curso pasa el fin de semana en {B}. Lo recoges en {A}.",
+  "fin": "🐹 ¡Hámster de vacaciones!",
+  "em": "🐹",
+  "lab": "CALMA DEL HÁMSTER",
+  "fail": "El hámster se escapó por el tablero.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "tortuga",
+  "name": "La tortuga apurada",
+  "cargo": "especial",
+  "story": "La tortuga de la familia tiene hora en {B}. Por primera vez en su vida va apurada.",
+  "fin": "🐢 ¡La tortuga más rápida de {CN}!",
+  "em": "🐢",
+  "lab": "CALMA DE LA TORTUGA",
+  "fail": "La tortuga se escondió y no sale más.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ],
+  "rush": true
+ },
+ {
+  "id": "pollitos",
+  "name": "Los pollitos del colegio",
+  "cargo": "especial",
+  "story": "Los pollitos de la clase de ciencias van de {A} a {B}. Pío, pío, ¡cuidado con los baches!",
+  "fin": "🐣 ¡Pollitos a salvo!",
+  "em": "🐣",
+  "lab": "POLLITOS TRANQUILOS",
+  "fail": "Los pollitos se arrancaron por la ventana.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "globos",
+  "name": "Globos del cumpleaños",
+  "cargo": "especial",
+  "story": "El cumpleaños es en {B} y los globos están en {A}. Con cada choque revienta uno.",
+  "fin": "🎈 ¡Fiesta con globos!",
+  "em": "🎈",
+  "lab": "GLOBOS INFLADOS",
+  "fail": "Reventaron todos. Fiesta fome.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "tele",
+  "name": "La tele para la final",
+  "cargo": "especial",
+  "story": "La final es hoy y la tele nueva está en {A}. Llévala a {B} sin trizarla.",
+  "fin": "📺 ¡A ver la final!",
+  "em": "📺",
+  "lab": "TELE SIN TRIZAR",
+  "fail": "Pantalla trizada: la final se vio en el celular.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "sillon",
+  "name": "La mudanza del sillón",
+  "cargo": "especial",
+  "story": "La tía se cambia de casa: el sillón va de {A} a {B} en el techo.",
+  "fin": "🛋️ ¡Sillón instalado!",
+  "em": "🛋️",
+  "lab": "SILLÓN ENTERO",
+  "fail": "El sillón perdió un brazo.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "plantas",
+  "name": "Las plantas de la vecina",
+  "cargo": "especial",
+  "story": "La vecina se cambió a {B} y sus plantas siguen en {A}. Que no se caiga la tierra.",
+  "fin": "🪴 ¡Plantas felices!",
+  "em": "🪴",
+  "lab": "TIERRA EN LA MACETA",
+  "fail": "Llegaron puros palitos.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "trofeo",
+  "name": "El trofeo del campeonato",
+  "cargo": "especial",
+  "story": "El equipo del barrio salió campeón. Lleva la copa de {A} a {B} para la celebración.",
+  "fin": "🏆 ¡Campeones!",
+  "em": "🏆",
+  "lab": "TROFEO BRILLANTE",
+  "fail": "La copa quedó abollada.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "estadio",
+   "parque",
+   "muni"
+  ]
+ },
+ {
+  "id": "piano",
+  "name": "El piano del colegio",
+  "cargo": "especial",
+  "story": "El acto del colegio es en {B} y el piano viene desde {A}. Cada hoyo lo desafina.",
+  "fin": "🎹 ¡Concierto afinado!",
+  "em": "🎹",
+  "lab": "PIANO AFINADO",
+  "fail": "El piano sonó como bocina de micro.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "maqueta",
+  "name": "La maqueta del colegio",
+  "cargo": "especial",
+  "story": "La maqueta del sistema solar se entrega hoy en {B}. Está en {A}: ¡que no se caiga Saturno!",
+  "fin": "🪐 ¡Nota 7!",
+  "em": "🪐",
+  "lab": "MAQUETA ENTERA",
+  "fail": "Se cayeron los planetas.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "remedios",
+  "name": "Los remedios del tata",
+  "cargo": "especial",
+  "story": "El tata necesita sus remedios en {B} a la hora. Están en {A}.",
+  "fin": "💊 ¡A tiempo, tata!",
+  "em": "💊",
+  "lab": "A LA HORA",
+  "fail": "Llegaste tarde y el tata te retó.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ],
+  "rush": true
+ },
+ {
+  "id": "lentes",
+  "name": "Los lentes del tata",
+  "cargo": "especial",
+  "story": "El tata dejó los lentes en {A} y no puede leer el diario en {B}.",
+  "fin": "👓 ¡El tata ya puede leer!",
+  "em": "👓",
+  "lab": "LENTES SIN RAYAR",
+  "fail": "Los lentes quedaron rayados.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "chupallas",
+  "name": "Chupallas para el 18",
+  "cargo": "especial",
+  "story": "Se viene el 18: las chupallas van de {A} a la ramada en {B}.",
+  "fin": "👒 ¡Viva Chile!",
+  "em": "👒",
+  "lab": "CHUPALLAS SIN APLASTAR",
+  "fail": "Quedaron aplastadas como sombrero de copa.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "estadio",
+   "muni"
+  ]
+ },
+ {
+  "id": "volantin",
+  "name": "El volantín",
+  "cargo": "especial",
+  "story": "Hay viento en {B} y el volantín está en {A}. ¡Que no se rompa el papel!",
+  "fin": "🪁 ¡Volantín al cielo!",
+  "em": "🪁",
+  "lab": "PAPEL SIN ROMPER",
+  "fail": "Se rompió el volantín. Quedó la pura cola.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "estadio"
+  ]
+ },
+ {
+  "id": "arbolito",
+  "name": "El arbolito de Pascua",
+  "cargo": "especial",
+  "story": "Se viene la Navidad. El arbolito va de {A} a {B} con todos los adornos puestos.",
+  "fin": "🎄 ¡Feliz Navidad!",
+  "em": "🎄",
+  "lab": "ADORNOS EN SU LUGAR",
+  "fail": "Se cayeron todos los adornos.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "panpascua",
+  "name": "Pan de Pascua",
+  "cargo": "especial",
+  "story": "El pan de Pascua de {A} es para la cena en {B}. Que no se le caigan las frutas confitadas.",
+  "fin": "🍞 ¡Pan de Pascua entero!",
+  "em": "🍞",
+  "lab": "PAN ENTERO",
+  "fail": "Quedó en migas.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "chocolates",
+  "name": "Chocolates del día del amor",
+  "cargo": "especial",
+  "story": "Hoy es el día del amor. Los chocolates van de {A} a {B} antes de que se derritan.",
+  "fin": "🍫 ¡Amor con chocolate!",
+  "em": "🍫",
+  "lab": "CHOCOLATES ENTEROS",
+  "fail": "Se derritieron. Amor líquido.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "mariachis",
+  "name": "Serenata con mariachis",
+  "cargo": "especial",
+  "story": "Serenata sorpresa en {B}. Los mariachis van en el auto desde {A} y no pueden llegar tarde.",
+  "fin": "🎺 ¡Ay, ay, ay, ay!",
+  "em": "🎺",
+  "lab": "MARIACHIS AFINADOS",
+  "fail": "Llegaron tarde y desafinados.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ],
+  "rush": true
+ },
+ {
+  "id": "confort",
+  "name": "El confort de emergencia",
+  "cargo": "especial",
+  "story": "Emergencia en {B}: se acabó el papel. Lleva el paquete de {A}. ¡Urgente!",
+  "fin": "🧻 ¡Emergencia resuelta!",
+  "em": "🧻",
+  "lab": "ROLLOS EN LA BOLSA",
+  "fail": "Se desarmaron los rollos por toda la calle.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ],
+  "rush": true
+ },
+ {
+  "id": "gas",
+  "name": "El balón de gas",
+  "cargo": "especial",
+  "story": "Hace frío y en {B} se acabó el gas. Lleva el balón desde {A}, bien amarrado.",
+  "fin": "🔥 ¡Calefacción para todos!",
+  "em": "🔥",
+  "lab": "BALÓN BIEN AMARRADO",
+  "fail": "El balón se soltó y rodó dos cuadras.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ],
+  "rain": true
+ },
+ {
+  "id": "frutillas",
+  "name": "Frutillas del mercado",
+  "cargo": "especial",
+  "story": "Frutillas recién llegadas a {A}. Llévalas a {B} sin machucarlas.",
+  "fin": "🍓 ¡Frutillas con crema!",
+  "em": "🍓",
+  "lab": "FRUTILLAS SIN MACHUCAR",
+  "fail": "Llegó mermelada.",
+  "fk": [
+   "feria",
+   "mall",
+   "metro"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ },
+ {
+  "id": "te",
+  "name": "Tecito para la once",
+  "cargo": "especial",
+  "story": "El termo de té va de {A} a la once de {B}. Llueve: que llegue calientito.",
+  "fin": "🫖 ¡Once con té calentito!",
+  "em": "🫖",
+  "lab": "TÉ CALIENTE",
+  "fail": "Llegó frío como granizado.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ],
+  "rain": true
+ },
+ {
+  "id": "pruebas",
+  "name": "Las pruebas corregidas",
+  "cargo": "especial",
+  "story": "El profe corrigió las pruebas en {A} y la reunión de apoderados es en {B}. ¡Que no se vuelen!",
+  "fin": "📄 ¡Todos aprobados!",
+  "em": "📄",
+  "lab": "HOJAS ORDENADAS",
+  "fail": "Se volaron las pruebas. Todos con un 7... dicen.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ],
+  "rush": true
+ },
+ {
+  "id": "celular",
+  "name": "El celular olvidado",
+  "cargo": "especial",
+  "story": "Tu primo dejó el celular en {A} y lo necesita en {B}. Le queda poca batería.",
+  "fin": "📱 ¡Con 1% de batería!",
+  "em": "📱",
+  "lab": "BATERÍA",
+  "fail": "Se apagó. Tu primo perdió la racha.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ],
+  "rush": true
+ },
+ {
+  "id": "bici",
+  "name": "La bici del cartero",
+  "cargo": "especial",
+  "story": "Al cartero se le pinchó la rueda. Lleva su bici de {A} a {B}.",
+  "fin": "🚲 ¡Cartero sobre ruedas!",
+  "em": "🚲",
+  "lab": "BICI SIN PINCHAR",
+  "fail": "Se pinchó la otra rueda.",
+  "fk": [
+   "metro",
+   "mall",
+   "feria",
+   "muni",
+   "icono",
+   "parque",
+   "estadio"
+  ],
+  "tk": [
+   "parque",
+   "icono",
+   "estadio",
+   "mall",
+   "muni",
+   "metro"
+  ]
+ }
+]

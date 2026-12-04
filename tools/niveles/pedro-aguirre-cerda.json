@@ -17,6 +17,55 @@
    "rain": true
   },
   {
+   "id": "remedios",
+   "name": "Los remedios del tata",
+   "frm": "Estación Pedro Aguirre Cerda",
+   "to": "Parque Centenario",
+   "cargo": "especial",
+   "rush": true,
+   "em": "💊",
+   "lab": "A LA HORA",
+   "failmsg": "Llegaste tarde y el tata te retó."
+  },
+  {
+   "id": "lentes",
+   "name": "Los lentes del tata",
+   "frm": "Feria La Marina",
+   "to": "Metro Presidente Pedro Aguirre Cerda",
+   "cargo": "especial",
+   "em": "👓",
+   "lab": "LENTES SIN RAYAR",
+   "failmsg": "Los lentes quedaron rayados."
+  },
+  {
+   "id": "novia",
+   "name": "La novia atrasada de Pedro Aguirre Cerda",
+   "frm": "Feria Fraternal",
+   "to": "Parroquia Nuestra Señora Reina de los Apóstoles",
+   "cargo": "novia",
+   "rush": true
+  },
+  {
+   "id": "propia",
+   "name": "Paltas de Lo Valledor",
+   "frm": "Parque Pierre Dubois",
+   "to": "Parque Autopista Central",
+   "cargo": "especial",
+   "em": "🥑",
+   "lab": "PALTAS SIN MACHUCAR",
+   "failmsg": "Llegaron puro guacamole."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Doctor Asturreceta",
+   "frm": "Feria Dávila",
+   "to": "Parque André Jarlán",
+   "cargo": "especial",
+   "em": "📚",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
+  },
+  {
    "id": "noche",
    "name": "El michi del doctor",
    "frm": "Ilustre Municipalidad de Pedro Aguirre Cerda",
@@ -60,12 +109,22 @@
   "story": {
    "feria": "El Doctor Asturreceta recetó \"un huevo diario\" a todo el Estadio Corvi. Llévalos del Mercado Lo Valledor entre puestos, carros y paltas voladoras.",
    "sopa": "Llueve y el Parque Inundable Víctor Jara cumple su función. Lleva sopaipillas crocantes desde el Metro Lo Valledor sin que se pongan aguachentas.",
-   "noche": "De noche, el michi del doctor-alcalde se escapó con el estetoscopio y lo esperan en el Portal Ochagavía. Pacos, zorrillo... y el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, el michi del doctor-alcalde se escapó con el estetoscopio y lo esperan en el Portal Ochagavía. Pacos, zorrillo... y el JEFE FINAL: el General Bigotón.",
+   "remedios": "El tata necesita sus remedios en Parque Centenario a la hora. Están en Estación Pedro Aguirre Cerda.",
+   "lentes": "El tata dejó los lentes en Feria La Marina y no puede leer el diario en Metro Presidente Pedro Aguirre Cerda.",
+   "novia": "La novia se quedó dormida en Feria Fraternal. El novio espera en Parroquia Nuestra Señora Reina de los Apóstoles y se le acaba la paciencia. Hora punta en Pedro Aguirre Cerda: ¡suerte!",
+   "propia": "El Doctor recetó paltas para todo el barrio. Llévalas de Parque Pierre Dubois a Parque Autopista Central sin machucarlas.",
+   "puesto": "Doctor Asturreceta instaló su puesto \"GOBERNAR ES BACHEAR\" en Parque André Jarlán y se le acabó la mercadería. Llévala desde Feria Dávila: \"¡Gobernar es educar... y bachear!\""
   },
   "fin": {
    "feria": "🥚 ¡Receta cumplida: huevos sanos!",
    "sopa": "🟠 ¡Sopaipillas crocantes! Receta: dos cada ocho horas",
-   "noche": "😼 ¡Michi rescatado y dado de alta!"
+   "noche": "😼 ¡Michi rescatado y dado de alta!",
+   "remedios": "💊 ¡A tiempo, tata! 🩺",
+   "lentes": "👓 ¡El tata ya puede leer! 🩺",
+   "novia": "💒 ¡Sí, acepto! 🩺",
+   "propia": "🥑 ¡Receta cumplida! 🩺",
+   "puesto": "📚 ¡Puesto abastecido! 🩺"
   },
   "efecto": "escritorio",
   "color": "#ecf0f1",
@@ -75,6 +134,14 @@
    "items": "📚✏️🍎",
    "cartel": "GOBERNAR ES BACHEAR",
    "gorro": "🎓"
+  },
+  "mision": {
+   "name": "Paltas de Lo Valledor",
+   "em": "🥑",
+   "lab": "PALTAS SIN MACHUCAR",
+   "fail": "Llegaron puro guacamole.",
+   "story": "El Doctor recetó paltas para todo el barrio. Llévalas de {A} a {B} sin machucarlas.",
+   "fin": "🥑 ¡Receta cumplida!"
   }
  }
 }

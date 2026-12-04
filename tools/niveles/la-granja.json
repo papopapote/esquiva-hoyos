@@ -1,20 +1,75 @@
 {
  "levels": [
   {
-   "id": "feria",
-   "name": "Huevos de Feria Joao Gulart",
-   "frm": "Feria Joao Gulart",
-   "to": "Parque San Gregorio",
-   "cargo": "huevos",
-   "feria": true
+   "id": "remedios",
+   "name": "Los remedios del tata",
+   "frm": "Metro Santa Rosa",
+   "to": "Parque Vespucio",
+   "cargo": "especial",
+   "rush": true,
+   "em": "💊",
+   "lab": "A LA HORA",
+   "failmsg": "Llegaste tarde y el tata te retó."
   },
   {
-   "id": "novia",
-   "name": "La novia atrasada de La Granja",
-   "frm": "Metro Santa Rosa",
-   "to": "Iglesia Sanita",
-   "cargo": "novia",
-   "rush": true
+   "id": "lentes",
+   "name": "Los lentes del tata",
+   "frm": "Metro La Granja",
+   "to": "Parque Esteban Gumucio Oriente",
+   "cargo": "especial",
+   "em": "👓",
+   "lab": "LENTES SIN RAYAR",
+   "failmsg": "Los lentes quedaron rayados."
+  },
+  {
+   "id": "chupallas",
+   "name": "Chupallas para el 18",
+   "frm": "Comercial Acar",
+   "to": "Estadio San Gregorio",
+   "cargo": "especial",
+   "em": "👒",
+   "lab": "CHUPALLAS SIN APLASTAR",
+   "failmsg": "Quedaron aplastadas como sombrero de copa."
+  },
+  {
+   "id": "volantin",
+   "name": "El volantín",
+   "frm": "Feria Malaquías Concha",
+   "to": "Parque Avenida Estadio",
+   "cargo": "especial",
+   "em": "🪁",
+   "lab": "PAPEL SIN ROMPER",
+   "failmsg": "Se rompió el volantín. Quedó la pura cola."
+  },
+  {
+   "id": "arbolito",
+   "name": "El arbolito de Pascua",
+   "frm": "Feria Tacora",
+   "to": "Parque Esteban Gumucio",
+   "cargo": "especial",
+   "em": "🎄",
+   "lab": "ADORNOS EN SU LUGAR",
+   "failmsg": "Se cayeron todos los adornos."
+  },
+  {
+   "id": "propia",
+   "name": "Las gallinas de La Granja",
+   "frm": "Museo Interactivo Mirador",
+   "to": "Parque San Gregorio",
+   "cargo": "especial",
+   "em": "🐔",
+   "lab": "GALLINAS TRANQUILAS",
+   "failmsg": "Las gallinas se escaparon a cruzar la calle."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde Arriagada-Volví",
+   "frm": "Mercado Modelo San Gregorio",
+   "to": "Plaza Solar Cruz del Sur",
+   "cargo": "especial",
+   "em": "🐔",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -57,14 +112,24 @@
   ],
   "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
   "story": {
-   "feria": "La abuela necesita una docena de huevos de Feria Joao Gulart y los espera en Parque San Gregorio. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Arriagada-Volví anda por ahí haciendo de todo.",
-   "novia": "La novia se quedó dormida en Metro Santa Rosa. El novio espera en Iglesia Sanita y se le acaba la paciencia. Hora punta en La Granja: ¡suerte!",
-   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de La Granja y su dueña lo espera en Parque Central Combarbalá. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de La Granja y su dueña lo espera en Parque Central Combarbalá. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "remedios": "El tata necesita sus remedios en Parque Vespucio a la hora. Están en Metro Santa Rosa.",
+   "lentes": "El tata dejó los lentes en Metro La Granja y no puede leer el diario en Parque Esteban Gumucio Oriente.",
+   "chupallas": "Se viene el 18: las chupallas van de Comercial Acar a la ramada en Estadio San Gregorio.",
+   "volantin": "Hay viento en Parque Avenida Estadio y el volantín está en Feria Malaquías Concha. ¡Que no se rompa el papel!",
+   "arbolito": "Se viene la Navidad. El arbolito va de Feria Tacora a Parque Esteban Gumucio con todos los adornos puestos.",
+   "propia": "El campesino de La Granja vende gallinas en Parque San Gregorio. Llévalas de Museo Interactivo Mirador sin que se asusten (ni pongan huevos en el auto).",
+   "puesto": "Alcalde Arriagada-Volví instaló su puesto \"LA GRANJA (LITERAL)\" en Plaza Solar Cruz del Sur y se le acabó la mercadería. Llévala desde Mercado Modelo San Gregorio: \"¡Huevos de campo y leche al pie de la vaca!\""
   },
   "fin": {
-   "feria": "🥚 ¡Huevos sanos para la abuela! 🔁",
-   "novia": "💒 ¡Sí, acepto! 🔁",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 🔁"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🔁",
+   "remedios": "💊 ¡A tiempo, tata! 🔁",
+   "lentes": "👓 ¡El tata ya puede leer! 🔁",
+   "chupallas": "👒 ¡Viva Chile! 🔁",
+   "volantin": "🪁 ¡Volantín al cielo! 🔁",
+   "arbolito": "🎄 ¡Feliz Navidad! 🔁",
+   "propia": "🐔 ¡Cocorocó! 🔁",
+   "puesto": "🐔 ¡Puesto abastecido! 🔁"
   },
   "efecto": "escritorio",
   "color": "#636e72",
@@ -74,6 +139,14 @@
    "items": "🐔🐄🚜",
    "cartel": "LA GRANJA (LITERAL)",
    "gorro": "👨‍🌾"
+  },
+  "mision": {
+   "name": "Las gallinas de La Granja",
+   "em": "🐔",
+   "lab": "GALLINAS TRANQUILAS",
+   "fail": "Las gallinas se escaparon a cruzar la calle.",
+   "story": "El campesino de La Granja vende gallinas en {B}. Llévalas de {A} sin que se asusten (ni pongan huevos en el auto).",
+   "fin": "🐔 ¡Cocorocó!"
   }
  }
 }

@@ -1,20 +1,75 @@
 {
  "levels": [
   {
-   "id": "feria",
-   "name": "Huevos de Feria Artesanal",
-   "frm": "Feria Artesanal",
-   "to": "Parque Nelson Ríos - Barrio Francés",
-   "cargo": "huevos",
-   "feria": true
+   "id": "marraqueta",
+   "name": "Marraquetas para la once",
+   "frm": "Feria Modelo Licanray",
+   "to": "Parque Los Toros",
+   "cargo": "especial",
+   "em": "🥖",
+   "lab": "PAN CALENTITO",
+   "failmsg": "El pan llegó duro como ladrillo."
   },
   {
-   "id": "sopa",
-   "name": "Sopaipillas con lluvia en Puente Alto",
+   "id": "mote",
+   "name": "Mote con huesillo",
    "frm": "Metro Protectora de la Infancia",
    "to": "Parque Monteverde",
-   "cargo": "sopaipillas",
-   "rain": true
+   "cargo": "especial",
+   "em": "🍑",
+   "lab": "MOTE SIN DERRAMAR",
+   "failmsg": "Se derramó el jugo. Quedó puro mote."
+  },
+  {
+   "id": "pastel",
+   "name": "Pastel de choclo",
+   "frm": "Metro Las Mercedes",
+   "to": "Parque Natural Cerro La Ballena",
+   "cargo": "especial",
+   "em": "🥧",
+   "lab": "PASTEL ENTERO",
+   "failmsg": "El pastel se dio vuelta."
+  },
+  {
+   "id": "cazuela",
+   "name": "Cazuela para el frío",
+   "frm": "Metro Plaza de Puente Alto",
+   "to": "Parque Europa",
+   "cargo": "especial",
+   "rain": true,
+   "em": "🍲",
+   "lab": "CALDO EN LA OLLA",
+   "failmsg": "Se derramó el caldo: llegó pura papa."
+  },
+  {
+   "id": "humitas",
+   "name": "Humitas de la abuela",
+   "frm": "Metro Elisa Correa",
+   "to": "Parque Los Ciruelos",
+   "cargo": "especial",
+   "em": "🌽",
+   "lab": "HUMITAS AMARRADAS",
+   "failmsg": "Se desamarraron todas."
+  },
+  {
+   "id": "propia",
+   "name": "La alcancía comunal",
+   "frm": "Entrada Ex Regimiento",
+   "to": "Monumento Castellón",
+   "cargo": "especial",
+   "em": "🐷",
+   "lab": "MONEDAS EN LA ALCANCÍA",
+   "failmsg": "Se cayeron las monedas: adiós bacheo."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde Toledo-Plata",
+   "frm": "Feria Artesanal",
+   "to": "Parque Nelson Ríos - Barrio Francés",
+   "cargo": "especial",
+   "em": "🌉",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -67,14 +122,32 @@
    "gorro": "⛑️"
   },
   "story": {
-   "feria": "La abuela necesita una docena de huevos de Feria Artesanal y los espera en Parque Nelson Ríos - Barrio Francés. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Toledo-Plata anda por ahí haciendo de todo.",
-   "sopa": "Llueve en Puente Alto: tiempo de sopaipillas. Llévalas crocantes de Metro Protectora de la Infancia a Parque Monteverde sin que se pongan aguachentas. Ojo con las calles que se anegan.",
-   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Puente Alto y su dueña lo espera en Estadio Municipal de Puente Alto. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Puente Alto y su dueña lo espera en Estadio Municipal de Puente Alto. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "marraqueta": "Son las 6 y en Parque Los Toros no hay pan. Lleva las marraquetas calientitas de Feria Modelo Licanray.",
+   "mote": "Lleva el mote con huesillo de Metro Protectora de la Infancia a Parque Monteverde sin derramar ni una gota de jugo.",
+   "pastel": "El almuerzo del domingo es en Parque Natural Cerro La Ballena y el pastel de choclo sale del horno en Metro Las Mercedes.",
+   "cazuela": "Llueve y hace frío. Lleva la olla de cazuela de Metro Plaza de Puente Alto a Parque Europa sin derramar el caldo.",
+   "humitas": "La abuela hizo humitas en Metro Elisa Correa y las esperan en Parque Los Ciruelos. Que no se desamarren.",
+   "propia": "La alcancía para tapar hoyos está llena. Llévala de Entrada Ex Regimiento a Monumento Castellón sin perder monedas en los baches.",
+   "puesto": "Alcalde Toledo-Plata instaló su puesto \"EL PUENTE MÁS ALTO\" en Parque Nelson Ríos - Barrio Francés y se le acabó la mercadería. Llévala desde Feria Artesanal: \"¡Súbase al puente, se ve hasta la Luna!\""
   },
   "fin": {
-   "feria": "🥚 ¡Huevos sanos para la abuela! 💸",
-   "sopa": "🟠 ¡Sopaipillas crocantes! 💸",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 💸"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 💸",
+   "marraqueta": "🥖 ¡Once con pan calentito! 💸",
+   "mote": "🍑 ¡Mote con huesillo al pie! 💸",
+   "pastel": "🥧 ¡Pastel de choclo con azuquita! 💸",
+   "cazuela": "🍲 ¡Cazuela calentita! 💸",
+   "humitas": "🌽 ¡Humitas con tomate! 💸",
+   "propia": "🐷 ¡Ahorro para el bacheo! 💸",
+   "puesto": "🌉 ¡Puesto abastecido! 💸"
+  },
+  "mision": {
+   "name": "La alcancía comunal",
+   "em": "🐷",
+   "lab": "MONEDAS EN LA ALCANCÍA",
+   "fail": "Se cayeron las monedas: adiós bacheo.",
+   "story": "La alcancía para tapar hoyos está llena. Llévala de {A} a {B} sin perder monedas en los baches.",
+   "fin": "🐷 ¡Ahorro para el bacheo!"
   }
  }
 }

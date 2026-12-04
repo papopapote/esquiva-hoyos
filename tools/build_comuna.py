@@ -212,7 +212,8 @@ if os.environ.get('TRY'):   # TRY="A|B;C|D" → imprime km de ruta de cada par y
         print(f"{a_} → {b_}: " + (f"{sum(EDGES[ei]['len'] for ei in r[1]) / 1000:.1f} km" if r else 'sin ruta'))
     sys.exit()
 # ---------- Niveles automáticos (AUTO=1): elige lugares y escribe historias con plantillas ----------
-if os.environ.get('AUTO') and not LEVELS:
+NMAX = int(os.environ.get('EXTRA') or 0); EXTRA = NMAX and len(LEVELS) < NMAX   # EXTRA=8: agrega niveles hasta 8, sin tocar los existentes
+if (os.environ.get('AUTO') and not LEVELS) or EXTRA:
     import zlib
     cfg = CONF['cfg']; ALC = cfg['alcalde']; CN = cfg['comuna']
     def kind(p):
@@ -248,12 +249,22 @@ if os.environ.get('AUTO') and not LEVELS:
                 nd = d + EDGES[ei]['len']
                 if nd < D.get(v, 1e18): D[v] = nd; heapq.heappush(pq, (nd, v))
         return D
-    used = set(); out = []
+    used = {x for L in LEVELS for x in (L['frm'], L['to'])} if EXTRA else set(); out = []
     h = zlib.crc32(SLUG.encode())
     plan = [('dia', ['feria'] if any(v[0] == 'feria' for v in C.values()) else ['muni', 'mall', 'metro'], ['parque', 'estadio', 'mall', 'icono', 'muni']),
             ('lluvia' if h % 2 == 0 else 'novia', ['metro', 'mall', 'feria', 'icono', 'estadio', 'parque', 'muni'], ['iglesia'] if h % 2 else ['parque', 'estadio', 'icono', 'mall']),
             ('noche', ['muni', 'metro', 'mall', 'estadio', 'feria', 'parque', 'icono'], ['estadio', 'parque', 'mall', 'icono', 'metro'])]
     if plan[1][0] == 'novia' and not any(v[0] == 'iglesia' for v in C.values()): plan[1] = ('lluvia', plan[1][1], ['parque', 'estadio', 'icono', 'mall'])
+    if EXTRA:   # catálogo rotativo (tools/niveles/catalogo.json) desde la posición ROT + misión propia + puesto del alcalde
+        CATL = json.load(open(os.path.join(BASE, 'tools', 'niveles', 'catalogo.json'), encoding='utf-8')); CATD = {c['id']: c for c in CATL}
+        have = {L['id'] for L in LEVELS}; need = NMAX - len(LEVELS)
+        esp = [k for k in ('propia', 'puesto') if k not in have and cfg.get('mision' if k == 'propia' else 'escena')]
+        haskind = lambda k: any(v[0] == k for v in C.values())
+        rot = int(os.environ.get('ROT') or 0); order = CATL[rot % len(CATL):] + CATL[:rot % len(CATL)]
+        cat = [c for c in order if c['id'] not in have and all(haskind(k) for k in c['fk'][:1] if k in ('feria', 'iglesia')) and (c['tk'] != ['iglesia'] or haskind('iglesia'))]
+        plan = [(k, ['icono', 'parque', 'mall', 'metro', 'muni', 'feria', 'estadio'], ['icono', 'parque', 'estadio', 'mall', 'muni', 'metro']) if k == 'propia' else
+                (k, ['feria', 'mall', 'metro', 'estadio', 'parque'], ['muni', 'icono', 'parque', 'mall', 'metro']) for k in esp]
+        plan = plan + [('cat:' + c['id'], c['fk'], c['tk']) for c in cat]
     cache = {}
     for slot, fk, tk in plan:
         best = None
@@ -286,11 +297,61 @@ if os.environ.get('AUTO') and not LEVELS:
                                     sc = fi * 3 + ti * 2 + abs(d - 2300) / 600
                                     if best is None or sc < best[0]: best = (sc, a_, b_, d)
                 if best: break
-        if not best: raise SystemExit(f'AUTO: sin par para {slot}')
+        if not best and EXTRA:   # sin lugares nuevos: reutiliza lugares (cualquier tipo) con un par partida→meta nuevo
+            pairs = {(L['frm'], L['to']) for L in LEVELS} | {(o[1], o[2]) for o in out}; nuse = {}
+            for L in LEVELS: nuse[L['frm']] = nuse.get(L['frm'], 0) + 1; nuse[L['to']] = nuse.get(L['to'], 0) + 1
+            for o in out: nuse[o[1]] = nuse.get(o[1], 0) + 1; nuse[o[2]] = nuse.get(o[2], 0) + 1
+            for lo_, hi_ in ((1600, 3200), (1200, 3800)):
+                for a_, (ka, pa) in C.items():
+                    if ka in ('iglesia',) or (slot.startswith('cat:') and CATD[slot[4:]]['fk'] == ['feria'] and ka != 'feria'): continue
+                    if a_ not in cache: cache[a_] = dist_from(a_)
+                    for b_, (kb, pb) in C.items():
+                        if b_ == a_ or (a_, b_) in pairs or (b_, a_) in pairs: continue
+                        if slot.startswith('cat:') and CATD[slot[4:]]['tk'] == ['iglesia'] and kb != 'iglesia': continue
+                        d = min((cache[a_].get(nb, 1e9) for nb in node_of[b_]), default=1e9)
+                        if lo_ <= d <= hi_:
+                            sc = (nuse.get(a_, 0) + nuse.get(b_, 0)) * 2 + abs(d - 2300) / 600
+                            if best is None or sc < best[0]: best = (sc, a_, b_, d)
+                if best: break
+        if not best:
+            if EXTRA: continue
+            raise SystemExit(f'AUTO: sin par para {slot}')
         _, a_, b_, d = best; used |= {a_, b_}; out.append((slot, a_, b_, round(d)))
+        if EXTRA and len(out) >= need: break
     P = cfg.get('prop', '')
     def lv(slot, A, B):
-        if slot == 'dia' and C[A][0] == 'feria':
+        if slot.startswith('cat:'):
+            c = CATD[slot[4:]]; f = lambda t: t.format(A=A, B=B, CN=CN, ALC=ALC)
+            L = dict(id=c['id'], name=f(c['name']), frm=A, to=B, cargo=c['cargo'], story=f(c['story']), fin=c['fin'].format(CN=CN) + ' ' + P)
+            L.update({k: True for k in ('rain', 'rush', 'feria') if c.get(k)})
+            if c['cargo'] == 'especial': L.update(em=c['em'], lab=c['lab'], failmsg=c['fail'])
+            return L
+        if slot == 'propia':
+            m = cfg['mision']; f = lambda t: t.format(A=A, B=B, ALC=ALC)
+            return dict(id='propia', name=m['name'], frm=A, to=B, cargo='especial', em=m['em'], lab=m['lab'], failmsg=m['fail'], story=f(m['story']), fin=m['fin'] + ' ' + P)
+        if slot == 'puesto':
+            e = cfg['escena']; it = list(e['items'])[0]; grito = cfg['mayor'][0]
+            return dict(id='puesto', name=f'El puesto de {ALC}', frm=A, to=B, cargo='especial', em=it, lab='MERCADERÍA DEL PUESTO', failmsg='Llegó todo machucado. El alcalde tuvo que cerrar el puesto.',
+                story=f'{ALC} instaló su puesto "{e["cartel"]}" en {B} y se le acabó la mercadería. Llévala desde {A}: "{grito}"', fin=f'{it} ¡Puesto abastecido! {P}')
+        if slot == 'compl2':
+            return dict(id='compl2', name=f'Completos bajo la lluvia en {CN}', frm=A, to=B, cargo='completos', rain=True,
+                story=f'Llueve en {CN} y en {B} esperan completos de {A}. La lluvia los enfría el doble: ¡rápido y sin charcos!', fin=f'🌭 ¡Calientitos pese a la lluvia! {P}')
+        if slot == 'torta2':
+            return dict(id='torta2', name=f'La torta en hora punta de {CN}', frm=A, to=B, cargo='torta', rush=True,
+                story=f'Matrimonio en {B} y la torta sale de {A} en plena hora punta. Taco, bocinazos y hoyos: ¡que llegue entera!', fin=f'🎂 ¡Torta entera y novios felices! {P}')
+        if slot == 'compl':
+            return dict(id='compl', name=f'Completos calientes en {CN}', frm=A, to=B, cargo='completos',
+                story=f'El equipo del barrio juega en {B} y encargó completos italianos de {A}. Llévalos calientes: cada hoyo les bota la palta. {ALC} ya pidió uno... sin pagar.',
+                fin=f'🌭 ¡Completos calientes y con palta! {P}')
+        if slot == 'torta':
+            return dict(id='torta', name=f'La torta de {CN}', frm=A, to=B, cargo='torta',
+                story=f'La tía cumple 80 en {B} y tú llevas la torta de 3 pisos desde {A}. Cada hoyo y cada choque la desarman. {ALC} promete llegar a cortar la cinta... de la torta.',
+                fin=f'🎂 ¡Feliz cumpleaños, tía! {P}')
+        if slot == 'michi':
+            return dict(id='michi', name=f'Michi sin churu en {CN}', frm=A, to=B, cargo='gato',
+                story=f'Un michi se arrancó en {A} y su dueña lo espera en {B} con un churu. Si frenas fuerte o chocas, el michi se asusta... y se escapa.',
+                fin=f'😺 ¡Michi en casa y con su churu! {P}')
+        if slot == 'feria' or (slot == 'dia' and C[A][0] == 'feria'):
             return dict(id='feria', name=f'Huevos de {A}', frm=A, to=B, cargo='huevos', feria=True,
                 story=f'La abuela necesita una docena de huevos de {A} y los espera en {B}. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! {ALC} anda por ahí haciendo de todo.',
                 fin=f'🥚 ¡Huevos sanos para la abuela! {P}')
@@ -312,8 +373,14 @@ if os.environ.get('AUTO') and not LEVELS:
     LV_ = [lv(sl, a_, b_) for sl, a_, b_, _ in out]
     for x in out: print('AUTO', x, file=sys.stderr)
     pth = os.path.join(BASE, 'tools', 'niveles', SLUG + '.json'); dj = json.load(open(pth, encoding='utf-8'))
-    dj['levels'] = [{k: v for k, v in L.items() if k not in ('story', 'fin')} for L in LV_]
-    dj['cfg']['story'] = {L['id']: L['story'] for L in LV_}; dj['cfg']['fin'] = {L['id']: L['fin'] for L in LV_}
+    LV_ = [L for L in LV_ if L['id'] not in ('propia', 'puesto')] + [L for L in LV_ if L['id'] in ('propia', 'puesto')]
+    NEW = [{k: v for k, v in L.items() if k not in ('story', 'fin')} for L in LV_]
+    if EXTRA:   # el michi de noche (jefe final) queda al final
+        old = dj['levels']; nn = [L for L in old if L['id'] == 'noche']; dj['levels'] = [L for L in old if L['id'] != 'noche'] + NEW + nn
+        dj['cfg'].setdefault('story', {}).update({L['id']: L['story'] for L in LV_}); dj['cfg'].setdefault('fin', {}).update({L['id']: L['fin'] for L in LV_})
+    else:
+        dj['levels'] = NEW
+        dj['cfg']['story'] = {L['id']: L['story'] for L in LV_}; dj['cfg']['fin'] = {L['id']: L['fin'] for L in LV_}
     json.dump(dj, open(pth, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     CONF['cfg'] = dj['cfg']; LEVELS = dj['levels']
 levels = []
@@ -339,6 +406,7 @@ for L in LEVELS:
     L2 = dict(id=L['id'], name=L['name'], frm=L['frm'], to=L['to'], cargo=L['cargo'], night=bool(L.get('night')), rain=bool(L.get('rain')),
               rush=bool(L.get('rush')), feria=bool(L.get('feria')), start=dict(e=eis[0], dir=1 if EDGES[eis[0]]['a'] == path[0] else -1),
               A=[round(A[0]), round(A[1])], B=[round(B[0]), round(B[1])], goal=nb, ctrl=ctrl, best=round(total))
+    L2.update({k: L[k] for k in ('em', 'lab', 'failmsg') if k in L})
     levels.append(L2)
     print(f"{L['name']:24s} {total/1000:4.1f} km  calles: " + ' → '.join(dict.fromkeys(names[EDGES[ei]['name']] for ei in eis)), file=sys.stderr)
 

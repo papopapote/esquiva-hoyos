@@ -16,6 +16,56 @@
    "rain": true
   },
   {
+   "id": "pez",
+   "name": "El pez dorado",
+   "frm": "Metro Pudahuel",
+   "to": "Parque Serrano",
+   "cargo": "especial",
+   "em": "🐠",
+   "lab": "AGUA EN LA PECERA",
+   "failmsg": "Quedó el pez sin agua. ¡Rápido, una taza!"
+  },
+  {
+   "id": "quiltro",
+   "name": "El quiltro adoptado",
+   "frm": "Parque Santiago Amengual",
+   "to": "Parque Gabriela Mistral",
+   "cargo": "especial",
+   "em": "🐶",
+   "lab": "CALMA DEL QUILTRO",
+   "failmsg": "El quiltro se bajó a perseguir una micro."
+  },
+  {
+   "id": "loro",
+   "name": "El loro que repite todo",
+   "frm": "Parque Siglo XXI",
+   "to": "Paseo Barrancas",
+   "cargo": "especial",
+   "em": "🦜",
+   "lab": "CALMA DEL LORO",
+   "failmsg": "El loro se voló gritando \"¡hoyooo!\"."
+  },
+  {
+   "id": "propia",
+   "name": "El pudú perdido",
+   "frm": "Museo Patrimonial Pudahuel",
+   "to": "Parque Centenario",
+   "cargo": "especial",
+   "em": "🦌",
+   "lab": "CALMA DEL PUDÚ",
+   "failmsg": "El pudú se asustó y se fue al aeropuerto a tomar un vuelo."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde Ítalo Audaxvo",
+   "frm": "Metro Barrancas",
+   "to": "Parque San Andrés",
+   "cargo": "especial",
+   "em": "🦌",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
+  },
+  {
    "id": "noche",
    "name": "El michi hincha del Audax",
    "frm": "Ilustre Municipalidad de Pudahuel",
@@ -58,12 +108,22 @@
   "story": {
    "compl": "El alcalde armó una pichanga \"para analizar el fichaje\" y la galería exige completos calientes. Llévalos de la Feria El Anillo al Estadio Modelo antes de que se enfríen.",
    "sopa": "Llueve en Pudahuel y el Parque Claudio Arrau hace lo que mejor sabe: inundarse. Lleva sopaipillas crocantes desde el Mall Chino. Ojo con los charcos.",
-   "noche": "De noche, el michi verde del alcalde (hincha del Audax, obvio) se escapó de la Muni y su dueña lo espera en Laguna Sur. A mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, el michi verde del alcalde (hincha del Audax, obvio) se escapó de la Muni y su dueña lo espera en Laguna Sur. A mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "pez": "El pez dorado se cambia de casa: de Metro Pudahuel a Parque Serrano. Cada hoyo bota agua de la pecera.",
+   "quiltro": "Un quiltro de Parque Santiago Amengual fue adoptado y su nueva familia lo espera en Parque Gabriela Mistral. Se marea en las curvas.",
+   "loro": "Lleva al loro de Parque Siglo XXI a Paseo Barrancas. Ya aprendió a decir \"¡hoyo!\" y \"¡Alcalde Ítalo Audaxvo!\".",
+   "propia": "Un pudú apareció en Museo Patrimonial Pudahuel y quiere volver a su refugio en Parque Centenario. Es chiquitito y se asusta con cada bache.",
+   "puesto": "Alcalde Ítalo Audaxvo instaló su puesto \"PUDÚ-AHUEL\" en Parque San Andrés y se le acabó la mercadería. Llévala desde Metro Barrancas: \"¡Adopte un pudú, es el emblema!\""
   },
   "fin": {
    "compl": "🌭 ¡Completos calientes y comentario técnico del alcalde!",
    "sopa": "🟠 ¡Sopaipillas crocantes en el parque inundable!",
-   "noche": "😼 ¡Michi en casa y General sin medallas!"
+   "noche": "😼 ¡Michi en casa y General sin medallas!",
+   "pez": "🐠 ¡Pez feliz en su nueva casa! ⚽",
+   "quiltro": "🐶 ¡Quiltro con familia nueva! ⚽",
+   "loro": "🦜 ¡Loro entregado (y hablando)! ⚽",
+   "propia": "🦌 ¡Pudú a salvo en Pudú-ahuel! ⚽",
+   "puesto": "🦌 ¡Puesto abastecido! ⚽"
   },
   "prop": "⚽",
   "efecto": "transito",
@@ -74,6 +134,14 @@
    "items": "🦌🦌🌿",
    "cartel": "PUDÚ-AHUEL",
    "gorro": ""
+  },
+  "mision": {
+   "name": "El pudú perdido",
+   "em": "🦌",
+   "lab": "CALMA DEL PUDÚ",
+   "fail": "El pudú se asustó y se fue al aeropuerto a tomar un vuelo.",
+   "story": "Un pudú apareció en {A} y quiere volver a su refugio en {B}. Es chiquitito y se asusta con cada bache.",
+   "fin": "🦌 ¡Pudú a salvo en Pudú-ahuel!"
   }
  }
 }

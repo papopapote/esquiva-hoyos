@@ -1,20 +1,77 @@
 {
  "levels": [
   {
-   "id": "feria",
-   "name": "Huevos de Feria El Sauce",
+   "id": "frutillas",
+   "name": "Frutillas del mercado",
    "frm": "Feria El Sauce",
    "to": "Parque El Esfuerzo",
-   "cargo": "huevos",
-   "feria": true
+   "cargo": "especial",
+   "em": "🍓",
+   "lab": "FRUTILLAS SIN MACHUCAR",
+   "failmsg": "Llegó mermelada."
   },
   {
-   "id": "novia",
-   "name": "La novia atrasada de El Bosque",
-   "frm": "Metro Observatorio",
+   "id": "te",
+   "name": "Tecito para la once",
+   "frm": "Feria Capitán Ávalos",
+   "to": "Parroquia del Espíritu Santo",
+   "cargo": "especial",
+   "rain": true,
+   "em": "🫖",
+   "lab": "TÉ CALIENTE",
+   "failmsg": "Llegó frío como granizado."
+  },
+  {
+   "id": "pruebas",
+   "name": "Las pruebas corregidas",
+   "frm": "Metro El Bosque",
    "to": "Iglesia Pueblo de Dios",
-   "cargo": "novia",
-   "rush": true
+   "cargo": "especial",
+   "rush": true,
+   "em": "📄",
+   "lab": "HOJAS ORDENADAS",
+   "failmsg": "Se volaron las pruebas. Todos con un 7... dicen."
+  },
+  {
+   "id": "celular",
+   "name": "El celular olvidado",
+   "frm": "Ilustre Municipalidad de El Bosque",
+   "to": "Templo Getsemani",
+   "cargo": "especial",
+   "rush": true,
+   "em": "📱",
+   "lab": "BATERÍA",
+   "failmsg": "Se apagó. Tu primo perdió la racha."
+  },
+  {
+   "id": "bici",
+   "name": "La bici del cartero",
+   "frm": "Parque Sevilla",
+   "to": "Parroquia San Marcos",
+   "cargo": "especial",
+   "em": "🚲",
+   "lab": "BICI SIN PINCHAR",
+   "failmsg": "Se pinchó la otra rueda."
+  },
+  {
+   "id": "propia",
+   "name": "La canasta de la abuelita",
+   "frm": "Metro Observatorio",
+   "to": "Parque Sevilla",
+   "cargo": "especial",
+   "em": "🧺",
+   "lab": "CANASTA LLENA",
+   "failmsg": "El lobo se comió la canasta."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde Zúñiga-Carnaval",
+   "frm": "Feria Arturo Prat",
+   "to": "Ilustre Municipalidad de El Bosque",
+   "cargo": "especial",
+   "em": "🌲",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -66,14 +123,32 @@
    "gorro": "🔴"
   },
   "story": {
-   "feria": "La abuela necesita una docena de huevos de Feria El Sauce y los espera en Parque El Esfuerzo. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Zúñiga-Carnaval anda por ahí haciendo de todo.",
-   "novia": "La novia se quedó dormida en Metro Observatorio. El novio espera en Iglesia Pueblo de Dios y se le acaba la paciencia. Hora punta en El Bosque: ¡suerte!",
-   "noche": "De noche, un michi sin churu se escapó a Metro Copa Lo Martínez y su dueña lo espera en Arauco El Bosque. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Metro Copa Lo Martínez y su dueña lo espera en Arauco El Bosque. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "frutillas": "Frutillas recién llegadas a Feria El Sauce. Llévalas a Parque El Esfuerzo sin machucarlas.",
+   "te": "El termo de té va de Feria Capitán Ávalos a la once de Parroquia del Espíritu Santo. Llueve: que llegue calientito.",
+   "pruebas": "El profe corrigió las pruebas en Metro El Bosque y la reunión de apoderados es en Iglesia Pueblo de Dios. ¡Que no se vuelen!",
+   "celular": "Tu primo dejó el celular en Ilustre Municipalidad de El Bosque y lo necesita en Templo Getsemani. Le queda poca batería.",
+   "bici": "Al cartero se le pinchó la rueda. Lleva su bici de Parque Sevilla a Parroquia San Marcos.",
+   "propia": "Caperucita te encargó la canasta para la abuelita: sale de Metro Observatorio y la abuela espera en Parque Sevilla. No tomes atajos: el lobo maneja un colectivo.",
+   "puesto": "Alcalde Zúñiga-Carnaval instaló su puesto \"CUIDADO CON EL LOBO\" en Ilustre Municipalidad de El Bosque y se le acabó la mercadería. Llévala desde Feria Arturo Prat: \"¡Caperucita, no te vayas por el atajo!\""
   },
   "fin": {
-   "feria": "🥚 ¡Huevos sanos para la abuela! 🎉",
-   "novia": "💒 ¡Sí, acepto! 🎉",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 🎉"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🎉",
+   "frutillas": "🍓 ¡Frutillas con crema! 🎉",
+   "te": "🫖 ¡Once con té calentito! 🎉",
+   "pruebas": "📄 ¡Todos aprobados! 🎉",
+   "celular": "📱 ¡Con 1% de batería! 🎉",
+   "bici": "🚲 ¡Cartero sobre ruedas! 🎉",
+   "propia": "🧺 ¡La abuelita feliz y el lobo a dieta! 🎉",
+   "puesto": "🌲 ¡Puesto abastecido! 🎉"
+  },
+  "mision": {
+   "name": "La canasta de la abuelita",
+   "em": "🧺",
+   "lab": "CANASTA LLENA",
+   "fail": "El lobo se comió la canasta.",
+   "story": "Caperucita te encargó la canasta para la abuelita: sale de {A} y la abuela espera en {B}. No tomes atajos: el lobo maneja un colectivo.",
+   "fin": "🧺 ¡La abuelita feliz y el lobo a dieta!"
   }
  }
 }

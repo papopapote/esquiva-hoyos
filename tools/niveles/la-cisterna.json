@@ -1,19 +1,74 @@
 {
  "levels": [
   {
-   "id": "torta",
-   "name": "La torta de La Cisterna",
-   "frm": "Ilustre Municipalidad de La Cisterna",
+   "id": "sillon",
+   "name": "La mudanza del sillón",
+   "frm": "Estación Intermodal La Cisterna",
    "to": "Parque rotonda Castelar",
-   "cargo": "torta"
+   "cargo": "especial",
+   "em": "🛋️",
+   "lab": "SILLÓN ENTERO",
+   "failmsg": "El sillón perdió un brazo."
   },
   {
-   "id": "novia",
-   "name": "La novia atrasada de La Cisterna",
-   "frm": "Estación Intermodal La Cisterna",
+   "id": "plantas",
+   "name": "Las plantas de la vecina",
+   "frm": "Metro El Parrón",
+   "to": "Parque Rotonda La Paz",
+   "cargo": "especial",
+   "em": "🪴",
+   "lab": "TIERRA EN LA MACETA",
+   "failmsg": "Llegaron puros palitos."
+  },
+  {
+   "id": "trofeo",
+   "name": "El trofeo del campeonato",
+   "frm": "Metro La Cisterna",
+   "to": "Persa Lo Ovalle",
+   "cargo": "especial",
+   "em": "🏆",
+   "lab": "TROFEO BRILLANTE",
+   "failmsg": "La copa quedó abollada."
+  },
+  {
+   "id": "piano",
+   "name": "El piano del colegio",
+   "frm": "Parque Rotonda Cervantes",
    "to": "Iglesia Universal de Cristo",
-   "cargo": "novia",
-   "rush": true
+   "cargo": "especial",
+   "em": "🎹",
+   "lab": "PIANO AFINADO",
+   "failmsg": "El piano sonó como bocina de micro."
+  },
+  {
+   "id": "maqueta",
+   "name": "La maqueta del colegio",
+   "frm": "Estación Intermodal La Cisterna",
+   "to": "Parroquia Santa Clara",
+   "cargo": "especial",
+   "em": "🪐",
+   "lab": "MAQUETA ENTERA",
+   "failmsg": "Se cayeron los planetas."
+  },
+  {
+   "id": "propia",
+   "name": "Agua para la villa",
+   "frm": "Parque Fernández Albano",
+   "to": "Parque Rotonda Cervantes",
+   "cargo": "especial",
+   "em": "💧",
+   "lab": "AGUA EN EL BIDÓN",
+   "failmsg": "Se derramó el bidón. Solo llegó la humedad."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde Olmos-Sopaipa",
+   "frm": "Caracol Lo Ovalle",
+   "to": "Ilustre Municipalidad de La Cisterna",
+   "cargo": "especial",
+   "em": "💧",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -66,14 +121,32 @@
    "gorro": ""
   },
   "story": {
-   "torta": "La tía cumple 80 en Parque rotonda Castelar y tú llevas la torta de 3 pisos desde Ilustre Municipalidad de La Cisterna. Cada hoyo y cada choque la desarman. Alcalde Olmos-Sopaipa prometió tapar los baches... él mismo.",
-   "novia": "La novia se quedó dormida en Estación Intermodal La Cisterna. El novio espera en Iglesia Universal de Cristo y se le acaba la paciencia. Hora punta en La Cisterna: ¡suerte!",
-   "noche": "De noche, un michi sin churu se escapó a Metro Lo Ovalle y su dueña lo espera en Pista Atlética Estadio La Cisterna. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Metro Lo Ovalle y su dueña lo espera en Pista Atlética Estadio La Cisterna. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "sillon": "La tía se cambia de casa: el sillón va de Estación Intermodal La Cisterna a Parque rotonda Castelar en el techo.",
+   "plantas": "La vecina se cambió a Parque Rotonda La Paz y sus plantas siguen en Metro El Parrón. Que no se caiga la tierra.",
+   "trofeo": "El equipo del barrio salió campeón. Lleva la copa de Metro La Cisterna a Persa Lo Ovalle para la celebración.",
+   "piano": "El acto del colegio es en Iglesia Universal de Cristo y el piano viene desde Parque Rotonda Cervantes. Cada hoyo lo desafina.",
+   "maqueta": "La maqueta del sistema solar se entrega hoy en Parroquia Santa Clara. Está en Estación Intermodal La Cisterna: ¡que no se caiga Saturno!",
+   "propia": "Se cortó el agua en Parque Rotonda Cervantes. Lleva el bidón gigante desde Parque Fernández Albano sin botar una gota.",
+   "puesto": "Alcalde Olmos-Sopaipa instaló su puesto \"LA CISTERNA: AGUA PARA TODOS\" en Ilustre Municipalidad de La Cisterna y se le acabó la mercadería. Llévala desde Caracol Lo Ovalle: \"¡Llene su bidón, vecino!\""
   },
   "fin": {
-   "torta": "🎂 ¡Feliz cumpleaños, tía! 🟠",
-   "novia": "💒 ¡Sí, acepto! 🟠",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 🟠"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🟠",
+   "sillon": "🛋️ ¡Sillón instalado! 🟠",
+   "plantas": "🪴 ¡Plantas felices! 🟠",
+   "trofeo": "🏆 ¡Campeones! 🟠",
+   "piano": "🎹 ¡Concierto afinado! 🟠",
+   "maqueta": "🪐 ¡Nota 7! 🟠",
+   "propia": "💧 ¡Agua para todos! 🟠",
+   "puesto": "💧 ¡Puesto abastecido! 🟠"
+  },
+  "mision": {
+   "name": "Agua para la villa",
+   "em": "💧",
+   "lab": "AGUA EN EL BIDÓN",
+   "fail": "Se derramó el bidón. Solo llegó la humedad.",
+   "story": "Se cortó el agua en {B}. Lleva el bidón gigante desde {A} sin botar una gota.",
+   "fin": "💧 ¡Agua para todos!"
   }
  }
 }

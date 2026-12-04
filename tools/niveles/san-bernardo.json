@@ -1,20 +1,75 @@
 {
  "levels": [
   {
-   "id": "feria",
-   "name": "Huevos de Feria Marcelino Lorca Ferrada",
-   "frm": "Feria Marcelino Lorca Ferrada",
-   "to": "Parque Ernesto Merino",
-   "cargo": "huevos",
-   "feria": true
-  },
-  {
-   "id": "sopa",
-   "name": "Sopaipillas con lluvia en San Bernardo",
+   "id": "kuchen",
+   "name": "Kuchen de la vecina",
    "frm": "Estación San Bernardo",
    "to": "Parque Metropolitano Sur Cerro Chena",
-   "cargo": "sopaipillas",
-   "rain": true
+   "cargo": "especial",
+   "em": "🍰",
+   "lab": "KUCHEN ENTERO",
+   "failmsg": "El kuchen quedó como migas."
+  },
+  {
+   "id": "empanadas",
+   "name": "Empanadas del domingo",
+   "frm": "Estación Maestranza",
+   "to": "Parque Colón",
+   "cargo": "especial",
+   "em": "🥟",
+   "lab": "EMPANADAS CALIENTES",
+   "failmsg": "Llegaron frías. Drama familiar."
+  },
+  {
+   "id": "chori",
+   "name": "Choripanes del clásico",
+   "frm": "Estación Freire",
+   "to": "Parque Martín de Solís",
+   "cargo": "especial",
+   "rush": true,
+   "em": "🥪",
+   "lab": "CHORIPANES CALIENTES",
+   "failmsg": "Llegaron fríos y perdimos."
+  },
+  {
+   "id": "churrasco",
+   "name": "Churrascos con palta",
+   "frm": "Mall del Microempresario",
+   "to": "Parque Raúl Hernandez Urra",
+   "cargo": "especial",
+   "em": "🍔",
+   "lab": "PALTA EN SU LUGAR",
+   "failmsg": "La palta quedó en el asiento."
+  },
+  {
+   "id": "calzones",
+   "name": "Calzones rotos",
+   "frm": "Mallplaza Sur",
+   "to": "Parque Cerro Las Alamedas",
+   "cargo": "especial",
+   "em": "🍩",
+   "lab": "AZÚCAR FLOR",
+   "failmsg": "Se voló todo el azúcar flor."
+  },
+  {
+   "id": "propia",
+   "name": "El barrilito del San Bernardo",
+   "frm": "Homenaje a Don Domingo Eyzaguirre Arechavala",
+   "to": "Parque Villa Maestranza",
+   "cargo": "especial",
+   "em": "🐕",
+   "lab": "BARRILITO LLENO",
+   "failmsg": "El perro se tomó el barrilito y se durmió."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde White A-y-B",
+   "frm": "Feria Marcelino Lorca Ferrada",
+   "to": "Parque Ernesto Merino",
+   "cargo": "especial",
+   "em": "🐕",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -66,14 +121,32 @@
    "gorro": ""
   },
   "story": {
-   "feria": "La abuela necesita una docena de huevos de Feria Marcelino Lorca Ferrada y los espera en Parque Ernesto Merino. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde White A-y-B anda por ahí haciendo de todo.",
-   "sopa": "Llueve en San Bernardo: tiempo de sopaipillas. Llévalas crocantes de Estación San Bernardo a Parque Metropolitano Sur Cerro Chena sin que se pongan aguachentas. Ojo con las calles que se anegan.",
-   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de San Bernardo y su dueña lo espera en Estadio VULCO de San Bernardo. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de San Bernardo y su dueña lo espera en Estadio VULCO de San Bernardo. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "kuchen": "La vecina mandó un kuchen de Estación San Bernardo para la reunión de la junta de vecinos en Parque Metropolitano Sur Cerro Chena.",
+   "empanadas": "Domingo de empanadas: salen de Estación Maestranza y la familia espera en Parque Colón. Se enfrían rápido.",
+   "chori": "Es el clásico en Parque Martín de Solís. Los choripanes salen de Estación Freire: ¡rápido, que parte el partido!",
+   "churrasco": "Pedido de churrascos con palta de Mall del Microempresario a Parque Raúl Hernandez Urra. Si saltas un hoyo, la palta se escapa.",
+   "calzones": "La tía frió calzones rotos en Mallplaza Sur para el té de Parque Cerro Las Alamedas. Ojo con el azúcar flor.",
+   "propia": "El perro rescatista necesita su barrilito en Parque Villa Maestranza. Está en Homenaje a Don Domingo Eyzaguirre Arechavala, recién llenado.",
+   "puesto": "Alcalde White A-y-B instaló su puesto \"RESCATE SAN BERNARDO\" en Parque Ernesto Merino y se le acabó la mercadería. Llévala desde Feria Marcelino Lorca Ferrada: \"¡El perro San Bernardo rescata conductores!\""
   },
   "fin": {
-   "feria": "🥚 ¡Huevos sanos para la abuela! 🅰️",
-   "sopa": "🟠 ¡Sopaipillas crocantes! 🅰️",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 🅰️"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🅰️",
+   "kuchen": "🍰 ¡Kuchen para la junta! 🅰️",
+   "empanadas": "🥟 ¡Empanadas calientitas! 🅰️",
+   "chori": "🥪 ¡Choripán y gol! 🅰️",
+   "churrasco": "🍔 ¡Churrasco palta-tomate! 🅰️",
+   "calzones": "🍩 ¡Calzones rotos para el té! 🅰️",
+   "propia": "🐕 ¡Rescate perfecto! 🅰️",
+   "puesto": "🐕 ¡Puesto abastecido! 🅰️"
+  },
+  "mision": {
+   "name": "El barrilito del San Bernardo",
+   "em": "🐕",
+   "lab": "BARRILITO LLENO",
+   "fail": "El perro se tomó el barrilito y se durmió.",
+   "story": "El perro rescatista necesita su barrilito en {B}. Está en {A}, recién llenado.",
+   "fin": "🐕 ¡Rescate perfecto!"
   }
  }
 }

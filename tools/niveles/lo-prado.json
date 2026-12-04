@@ -1,20 +1,77 @@
 {
  "levels": [
   {
-   "id": "feria",
-   "name": "Huevos de Feria Nº 1 Las Torres",
-   "frm": "Feria Nº 1 Las Torres",
-   "to": "Parque Neptuno",
-   "cargo": "huevos",
-   "feria": true
+   "id": "frutillas",
+   "name": "Frutillas del mercado",
+   "frm": "Metro Las Rejas",
+   "to": "Municipalidad de Lo Prado",
+   "cargo": "especial",
+   "em": "🍓",
+   "lab": "FRUTILLAS SIN MACHUCAR",
+   "failmsg": "Llegó mermelada."
   },
   {
-   "id": "sopa",
-   "name": "Sopaipillas con lluvia en Lo Prado",
+   "id": "te",
+   "name": "Tecito para la once",
+   "frm": "Metro Lo Prado",
+   "to": "Metro Neptuno",
+   "cargo": "especial",
+   "rain": true,
+   "em": "🫖",
+   "lab": "TÉ CALIENTE",
+   "failmsg": "Llegó frío como granizado."
+  },
+  {
+   "id": "pruebas",
+   "name": "Las pruebas corregidas",
+   "frm": "Parque de los Niños",
+   "to": "Templo Lo Prado",
+   "cargo": "especial",
+   "rush": true,
+   "em": "📄",
+   "lab": "HOJAS ORDENADAS",
+   "failmsg": "Se volaron las pruebas. Todos con un 7... dicen."
+  },
+  {
+   "id": "celular",
+   "name": "El celular olvidado",
+   "frm": "Metro Neptuno",
+   "to": "Metro Las Rejas",
+   "cargo": "especial",
+   "rush": true,
+   "em": "📱",
+   "lab": "BATERÍA",
+   "failmsg": "Se apagó. Tu primo perdió la racha."
+  },
+  {
+   "id": "bici",
+   "name": "La bici del cartero",
+   "frm": "Feria Nº 1 Las Torres",
+   "to": "Templo Lo Prado",
+   "cargo": "especial",
+   "em": "🚲",
+   "lab": "BICI SIN PINCHAR",
+   "failmsg": "Se pinchó la otra rueda."
+  },
+  {
+   "id": "propia",
+   "name": "La oveja arrancada",
    "frm": "Metro San Pablo",
    "to": "Parque Santiago Bueras",
-   "cargo": "sopaipillas",
-   "rain": true
+   "cargo": "especial",
+   "em": "🐑",
+   "lab": "CALMA DE LA OVEJA",
+   "failmsg": "La oveja se fue a pastar a otra comuna."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde Guaudo Ríos",
+   "frm": "Feria Nº 1 Las Torres",
+   "to": "Parque Neptuno",
+   "cargo": "especial",
+   "em": "🐄",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -57,14 +114,24 @@
   ],
   "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
   "story": {
-   "feria": "La abuela necesita una docena de huevos de Feria Nº 1 Las Torres y los espera en Parque Neptuno. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Guaudo Ríos anda por ahí haciendo de todo.",
-   "sopa": "Llueve en Lo Prado: tiempo de sopaipillas. Llévalas crocantes de Metro San Pablo a Parque Santiago Bueras sin que se pongan aguachentas. Ojo con las calles que se anegan.",
-   "noche": "De noche, un michi sin churu se escapó a Metro Pajaritos y su dueña lo espera en Parque de los Niños. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Metro Pajaritos y su dueña lo espera en Parque de los Niños. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "frutillas": "Frutillas recién llegadas a Metro Las Rejas. Llévalas a Municipalidad de Lo Prado sin machucarlas.",
+   "te": "El termo de té va de Metro Lo Prado a la once de Metro Neptuno. Llueve: que llegue calientito.",
+   "pruebas": "El profe corrigió las pruebas en Parque de los Niños y la reunión de apoderados es en Templo Lo Prado. ¡Que no se vuelen!",
+   "celular": "Tu primo dejó el celular en Metro Neptuno y lo necesita en Metro Las Rejas. Le queda poca batería.",
+   "bici": "Al cartero se le pinchó la rueda. Lleva su bici de Feria Nº 1 Las Torres a Templo Lo Prado.",
+   "propia": "Una oveja del prado se arrancó a Metro San Pablo. Devuélvela a Parque Santiago Bueras antes de que se coma las plazas.",
+   "puesto": "Alcalde Guaudo Ríos instaló su puesto \"UN PRADO DE VERDAD\" en Parque Neptuno y se le acabó la mercadería. Llévala desde Feria Nº 1 Las Torres: \"¡Aquí pastan las vacas, como debe ser!\""
   },
   "fin": {
-   "feria": "🥚 ¡Huevos sanos para la abuela! 🐶",
-   "sopa": "🟠 ¡Sopaipillas crocantes! 🐶",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 🐶"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🐶",
+   "frutillas": "🍓 ¡Frutillas con crema! 🐶",
+   "te": "🫖 ¡Once con té calentito! 🐶",
+   "pruebas": "📄 ¡Todos aprobados! 🐶",
+   "celular": "📱 ¡Con 1% de batería! 🐶",
+   "bici": "🚲 ¡Cartero sobre ruedas! 🐶",
+   "propia": "🐑 ¡Beee-nvenida a casa! 🐶",
+   "puesto": "🐄 ¡Puesto abastecido! 🐶"
   },
   "efecto": "transito",
   "color": "#a0522d",
@@ -74,6 +141,14 @@
    "items": "🐄🌼🐑",
    "cartel": "UN PRADO DE VERDAD",
    "gorro": "👒"
+  },
+  "mision": {
+   "name": "La oveja arrancada",
+   "em": "🐑",
+   "lab": "CALMA DE LA OVEJA",
+   "fail": "La oveja se fue a pastar a otra comuna.",
+   "story": "Una oveja del prado se arrancó a {A}. Devuélvela a {B} antes de que se coma las plazas.",
+   "fin": "🐑 ¡Beee-nvenida a casa!"
   }
  }
 }

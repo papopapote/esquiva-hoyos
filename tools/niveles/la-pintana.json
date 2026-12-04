@@ -1,19 +1,61 @@
 {
  "levels": [
   {
+   "id": "novia",
+   "name": "La novia atrasada de La Pintana",
+   "frm": "Parque El Roble",
+   "to": "Iglesia La Pintana",
+   "cargo": "novia",
+   "rush": true
+  },
+  {
+   "id": "compl",
+   "name": "Completos para el partido",
+   "frm": "Parque Pablo de Rokha",
+   "to": "Parque Mapuhue",
+   "cargo": "completos"
+  },
+  {
    "id": "torta",
-   "name": "La torta de La Pintana",
-   "frm": "Ilustre Municipalidad de La Pintana",
-   "to": "Parque Pablo de Rokha",
+   "name": "La torta de la tía",
+   "frm": "Parque Cortés-Fernández",
+   "to": "Parroquia Santo Tomás",
    "cargo": "torta"
   },
   {
    "id": "sopa",
-   "name": "Sopaipillas con lluvia en La Pintana",
-   "frm": "Estación Experimental",
-   "to": "Parque Avenida Observatorio",
+   "name": "Sopaipillas con lluvia",
+   "frm": "Parque El Ombú",
+   "to": "Santuario Sagrado Corazón de Jesús",
    "cargo": "sopaipillas",
    "rain": true
+  },
+  {
+   "id": "michi",
+   "name": "Michi sin churu",
+   "frm": "Parque Santa Rosa",
+   "to": "Museo Entomológico Luis Peña Guzmán",
+   "cargo": "gato"
+  },
+  {
+   "id": "propia",
+   "name": "Pintura para los hoyos",
+   "frm": "Museo Entomológico Luis Peña Guzmán",
+   "to": "Parque Avenida Observatorio",
+   "cargo": "especial",
+   "em": "🎨",
+   "lab": "PINTURA SIN DERRAMAR",
+   "failmsg": "Se derramó la pintura: la calle quedó arcoíris."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcaldesa Pizarro-Koleston",
+   "frm": "Estación Experimental",
+   "to": "Ilustre Municipalidad de La Pintana",
+   "cargo": "especial",
+   "em": "🎨",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -66,14 +108,32 @@
    "gorro": ""
   },
   "story": {
-   "torta": "La tía cumple 80 en Parque Pablo de Rokha y tú llevas la torta de 3 pisos desde Ilustre Municipalidad de La Pintana. Cada hoyo y cada choque la desarman. Alcaldesa Pizarro-Koleston prometió tapar los baches... él mismo.",
-   "sopa": "Llueve en La Pintana: tiempo de sopaipillas. Llévalas crocantes de Estación Experimental a Parque Avenida Observatorio sin que se pongan aguachentas. Ojo con las calles que se anegan.",
-   "noche": "De noche, un michi sin churu se escapó a Parque La Platina y su dueña lo espera en Parque Las Magdalenas de La Pintana. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Parque La Platina y su dueña lo espera en Parque Las Magdalenas de La Pintana. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "novia": "La novia se quedó dormida en Parque El Roble. El novio espera en Iglesia La Pintana y se le acaba la paciencia. Hora punta en La Pintana: ¡suerte!",
+   "compl": "Hay partido en Parque Mapuhue y la galería quiere completos de Parque Pablo de Rokha. Se enfrían con el tiempo y con los charcos.",
+   "torta": "La tía cumple 80 en Parroquia Santo Tomás y llevas la torta de 3 pisos desde Parque Cortés-Fernández. Cada hoyo y cada choque la desarman.",
+   "sopa": "Llueve en La Pintana: tiempo de sopaipillas. Llévalas crocantes de Parque El Ombú a Santuario Sagrado Corazón de Jesús. Ojo con las calles que se anegan.",
+   "michi": "Un michi se arrancó en Parque Santa Rosa y su dueña lo espera en Museo Entomológico Luis Peña Guzmán con un churu. Si frenas fuerte o chocas, se asusta... y salta del auto.",
+   "propia": "La Pintana pinta hasta los hoyos. Lleva los tarros de Museo Entomológico Luis Peña Guzmán a Parque Avenida Observatorio.",
+   "puesto": "Alcaldesa Pizarro-Koleston instaló su puesto \"LA PINTANA PINTA\" en Ilustre Municipalidad de La Pintana y se le acabó la mercadería. Llévala desde Estación Experimental: \"¡Pinto hasta los hoyos de colores!\""
   },
   "fin": {
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🐦",
+   "novia": "💒 ¡Sí, acepto! 🐦",
+   "compl": "🌭 ¡Completos calientes y con palta! 🐦",
    "torta": "🎂 ¡Feliz cumpleaños, tía! 🐦",
    "sopa": "🟠 ¡Sopaipillas crocantes! 🐦",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 🐦"
+   "michi": "😺 ¡Michi en casa y con su churu! 🐦",
+   "propia": "🎨 ¡Hoyos de colores! 🐦",
+   "puesto": "🎨 ¡Puesto abastecido! 🐦"
+  },
+  "mision": {
+   "name": "Pintura para los hoyos",
+   "em": "🎨",
+   "lab": "PINTURA SIN DERRAMAR",
+   "fail": "Se derramó la pintura: la calle quedó arcoíris.",
+   "story": "La Pintana pinta hasta los hoyos. Lleva los tarros de {A} a {B}.",
+   "fin": "🎨 ¡Hoyos de colores!"
   }
  }
 }

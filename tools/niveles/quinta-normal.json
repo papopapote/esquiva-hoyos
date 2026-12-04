@@ -16,6 +16,57 @@
    "rain": true
   },
   {
+   "id": "kuchen",
+   "name": "Kuchen de la vecina",
+   "frm": "Estadio José Climent",
+   "to": "Parque Mapocho Río Tramo 2",
+   "cargo": "especial",
+   "em": "🍰",
+   "lab": "KUCHEN ENTERO",
+   "failmsg": "El kuchen quedó como migas."
+  },
+  {
+   "id": "empanadas",
+   "name": "Empanadas del domingo",
+   "frm": "Estadio Municipal Bernardo O'Higgins",
+   "to": "Iglesia Medalla Milagrosa",
+   "cargo": "especial",
+   "em": "🥟",
+   "lab": "EMPANADAS CALIENTES",
+   "failmsg": "Llegaron frías. Drama familiar."
+  },
+  {
+   "id": "chori",
+   "name": "Choripanes del clásico",
+   "frm": "Metro Blanqueado",
+   "to": "Parroquia San José",
+   "cargo": "especial",
+   "rush": true,
+   "em": "🥪",
+   "lab": "CHORIPANES CALIENTES",
+   "failmsg": "Llegaron fríos y perdimos."
+  },
+  {
+   "id": "propia",
+   "name": "El dinosaurio del museo",
+   "frm": "Tajamares del Mapocho",
+   "to": "Parque Mapocho Río Tramo 1",
+   "cargo": "especial",
+   "em": "🦕",
+   "lab": "HUESOS EN ORDEN",
+   "failmsg": "El dinosaurio quedó armado al revés: ahora es \"normal\"."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcaldesa Licitino",
+   "frm": "Metro Blanqueado",
+   "to": "Parque Cultural Casona Dubois",
+   "cargo": "especial",
+   "em": "🦕",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
+  },
+  {
    "id": "noche",
    "name": "El michi animalista",
    "frm": "Estadio Esparta",
@@ -59,12 +110,22 @@
   "story": {
    "torta": "La torta del cumpleaños del Parque de la Familia se licitó, se adjudicó y por fin salió de la Muni. Llévala entera: cada hoyo de Radal la desarma (\"hay una licitación para eso\").",
    "sopa": "Llueve en Quinta Normal: tiempo de sopaipillas. Llévalas crocantes del Metro Gruta de Lourdes al Parque Lo Franco. Ojo con los charcos y las obras de la Línea 7.",
-   "noche": "De noche, el michi del municipio animalista se escapó al Estadio Esparta. Llévalo al Metro Gruta de Lourdes. Pacos, guanaco... y el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, el michi del municipio animalista se escapó al Estadio Esparta. Llévalo al Metro Gruta de Lourdes. Pacos, guanaco... y el JEFE FINAL: el General Bigotón.",
+   "kuchen": "La vecina mandó un kuchen de Estadio José Climent para la reunión de la junta de vecinos en Parque Mapocho Río Tramo 2.",
+   "empanadas": "Domingo de empanadas: salen de Estadio Municipal Bernardo O'Higgins y la familia espera en Iglesia Medalla Milagrosa. Se enfrían rápido.",
+   "chori": "Es el clásico en Parroquia San José. Los choripanes salen de Metro Blanqueado: ¡rápido, que parte el partido!",
+   "propia": "Un hueso de dinosaurio se fue a la licitación por error. Llévalo de Tajamares del Mapocho a Parque Mapocho Río Tramo 1 antes de que lo liciten de nuevo.",
+   "puesto": "Alcaldesa Licitino instaló su puesto \"AQUÍ TODO NORMAL\" en Parque Cultural Casona Dubois y se le acabó la mercadería. Llévala desde Metro Blanqueado: \"¡Circule, circule, aquí todo normal!\""
   },
   "fin": {
    "torta": "🎂 ¡Torta entregada! (sin licitación)",
    "sopa": "🟠 ¡Sopaipillas crocantes! Licitación aprobada",
-   "noche": "😼 ¡Michi animalista rescatado!"
+   "noche": "😼 ¡Michi animalista rescatado!",
+   "kuchen": "🍰 ¡Kuchen para la junta! 📄",
+   "empanadas": "🥟 ¡Empanadas calientitas! 📄",
+   "chori": "🥪 ¡Choripán y gol! 📄",
+   "propia": "🦕 ¡Dinosaurio completo y licitado! 📄",
+   "puesto": "🦕 ¡Puesto abastecido! 📄"
   },
   "efecto": "escritorio",
   "color": "#16a085",
@@ -74,6 +135,14 @@
    "items": "🦕👽🐙",
    "cartel": "AQUÍ TODO NORMAL",
    "gorro": ""
+  },
+  "mision": {
+   "name": "El dinosaurio del museo",
+   "em": "🦕",
+   "lab": "HUESOS EN ORDEN",
+   "fail": "El dinosaurio quedó armado al revés: ahora es \"normal\".",
+   "story": "Un hueso de dinosaurio se fue a la licitación por error. Llévalo de {A} a {B} antes de que lo liciten de nuevo.",
+   "fin": "🦕 ¡Dinosaurio completo y licitado!"
   }
  }
 }

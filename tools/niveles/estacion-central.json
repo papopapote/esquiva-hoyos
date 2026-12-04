@@ -16,6 +16,52 @@
    "rain": true
   },
   {
+   "id": "compl2",
+   "name": "Completos bajo la lluvia",
+   "frm": "Metro San Alberto Hurtado",
+   "to": "Parque del Cristo",
+   "cargo": "completos",
+   "rain": true
+  },
+  {
+   "id": "torta2",
+   "name": "La torta en hora punta",
+   "frm": "Estación Central",
+   "to": "Parque Bernardo Leighton",
+   "cargo": "torta",
+   "rush": true
+  },
+  {
+   "id": "helado",
+   "name": "Helados antes que se derritan",
+   "frm": "Espacio Urbano Las Rejas",
+   "to": "Parque Central Alameda Bernardo O'Higgins",
+   "cargo": "especial",
+   "em": "🍦",
+   "lab": "HELADO SIN DERRETIR",
+   "failmsg": "Llegó una sopa de helado."
+  },
+  {
+   "id": "propia",
+   "name": "Mercadería a luca",
+   "frm": "Museo Jedimar",
+   "to": "Cub de Rayuela la Estrella Roja",
+   "cargo": "especial",
+   "em": "📦",
+   "lab": "CAJAS ENTERAS",
+   "failmsg": "Se desarmaron las cajas: todo a luca... en el suelo."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde Pelukín Vallejos",
+   "frm": "Importaciones Gallarda",
+   "to": "Museo del Automóvil",
+   "cargo": "especial",
+   "em": "🧦",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
+  },
+  {
    "id": "noche",
    "name": "El michi de la USACH",
    "frm": "Metro Universidad de Santiago",
@@ -58,12 +104,22 @@
   "story": {
    "michi": "Un michi del Metro Ecuador quiere tomar el tren en la Estación Alameda (dice que no es perro y no quiere ir a la peluquería canina municipal). Cada hoyo lo asusta: si se asusta mucho, ¡salta del auto!",
    "sopa": "Llueve en Estación Central y en el Persa Estación salieron sopaipillas recién fritas. Llévalas crocantes al Museo Artequin. Charcos, buses y pasos bajo nivel: ¡ojo!",
-   "noche": "De noche, el michi mascota de la USACH se fue de carrete y lo esperan en el Estadio Las Rejas. Pacos, guanaco... y el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, el michi mascota de la USACH se fue de carrete y lo esperan en el Estadio Las Rejas. Pacos, guanaco... y el JEFE FINAL: el General Bigotón.",
+   "compl2": "Llueve en Estación Central y en Parque del Cristo esperan completos de Metro San Alberto Hurtado. La lluvia los enfría el doble.",
+   "torta2": "Matrimonio en Parque Bernardo Leighton y la torta sale de Estación Central en plena hora punta. ¡Que llegue entera!",
+   "helado": "Hace 34 grados en Estación Central. Lleva los helados de Espacio Urbano Las Rejas a Parque Central Alameda Bernardo O'Higgins antes de que sean jugo.",
+   "propia": "El toldo azul de Alcalde Pelukín Vallejos se quedó sin calcetines ni cargadores. Lleva las cajas de Museo Jedimar a Cub de Rayuela la Estrella Roja antes de que cierre el comercio.",
+   "puesto": "Alcalde Pelukín Vallejos instaló su puesto \"TODO A LUCA\" en Museo del Automóvil y se le acabó la mercadería. Llévala desde Importaciones Gallarda: \"¡A luca, a luca, llévelo!\""
   },
   "fin": {
    "michi": "😻 ¡Michi a bordo! «Ese cartel no me representa»",
    "sopa": "🟠 ¡Sopaipillas crocantes en el Artequin!",
-   "noche": "😼 ¡Michi universitario rescatado!"
+   "noche": "😼 ¡Michi universitario rescatado!",
+   "compl2": "🌭 ¡Calientitos pese a la lluvia! ✂️",
+   "torta2": "🎂 ¡Torta entera y novios felices! ✂️",
+   "helado": "🍦 ¡Heladitos para todos! ✂️",
+   "propia": "📦 ¡Todo a luca otra vez! ✂️",
+   "puesto": "🧦 ¡Puesto abastecido! ✂️"
   },
   "efecto": "escritorio",
   "color": "#8e44ad",
@@ -73,6 +129,14 @@
    "items": "🧦📱🕶️",
    "cartel": "TODO A LUCA",
    "gorro": ""
+  },
+  "mision": {
+   "name": "Mercadería a luca",
+   "em": "📦",
+   "lab": "CAJAS ENTERAS",
+   "fail": "Se desarmaron las cajas: todo a luca... en el suelo.",
+   "story": "El toldo azul de {ALC} se quedó sin calcetines ni cargadores. Lleva las cajas de {A} a {B} antes de que cierre el comercio.",
+   "fin": "📦 ¡Todo a luca otra vez!"
   }
  }
 }

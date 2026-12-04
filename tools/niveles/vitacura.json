@@ -1,19 +1,75 @@
 {
  "levels": [
   {
-   "id": "torta",
-   "name": "La torta de Vitacura",
+   "id": "te",
+   "name": "Tecito para la once",
    "frm": "Ilustre Municipalidad de Vitacura",
    "to": "Parque Vespucio Oriente",
-   "cargo": "torta"
+   "cargo": "especial",
+   "rain": true,
+   "em": "🫖",
+   "lab": "TÉ CALIENTE",
+   "failmsg": "Llegó frío como granizado."
   },
   {
-   "id": "sopa",
-   "name": "Sopaipillas con lluvia en Vitacura",
-   "frm": "Pausa Pasteur",
+   "id": "pruebas",
+   "name": "Las pruebas corregidas",
+   "frm": "Museo Judío Alemán de Santiago",
+   "to": "Parque Monseñor Escrivá de Balaguer",
+   "cargo": "especial",
+   "rush": true,
+   "em": "📄",
+   "lab": "HOJAS ORDENADAS",
+   "failmsg": "Se volaron las pruebas. Todos con un 7... dicen."
+  },
+  {
+   "id": "celular",
+   "name": "El celular olvidado",
+   "frm": "Parque Estoril",
    "to": "Parque Cuauhtémoc",
-   "cargo": "sopaipillas",
-   "rain": true
+   "cargo": "especial",
+   "rush": true,
+   "em": "📱",
+   "lab": "BATERÍA",
+   "failmsg": "Se apagó. Tu primo perdió la racha."
+  },
+  {
+   "id": "bici",
+   "name": "La bici del cartero",
+   "frm": "Sendero de las Esculturas",
+   "to": "Parque de Negocios Lo Recabarren",
+   "cargo": "especial",
+   "em": "🚲",
+   "lab": "BICI SIN PINCHAR",
+   "failmsg": "Se pinchó la otra rueda."
+  },
+  {
+   "id": "novia",
+   "name": "La novia atrasada de Vitacura",
+   "frm": "Parque Bicentenario",
+   "to": "Parroquia San Juan Apóstol",
+   "cargo": "novia",
+   "rush": true
+  },
+  {
+   "id": "propia",
+   "name": "Batido de vitaminas",
+   "frm": "Museo Ralli",
+   "to": "Museo de Historia Natural 'Flaminio Ruiz'",
+   "cargo": "especial",
+   "em": "🥤",
+   "lab": "BATIDO SIN DERRAMAR",
+   "failmsg": "Se derramó el batido: la calle quedó con vitamina C."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcaldesa Merino-Sáquela",
+   "frm": "Pausa Pasteur",
+   "to": "Museo de la Moda",
+   "cargo": "especial",
+   "em": "🍊",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -65,14 +121,32 @@
    "gorro": ""
   },
   "story": {
-   "torta": "La tía cumple 80 en Parque Vespucio Oriente y tú llevas la torta de 3 pisos desde Ilustre Municipalidad de Vitacura. Cada hoyo y cada choque la desarman. Alcaldesa Merino-Sáquela prometió tapar los baches... él mismo.",
-   "sopa": "Llueve en Vitacura: tiempo de sopaipillas. Llévalas crocantes de Pausa Pasteur a Parque Cuauhtémoc sin que se pongan aguachentas. Ojo con las calles que se anegan.",
-   "noche": "De noche, un michi sin churu se escapó a Pueblo del Ingles y su dueña lo espera en Parque Costanera Monseñor Escrivá de Balaguer. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Pueblo del Ingles y su dueña lo espera en Parque Costanera Monseñor Escrivá de Balaguer. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "te": "El termo de té va de Ilustre Municipalidad de Vitacura a la once de Parque Vespucio Oriente. Llueve: que llegue calientito.",
+   "pruebas": "El profe corrigió las pruebas en Museo Judío Alemán de Santiago y la reunión de apoderados es en Parque Monseñor Escrivá de Balaguer. ¡Que no se vuelen!",
+   "celular": "Tu primo dejó el celular en Parque Estoril y lo necesita en Parque Cuauhtémoc. Le queda poca batería.",
+   "bici": "Al cartero se le pinchó la rueda. Lleva su bici de Sendero de las Esculturas a Parque de Negocios Lo Recabarren.",
+   "novia": "La novia se quedó dormida en Parque Bicentenario. El novio espera en Parroquia San Juan Apóstol y se le acaba la paciencia. Hora punta en Vitacura: ¡suerte!",
+   "propia": "Vita-Cura necesita su batido de vitaminas en Museo de Historia Natural 'Flaminio Ruiz'. Llévalo de Museo Ralli sin derramar.",
+   "puesto": "Alcaldesa Merino-Sáquela instaló su puesto \"VITA-CURA: VITAMINAS\" en Museo de la Moda y se le acabó la mercadería. Llévala desde Pausa Pasteur: \"¡Vitamina C para la calle!\""
   },
   "fin": {
-   "torta": "🎂 ¡Feliz cumpleaños, tía! 🧹",
-   "sopa": "🟠 ¡Sopaipillas crocantes! 🧹",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 🧹"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 🧹",
+   "te": "🫖 ¡Once con té calentito! 🧹",
+   "pruebas": "📄 ¡Todos aprobados! 🧹",
+   "celular": "📱 ¡Con 1% de batería! 🧹",
+   "bici": "🚲 ¡Cartero sobre ruedas! 🧹",
+   "novia": "💒 ¡Sí, acepto! 🧹",
+   "propia": "🥤 ¡Vitamina C para todos! 🧹",
+   "puesto": "🍊 ¡Puesto abastecido! 🧹"
+  },
+  "mision": {
+   "name": "Batido de vitaminas",
+   "em": "🥤",
+   "lab": "BATIDO SIN DERRAMAR",
+   "fail": "Se derramó el batido: la calle quedó con vitamina C.",
+   "story": "Vita-Cura necesita su batido de vitaminas en {B}. Llévalo de {A} sin derramar.",
+   "fin": "🥤 ¡Vitamina C para todos!"
   }
  }
 }

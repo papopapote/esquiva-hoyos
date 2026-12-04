@@ -1,20 +1,75 @@
 {
  "levels": [
   {
-   "id": "feria",
-   "name": "Huevos de Feria Artesanal",
-   "frm": "Feria Artesanal",
-   "to": "Parque Urbano Bicentenario de la Infancia",
-   "cargo": "huevos",
-   "feria": true
-  },
-  {
-   "id": "sopa",
-   "name": "Sopaipillas con lluvia en Recoleta",
+   "id": "pez",
+   "name": "El pez dorado",
    "frm": "Metro Einstein",
    "to": "Parque Mahuidahue",
-   "cargo": "sopaipillas",
-   "rain": true
+   "cargo": "especial",
+   "em": "🐠",
+   "lab": "AGUA EN LA PECERA",
+   "failmsg": "Quedó el pez sin agua. ¡Rápido, una taza!"
+  },
+  {
+   "id": "quiltro",
+   "name": "El quiltro adoptado",
+   "frm": "Metro Dorsal",
+   "to": "Parque Metropolitano de Santiago",
+   "cargo": "especial",
+   "em": "🐶",
+   "lab": "CALMA DEL QUILTRO",
+   "failmsg": "El quiltro se bajó a perseguir una micro."
+  },
+  {
+   "id": "loro",
+   "name": "El loro que repite todo",
+   "frm": "Metro Cerro Blanco",
+   "to": "Parque Central",
+   "cargo": "especial",
+   "em": "🦜",
+   "lab": "CALMA DEL LORO",
+   "failmsg": "El loro se voló gritando \"¡hoyooo!\"."
+  },
+  {
+   "id": "abuela",
+   "name": "La abuela al bingo",
+   "frm": "Metro Zapadores",
+   "to": "Parque Vespucio Norte",
+   "cargo": "especial",
+   "rush": true,
+   "em": "👵",
+   "lab": "PACIENCIA DE LA ABUELA",
+   "failmsg": "La abuela se fue en micro y te retó."
+  },
+  {
+   "id": "guagua",
+   "name": "La guagua dormida",
+   "frm": "Metro Patronato",
+   "to": "Antigua tumba Víctor Jara",
+   "cargo": "especial",
+   "em": "👶",
+   "lab": "GUAGUA DORMIDA",
+   "failmsg": "¡Se despertó! Llanto nivel jefe final."
+  },
+  {
+   "id": "propia",
+   "name": "Sandía de La Vega",
+   "frm": "Museo Histórico Dominico",
+   "to": "Galería Histórica del Regimiento Buin",
+   "cargo": "especial",
+   "em": "🍉",
+   "lab": "SANDÍA ENTERA",
+   "failmsg": "La sandía se partió: hubo jugo para todos."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde Farmacius Popular",
+   "frm": "Mercado de Abastos Tirso de Molina",
+   "to": "Tumba Violeta Parra",
+   "cargo": "especial",
+   "em": "♻",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
   },
   {
    "id": "noche",
@@ -57,14 +112,24 @@
   ],
   "creditos": "Datos con fuente: investigacion/comunas (prensa, Senapred, MTT)",
   "story": {
-   "feria": "La abuela necesita una docena de huevos de Feria Artesanal y los espera en Parque Urbano Bicentenario de la Infancia. Puestos en la calle, carros de feria y hoyos: ¡los huevos se quiebran! Alcalde Farmacius Popular anda por ahí haciendo de todo.",
-   "sopa": "Llueve en Recoleta: tiempo de sopaipillas. Llévalas crocantes de Metro Einstein a Parque Mahuidahue sin que se pongan aguachentas. Ojo con las calles que se anegan.",
-   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Recoleta y su dueña lo espera en Estadio Chacabuco. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi sin churu se escapó a Ilustre Municipalidad de Recoleta y su dueña lo espera en Estadio Chacabuco. Hay pacos por todos lados... y a mitad de camino aparece el JEFE FINAL: el General Bigotón.",
+   "pez": "El pez dorado se cambia de casa: de Metro Einstein a Parque Mahuidahue. Cada hoyo bota agua de la pecera.",
+   "quiltro": "Un quiltro de Metro Dorsal fue adoptado y su nueva familia lo espera en Parque Metropolitano de Santiago. Se marea en las curvas.",
+   "loro": "Lleva al loro de Metro Cerro Blanco a Parque Central. Ya aprendió a decir \"¡hoyo!\" y \"¡Alcalde Farmacius Popular!\".",
+   "abuela": "El bingo de la parroquia empieza en Parque Vespucio Norte y la abuela está en Metro Zapadores. Si llega tarde, pierde el cartón ganador.",
+   "guagua": "La guagua por fin se durmió en Metro Patronato. Llévala a Antigua tumba Víctor Jara sin despertarla: cada hoyo es un riesgo.",
+   "propia": "La once popular necesita una sandía gigante de Museo Histórico Dominico. Llévala entera a Galería Histórica del Regimiento Buin.",
+   "puesto": "Alcalde Farmacius Popular instaló su puesto \"RECOLETA RECOLECTA\" en Tumba Violeta Parra y se le acabó la mercadería. Llévala desde Mercado de Abastos Tirso de Molina: \"¡Recolecto todo, hasta los hoyos!\""
   },
   "fin": {
-   "feria": "🥚 ¡Huevos sanos para la abuela! 💊",
-   "sopa": "🟠 ¡Sopaipillas crocantes! 💊",
-   "noche": "😼 ¡Michi rescatado y General sin medallas! 💊"
+   "noche": "😼 ¡Michi rescatado y General sin medallas! 💊",
+   "pez": "🐠 ¡Pez feliz en su nueva casa! 💊",
+   "quiltro": "🐶 ¡Quiltro con familia nueva! 💊",
+   "loro": "🦜 ¡Loro entregado (y hablando)! 💊",
+   "abuela": "👵 ¡BINGO! 💊",
+   "guagua": "👶 ¡Siguió durmiendo! 💊",
+   "propia": "🍉 ¡Sandía popular, a precio popular! 💊",
+   "puesto": "♻ ¡Puesto abastecido! 💊"
   },
   "efecto": "escritorio",
   "color": "#b71540",
@@ -74,6 +139,14 @@
    "items": "♻️🗑️📦",
    "cartel": "RECOLETA RECOLECTA",
    "gorro": "🧢"
+  },
+  "mision": {
+   "name": "Sandía de La Vega",
+   "em": "🍉",
+   "lab": "SANDÍA ENTERA",
+   "fail": "La sandía se partió: hubo jugo para todos.",
+   "story": "La once popular necesita una sandía gigante de {A}. Llévala entera a {B}.",
+   "fin": "🍉 ¡Sandía popular, a precio popular!"
   }
  }
 }

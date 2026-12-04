@@ -17,6 +17,56 @@
    "rain": true
   },
   {
+   "id": "sillon",
+   "name": "La mudanza del sillón",
+   "frm": "Feria Cooperación",
+   "to": "Estadio Cardenal Caro",
+   "cargo": "especial",
+   "em": "🛋️",
+   "lab": "SILLÓN ENTERO",
+   "failmsg": "El sillón perdió un brazo."
+  },
+  {
+   "id": "plantas",
+   "name": "Las plantas de la vecina",
+   "frm": "Parque Las Américas",
+   "to": "Iglesia del Nazareno Lo Espejo",
+   "cargo": "especial",
+   "em": "🪴",
+   "lab": "TIERRA EN LA MACETA",
+   "failmsg": "Llegaron puros palitos."
+  },
+  {
+   "id": "trofeo",
+   "name": "El trofeo del campeonato",
+   "frm": "Parque Central Avenida Salvador Allende",
+   "to": "Iglesia Apostólica Amada de Jesucristo",
+   "cargo": "especial",
+   "em": "🏆",
+   "lab": "TROFEO BRILLANTE",
+   "failmsg": "La copa quedó abollada."
+  },
+  {
+   "id": "propia",
+   "name": "El espejo de la abuela",
+   "frm": "Parque Pablo Neruda",
+   "to": "Parque Central Avenida Salvador Allende",
+   "cargo": "especial",
+   "em": "🪞",
+   "lab": "ESPEJO SIN TRIZAR",
+   "failmsg": "Se trizó el espejo: 7 años de hoyos."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcaldesa Planillez",
+   "frm": "Feria Santa Olga",
+   "to": "Parque Autopista Central",
+   "cargo": "especial",
+   "em": "🪞",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
+  },
+  {
    "id": "noche",
    "name": "El michi del estadio",
    "frm": "Ilustre Municipalidad de Lo Espejo",
@@ -60,12 +110,22 @@
   "story": {
    "feria": "La alcaldesa calculó en su planilla que el picnic del Parque Violeta Parra necesita exactamente 12 huevos de la Feria La Habana. Si se quiebra uno, ¡no cuadra el Excel!",
    "sopa": "Llueve y se anegan los pasos bajo nivel. Lleva sopaipillas crocantes de la Estación Lo Espejo al Parque Las Américas sin que se pongan aguachentas.",
-   "noche": "De noche, el michi de la Muni se arrancó al Estadio Clara Estrella. Hay patrullas por todos lados... y aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, el michi de la Muni se arrancó al Estadio Clara Estrella. Hay patrullas por todos lados... y aparece el JEFE FINAL: el General Bigotón.",
+   "sillon": "La tía se cambia de casa: el sillón va de Feria Cooperación a Estadio Cardenal Caro en el techo.",
+   "plantas": "La vecina se cambió a Iglesia del Nazareno Lo Espejo y sus plantas siguen en Parque Las Américas. Que no se caiga la tierra.",
+   "trofeo": "El equipo del barrio salió campeón. Lleva la copa de Parque Central Avenida Salvador Allende a Iglesia Apostólica Amada de Jesucristo para la celebración.",
+   "propia": "La abuela mandó a enmarcar su espejo en Parque Pablo Neruda y lo espera en Parque Central Avenida Salvador Allende. Si se triza, son 7 años de mala suerte... y de baches.",
+   "puesto": "Alcaldesa Planillez instaló su puesto \"ESPEJITO, ESPEJITO\" en Parque Autopista Central y se le acabó la mercadería. Llévala desde Feria Santa Olga: \"¡Espejito, espejito: ¿quién tiene menos hoyos?\""
   },
   "fin": {
    "feria": "🥚 ¡12 huevos, 0 quebrados: la planilla cuadra!",
    "sopa": "🟠 ¡Sopaipillas crocantes, retorno social positivo!",
-   "noche": "😼 ¡Michi en casa! (anotado en la planilla)"
+   "noche": "😼 ¡Michi en casa! (anotado en la planilla)",
+   "sillon": "🛋️ ¡Sillón instalado! 📊",
+   "plantas": "🪴 ¡Plantas felices! 📊",
+   "trofeo": "🏆 ¡Campeones! 📊",
+   "propia": "🪞 ¡Espejito sano y brillante! 📊",
+   "puesto": "🪞 ¡Puesto abastecido! 📊"
   },
   "efecto": "escritorio",
   "color": "#2980b9",
@@ -75,6 +135,14 @@
    "items": "🪞🪞✨",
    "cartel": "ESPEJITO, ESPEJITO",
    "gorro": ""
+  },
+  "mision": {
+   "name": "El espejo de la abuela",
+   "em": "🪞",
+   "lab": "ESPEJO SIN TRIZAR",
+   "fail": "Se trizó el espejo: 7 años de hoyos.",
+   "story": "La abuela mandó a enmarcar su espejo en {A} y lo espera en {B}. Si se triza, son 7 años de mala suerte... y de baches.",
+   "fin": "🪞 ¡Espejito sano y brillante!"
   }
  }
 }

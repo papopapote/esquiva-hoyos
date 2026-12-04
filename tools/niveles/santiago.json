@@ -16,6 +16,56 @@
    "rush": true
   },
   {
+   "id": "marraqueta",
+   "name": "Marraquetas para la once",
+   "frm": "Gata Negra Fabrika",
+   "to": "Parque Portales",
+   "cargo": "especial",
+   "em": "🥖",
+   "lab": "PAN CALENTITO",
+   "failmsg": "El pan llegó duro como ladrillo."
+  },
+  {
+   "id": "mote",
+   "name": "Mote con huesillo",
+   "frm": "Metro Puente Cal y Canto",
+   "to": "Parque San Borja",
+   "cargo": "especial",
+   "em": "🍑",
+   "lab": "MOTE SIN DERRAMAR",
+   "failmsg": "Se derramó el jugo. Quedó puro mote."
+  },
+  {
+   "id": "pastel",
+   "name": "Pastel de choclo",
+   "frm": "Metro Rondizzoni",
+   "to": "Parque Almagro",
+   "cargo": "especial",
+   "em": "🥧",
+   "lab": "PASTEL ENTERO",
+   "failmsg": "El pastel se dio vuelta."
+  },
+  {
+   "id": "propia",
+   "name": "Morochito al peluquero",
+   "frm": "Monumento a los Héroes de Iquique",
+   "to": "DuocUC Sede Alonso de Ovalle",
+   "cargo": "especial",
+   "em": "🐕",
+   "lab": "ÁNIMO DE MOROCHITO",
+   "failmsg": "Morochito se aburrió y se fue a bailar cueca solo."
+  },
+  {
+   "id": "puesto",
+   "name": "El puesto de Alcalde Cuecabordes",
+   "frm": "Feria Coquimbo",
+   "to": "Ilustre Municipalidad de Santiago",
+   "cargo": "especial",
+   "em": "🟠",
+   "lab": "MERCADERÍA DEL PUESTO",
+   "failmsg": "Llegó todo machucado. El alcalde tuvo que cerrar el puesto."
+  },
+  {
    "id": "noche",
    "name": "El michi del Santa Lucía",
    "frm": "Barrio Brasil",
@@ -57,12 +107,22 @@
   "story": {
    "compl": "Morochito, el perro jefe honorario de Seguridad, tiene antojo de completo italiano. Llévalo calientito del Mercado Central a Lastarria, donde el alcalde ensaya su pie de cueca.",
    "novia": "La novia salió del Metro Los Héroes en plena hora punta y el novio la espera en la Catedral. Alameda con taco, desvíos y pacos: ¡que no se arranque el novio!",
-   "noche": "De noche, un michi del Barrio Brasil quiere ver la ciudad desde el Cerro Santa Lucía. Morochito ladra, los pacos persiguen... y aparece el JEFE FINAL: el General Bigotón."
+   "noche": "De noche, un michi del Barrio Brasil quiere ver la ciudad desde el Cerro Santa Lucía. Morochito ladra, los pacos persiguen... y aparece el JEFE FINAL: el General Bigotón.",
+   "marraqueta": "Son las 6 y en Parque Portales no hay pan. Lleva las marraquetas calientitas de Gata Negra Fabrika.",
+   "mote": "Lleva el mote con huesillo de Metro Puente Cal y Canto a Parque San Borja sin derramar ni una gota de jugo.",
+   "pastel": "El almuerzo del domingo es en Parque Almagro y el pastel de choclo sale del horno en Metro Rondizzoni.",
+   "propia": "Morochito, el perro jefe de seguridad, tiene hora de peluquería en DuocUC Sede Alonso de Ovalle. Lo recoges en Monumento a los Héroes de Iquique. Si lo zarandeas, se baja a perseguir palomas.",
+   "puesto": "Alcalde Cuecabordes instaló su puesto \"SOPAIPILLAS $300\" en Ilustre Municipalidad de Santiago y se le acabó la mercadería. Llévala desde Feria Coquimbo: \"¡Sopaipillas calientitas, casera!\""
   },
   "fin": {
    "compl": "🌭 ¡Morochito feliz! El alcalde celebró con un zapateo",
    "novia": "💒 ¡Sí, acepto! (y pie de cueca a la salida)",
-   "noche": "😼 ¡Michi en el cerro y General sin medallas!"
+   "noche": "😼 ¡Michi en el cerro y General sin medallas!",
+   "marraqueta": "🥖 ¡Once con pan calentito! 🐕",
+   "mote": "🍑 ¡Mote con huesillo al pie! 🐕",
+   "pastel": "🥧 ¡Pastel de choclo con azuquita! 🐕",
+   "propia": "🐕 ¡Morochito regio y peinado! 🐕",
+   "puesto": "🟠 ¡Puesto abastecido! 🐕"
   },
   "prop": "🐕",
   "efecto": "selfie",
@@ -73,6 +133,14 @@
    "items": "🟠🟠🌶️",
    "cartel": "SOPAIPILLAS $300",
    "gorro": ""
+  },
+  "mision": {
+   "name": "Morochito al peluquero",
+   "em": "🐕",
+   "lab": "ÁNIMO DE MOROCHITO",
+   "fail": "Morochito se aburrió y se fue a bailar cueca solo.",
+   "story": "Morochito, el perro jefe de seguridad, tiene hora de peluquería en {B}. Lo recoges en {A}. Si lo zarandeas, se baja a perseguir palomas.",
+   "fin": "🐕 ¡Morochito regio y peinado!"
   }
  }
 }
