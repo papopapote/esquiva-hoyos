@@ -1,0 +1,96 @@
+{
+ "levels": [
+  {
+   "id": "ruta",
+   "name": "Huevos de campo a la florería",
+   "frm": "Parque Esteban Gumucio Oriente",
+   "to": "Parque Eduardo Frei Montalva",
+   "cargo": "huevos"
+  }
+ ],
+ "cfg": {
+  "comuna": "La Granja → La Florida",
+  "alcalde": "Alcalde Arriagada-Volví",
+  "prop": "🔁",
+  "lema": "¡ETAPA ENTRE COMUNAS!",
+  "mayor": [
+   "¡Huevos de campo y leche al pie de la vaca!",
+   "¡Huevos de campo y leche al pie de la vaca!",
+   "¡Huevos de campo, de La Granja!",
+   "¡Huevos de campo, de La Granja!",
+   "Yo ya estuve aquí... en 1992",
+   "Este hoyo lo conozco hace 30 años",
+   "Volví, y traje la pala",
+   "Como les decía en el siglo pasado..."
+  ],
+  "orgullo": [
+   "¡La Granja: experiencia garantizada!",
+   "Alcalde de antes, de ahora y de siempre",
+   "Aquí volvemos como el boomerang",
+   "La Granja: tradición municipal",
+   "El que sabe, sabe (y vuelve)",
+   "¡La Florida: la comuna que más baila!",
+   "Vicuña Mackenna al ritmo de la cueca",
+   "Somos los Backstreet Boys municipales",
+   "Mall, metro y zapateo",
+   "¡Everybody, rock your body!"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Hoyos y obras: prensa (ver investigacion/comunas/la-granja.json y la-florida.json)",
+  "efecto": "escritorio",
+  "color": "#636e72",
+  "sub": "El alcalde que siempre vuelve: \"yo ya anulé partes en 1992\".",
+  "escena": {
+   "toldo": "#8bc34a",
+   "items": "🐔🐄🚜",
+   "cartel": "LA GRANJA (LITERAL)",
+   "gorro": "👨‍🌾"
+  },
+  "gent": "granjino",
+  "ruta": 1,
+  "alc2": {
+   "alcalde": "Alcalde Reyes Backstreet",
+   "prop": "🕺",
+   "color": "#45aaf2",
+   "escena": {
+    "toldo": "#f48fb1",
+    "items": "🌸🌻🌷",
+    "cartel": "LA FLORIDA FLORECE",
+    "gorro": "🌼"
+   },
+   "sub": "Cueca y Backstreet Boys en vivo desde Vicuña Mackenna.",
+   "efecto": "selfie",
+   "mayor": [
+    "¡Florcitas para cada bache!",
+    "¡Florcitas para cada bache!",
+    "¡Tell me whyyy... ¡y vuelta!",
+    "¡Tell me whyyy... ¡y vuelta!",
+    "Tell me whyyyy... ¡hay un hoyo aquí!",
+    "Pie de cueca antes de bachear",
+    "¡I want it that way! (el pavimento)",
+    "Cien cuecas por cien hoyos"
+   ],
+   "orgullo": [
+    "¡La Florida: la comuna que más baila!",
+    "Vicuña Mackenna al ritmo de la cueca",
+    "Somos los Backstreet Boys municipales",
+    "Mall, metro y zapateo",
+    "¡Everybody, rock your body!"
+   ],
+   "comuna": "La Florida"
+  },
+  "story": {
+   "ruta": "Las gallinas de La Granja pusieron huevos para la florería de La Florida. Llévalos de Parque Esteban Gumucio Oriente a Parque Eduardo Frei Montalva sin hacer omelette."
+  },
+  "fin": {
+   "ruta": "🛣️ ¡Etapa cumplida! 🔁🤝🕺"
+  }
+ }
+}

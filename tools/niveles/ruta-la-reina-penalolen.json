@@ -1,0 +1,99 @@
+{
+ "levels": [
+  {
+   "id": "ruta",
+   "name": "La corona va a la peña",
+   "frm": "Metro Fernando Castillo Velasco",
+   "to": "Parque Los Encinos",
+   "cargo": "especial",
+   "em": "👑",
+   "lab": "CORONA BRILLANTE",
+   "failmsg": "Se cayeron las joyas en la cueca."
+  }
+ ],
+ "cfg": {
+  "comuna": "La Reina → Peñalolén",
+  "alcalde": "Alcalde Palacios-Presidente",
+  "prop": "🎖️",
+  "lema": "¡ETAPA ENTRE COMUNAS!",
+  "mayor": [
+   "¡Que les corten la... cinta inaugural!",
+   "¡Que les corten la... cinta inaugural!",
+   "¡Se abre la sesión de la feria!",
+   "¡Se abre la sesión de la feria!",
+   "Declaro abierta la sesión de este hoyo",
+   "Lo voy a presidir personalmente",
+   "Presidente de la Amuch y de este bache",
+   "Se aprueba el bacheo por unanimidad"
+  ],
+  "orgullo": [
+   "¡La Reina: hasta el taco tiene presidente!",
+   "Aquí todo pasa por la mesa directiva",
+   "Comuna verde y con quórum",
+   "La Reina reina, el alcalde preside",
+   "Sesión levantada, vecinos",
+   "¡Peñalolén: la democracia más ajustada!",
+   "Aquí cada vecino vale oro",
+   "Del cerro a la cordillera, voto a voto",
+   "Peñalolén: comuna de recuentos",
+   "Gracias a los 123, ¡ustedes saben quiénes son!"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Hoyos y obras: prensa (ver investigacion/comunas/la-reina.json y penalolen.json)",
+  "efecto": "escritorio",
+  "color": "#9b59b6",
+  "sub": "Preside todo: abre sesión, vota y anula partes por unanimidad.",
+  "escena": {
+   "toldo": "#9b59b6",
+   "items": "👑🏰💎",
+   "cartel": "SU MAJESTAD LA REINA",
+   "gorro": "👑"
+  },
+  "gent": "reinino",
+  "ruta": 1,
+  "alc2": {
+   "alcalde": "Alcalde Concha-123",
+   "prop": "🗳️",
+   "color": "#00b894",
+   "escena": {
+    "toldo": "#8d6e63",
+    "items": "🎸🥟🪕",
+    "cartel": "PEÑA-LOLÉN FOLCLÓRICA",
+    "gorro": ""
+   },
+   "sub": "Ganó por 123 votos: recuenta tus partes hasta que den cero.",
+   "efecto": "escritorio",
+   "mayor": [
+    "¡Una peña con empanadas y guitarreo!",
+    "¡Una peña con empanadas y guitarreo!",
+    "¡Parapente desde el cerro y recuento abajo!",
+    "¡Parapente desde el cerro y recuento abajo!",
+    "Ganamos por 123 votos... déjenme contarlos de nuevo",
+    "Este hoyo se decide por un voto",
+    "¿Recuento? ¡Recuento!",
+    "Uno, dos, tres... ciento veintitrés"
+   ],
+   "orgullo": [
+    "¡Peñalolén: la democracia más ajustada!",
+    "Aquí cada vecino vale oro",
+    "Del cerro a la cordillera, voto a voto",
+    "Peñalolén: comuna de recuentos",
+    "Gracias a los 123, ¡ustedes saben quiénes son!"
+   ],
+   "comuna": "Peñalolén"
+  },
+  "story": {
+   "ruta": "Su Majestad quiere bailar en la peña de Peñalolén. Lleva la corona de Metro Fernando Castillo Velasco a Parque Los Encinos sin que se caigan las joyas."
+  },
+  "fin": {
+   "ruta": "🛣️ ¡Etapa cumplida! 🎖️🤝🗳️"
+  }
+ }
+}

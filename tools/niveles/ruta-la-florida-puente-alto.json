@@ -1,0 +1,100 @@
+{
+ "levels": [
+  {
+   "id": "ruta",
+   "name": "Flores para el puente más alto",
+   "frm": "Metro Los Quillayes",
+   "to": "Parque Nelson Ríos - Barrio Francés",
+   "cargo": "especial",
+   "em": "💐",
+   "lab": "FLORES FRESCAS",
+   "failmsg": "Llegaron puros tallos al puente."
+  }
+ ],
+ "cfg": {
+  "comuna": "La Florida → Puente Alto",
+  "alcalde": "Alcalde Reyes Backstreet",
+  "prop": "🕺",
+  "lema": "¡ETAPA ENTRE COMUNAS!",
+  "mayor": [
+   "¡Florcitas para cada bache!",
+   "¡Florcitas para cada bache!",
+   "¡Tell me whyyy... ¡y vuelta!",
+   "¡Tell me whyyy... ¡y vuelta!",
+   "Tell me whyyyy... ¡hay un hoyo aquí!",
+   "Pie de cueca antes de bachear",
+   "¡I want it that way! (el pavimento)",
+   "Cien cuecas por cien hoyos"
+  ],
+  "orgullo": [
+   "¡La Florida: la comuna que más baila!",
+   "Vicuña Mackenna al ritmo de la cueca",
+   "Somos los Backstreet Boys municipales",
+   "Mall, metro y zapateo",
+   "¡Everybody, rock your body!",
+   "¡Puente Alto: más grande que varias regiones!",
+   "La comuna más poblada y más apasionada",
+   "Plaza de Puente Alto: centro del universo",
+   "Aquí la plata no alcanza, pero el cariño sí",
+   "Puente Alto: grande en todo"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Hoyos y obras: prensa (ver investigacion/comunas/la-florida.json y puente-alto.json)",
+  "efecto": "selfie",
+  "color": "#45aaf2",
+  "sub": "Cueca y Backstreet Boys en vivo desde Vicuña Mackenna.",
+  "escena": {
+   "toldo": "#f48fb1",
+   "items": "🌸🌻🌷",
+   "cartel": "LA FLORIDA FLORECE",
+   "gorro": "🌼"
+  },
+  "gent": "floridano",
+  "ruta": 1,
+  "alc2": {
+   "alcalde": "Alcalde Toledo-Plata",
+   "prop": "💸",
+   "color": "#eb3b5a",
+   "escena": {
+    "toldo": "#eb3b5a",
+    "items": "🌉🪜🌉",
+    "cartel": "EL PUENTE MÁS ALTO",
+    "gorro": "⛑️"
+   },
+   "sub": "\"¿De dónde más saco plata?\": te descuenta el parte para ahorrar.",
+   "efecto": "escritorio",
+   "mayor": [
+    "¡Súbase al puente, se ve hasta la Luna!",
+    "¡Súbase al puente, se ve hasta la Luna!",
+    "¡Impresentable! ...esto va pa los reels",
+    "¡Una monedita para el bacheo!",
+    "¡Una monedita para el bacheo!",
+    "¿¡Y de dónde más saco plata!?",
+    "Este hoyo lo grabo para el video",
+    "Somos más que una región, ¡necesitamos más plata!",
+    "Contraloría, mire este bache"
+   ],
+   "orgullo": [
+    "¡Puente Alto: más grande que varias regiones!",
+    "La comuna más poblada y más apasionada",
+    "Plaza de Puente Alto: centro del universo",
+    "Aquí la plata no alcanza, pero el cariño sí",
+    "Puente Alto: grande en todo"
+   ],
+   "comuna": "Puente Alto"
+  },
+  "story": {
+   "ruta": "La Florida florece y Puente Alto quiere adornar su puente. Lleva el ramo de Metro Los Quillayes a Parque Nelson Ríos - Barrio Francés."
+  },
+  "fin": {
+   "ruta": "🛣️ ¡Etapa cumplida! 🕺🤝💸"
+  }
+ }
+}

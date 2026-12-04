@@ -1,0 +1,97 @@
+{
+ "levels": [
+  {
+   "id": "ruta",
+   "name": "Las letras del cerro con curita",
+   "frm": "Estadio Rafael Rivas",
+   "to": "Ilustre Municipalidad de Quilicura",
+   "cargo": "especial",
+   "em": "🔤",
+   "lab": "LETRAS COMPLETAS",
+   "failmsg": "Se perdieron letras: dice \"RENCA LA LL...\"."
+  }
+ ],
+ "cfg": {
+  "comuna": "Renca → Quilicura",
+  "alcalde": "Alcalde Castro-Cartel",
+  "prop": "🪧",
+  "lema": "¡ETAPA ENTRE COMUNAS!",
+  "mayor": [
+   "¡Vendo letras usadas del cartel del cerro!",
+   "¡Vendo letras usadas del cartel del cerro!",
+   "Le saqué tres letras a este hoyo: ahora es \"hy\"",
+   "Ese letrero estigmatiza: ¡sáquenle letras!",
+   "Renca la ll... ups",
+   "Menos letras, más pavimento"
+  ],
+  "orgullo": [
+   "¡Renca la... bueno, Renca!",
+   "El cartel del cerro quedó cortito, como el trámite",
+   "Aquí las letras se ganan",
+   "Renca: la comuna sin \"la lleva\"",
+   "¡Orgullo rencano, sin estigma!",
+   "¡Quilicura: rodeada de autopistas y de cariño!",
+   "Cada reclamo, un video viral",
+   "Aquí el Presidente ya sabe mi número",
+   "Quilicura: más TAG que hoyos",
+   "Grabando para la posteridad"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Hoyos y obras: prensa (ver investigacion/comunas/renca.json y quilicura.json)",
+  "efecto": "escritorio",
+  "color": "#34495e",
+  "sub": "Le saca letras a los carteles... y a los partes.",
+  "escena": {
+   "toldo": "#34495e",
+   "items": "⛰️🪧🔤",
+   "cartel": "RENCA LA _ _ _ _ _",
+   "gorro": ""
+  },
+  "gent": "renquino",
+  "ruta": 1,
+  "alc2": {
+   "alcalde": "Alcaldesa Bobadilla-Viral",
+   "prop": "📱",
+   "color": "#e84393",
+   "escena": {
+    "toldo": "#e84393",
+    "items": "🩹🩹🩹",
+    "cartel": "QUILI-CURITAS",
+    "gorro": "👩‍⚕️"
+   },
+   "sub": "Cada reclamo, un video viral con la autopista de fondo.",
+   "efecto": "selfie",
+   "mayor": [
+    "¡Le pongo una curita a cada hoyo!",
+    "¡Le pongo una curita a cada hoyo!",
+    "¡Foto con la autopista de fondo, a luca!",
+    "¡Foto con la autopista de fondo, a luca!",
+    "¡Señor Presidente, mire este hoyo! (lo grabé)",
+    "Esto va directo a las redes",
+    "Con la autopista de fondo queda mejor el video",
+    "¡Exijo seguridad... y un buen encuadre!"
+   ],
+   "orgullo": [
+    "¡Quilicura: rodeada de autopistas y de cariño!",
+    "Cada reclamo, un video viral",
+    "Aquí el Presidente ya sabe mi número",
+    "Quilicura: más TAG que hoyos",
+    "Grabando para la posteridad"
+   ],
+   "comuna": "Quilicura"
+  },
+  "story": {
+   "ruta": "A una letra del cerro de Renca se le saltó la pintura. Quilicura tiene curitas. Llévala de Estadio Rafael Rivas a Ilustre Municipalidad de Quilicura."
+  },
+  "fin": {
+   "ruta": "🛣️ ¡Etapa cumplida! 🪧🤝📱"
+  }
+ }
+}

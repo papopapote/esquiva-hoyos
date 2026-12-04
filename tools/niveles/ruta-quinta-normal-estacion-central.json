@@ -1,0 +1,101 @@
+{
+ "levels": [
+  {
+   "id": "ruta",
+   "name": "El dinosaurio toma el tren",
+   "frm": "Estadio Esparta",
+   "to": "Metro Universidad de Santiago",
+   "cargo": "especial",
+   "em": "🦕",
+   "lab": "HUESOS EN ORDEN",
+   "failmsg": "El dinosaurio quedó desarmado en la estación."
+  }
+ ],
+ "cfg": {
+  "comuna": "Quinta Normal → Estación Central",
+  "alcalde": "Alcaldesa Licitino",
+  "lema": "¡ETAPA ENTRE COMUNAS!",
+  "creditos": "Hoyos y obras: prensa (ver investigacion/comunas/quinta-normal.json y estacion-central.json)",
+  "mayor": [
+   "¡Circule, circule, aquí todo normal!",
+   "¡Circule, circule, aquí todo normal!",
+   "¡Pase a ver el dinosaurio... después de la licitación!",
+   "¡Pase a ver el dinosaurio... después de la licitación!",
+   "¿Ese hoyo? Tranquilo: ¡hay una licitación!",
+   "Lo arreglamos después... después de la licitación",
+   "Municipio animalista: el hoyo es hogar de un sapito",
+   "Firmé las bases, falta el oferente"
+  ],
+  "orgullo": [
+   "¡Quinta Normal: la quinta más normal del mundo!",
+   "Aquí está el parque con más museos por metro cuadrado",
+   "Radal se arregla... en la próxima licitación",
+   "Hay un dinosaurio en el Museo: lo licitamos",
+   "Línea 7 llegando... licitación mediante",
+   "¡Somos verdes, animalistas y licitadores!",
+   "¡Estación Central: el centro del centro!",
+   "Todos los buses del país llegan aquí... a saludarme",
+   "Primera peluquería canina municipal de Chile, ¡guau!",
+   "Si el tren no para aquí, no es tren",
+   "Meiggs tiene de todo, incluso un alcalde",
+   "¡Corté las cadenas y ahora corto la cinta!"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la Plaza de Armas!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "prop": "📄",
+  "efecto": "escritorio",
+  "color": "#16a085",
+  "sub": "A todo responde \"hay una licitación\". Pero los partes también se licitan.",
+  "escena": {
+   "toldo": "#16a085",
+   "items": "🦕👽🐙",
+   "cartel": "AQUÍ TODO NORMAL",
+   "gorro": ""
+  },
+  "gent": "quintanormalino",
+  "ruta": 1,
+  "alc2": {
+   "alcalde": "Alcalde Pelukín Vallejos",
+   "prop": "✂️",
+   "color": "#8e44ad",
+   "escena": {
+    "toldo": "#1e6fd9",
+    "items": "🧦📱🕶️",
+    "cartel": "TODO A LUCA",
+    "gorro": ""
+   },
+   "sub": "Corta cadenas, corrige los carteles de la tele y tiene peluquería canina.",
+   "efecto": "escritorio",
+   "mayor": [
+    "¡A luca, a luca, llévelo!",
+    "¡A luca, a luca, llévelo!",
+    "¡Ese GC no me representa en absoluto!",
+    "¡Ese cartel NO me representa en absoluto!",
+    "¡Corte de cadenas gratis!",
+    "Peluquería canina municipal: ¡pase con su quiltro!",
+    "Aquí no hay carne de perro, vecino: hay anticucho"
+   ],
+   "orgullo": [
+    "¡Estación Central: el centro del centro!",
+    "Todos los buses del país llegan aquí... a saludarme",
+    "Primera peluquería canina municipal de Chile, ¡guau!",
+    "Si el tren no para aquí, no es tren",
+    "Meiggs tiene de todo, incluso un alcalde",
+    "¡Corté las cadenas y ahora corto la cinta!"
+   ],
+   "comuna": "Estación Central"
+  },
+  "story": {
+   "ruta": "El dinosaurio de Quinta Normal quiere viajar en tren. Llévalo de Estadio Esparta a Metro Universidad de Santiago sin que se le caigan los huesos (ni lo vendan a luca)."
+  },
+  "fin": {
+   "ruta": "🛣️ ¡Etapa cumplida! 📄🤝✂️"
+  }
+ }
+}

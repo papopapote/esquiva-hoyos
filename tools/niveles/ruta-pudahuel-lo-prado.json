@@ -1,0 +1,100 @@
+{
+ "levels": [
+  {
+   "id": "ruta",
+   "name": "El pudú visita el prado",
+   "frm": "Parque Gabriela Mistral",
+   "to": "Metro San Pablo",
+   "cargo": "especial",
+   "em": "🦌",
+   "lab": "CALMA DEL PUDÚ",
+   "failmsg": "El pudú se asustó y se volvió al aeropuerto."
+  }
+ ],
+ "cfg": {
+  "comuna": "Pudahuel → Lo Prado",
+  "alcalde": "Alcalde Ítalo Audaxvo",
+  "lema": "¡ETAPA ENTRE COMUNAS!",
+  "creditos": "Hoyos y obras: prensa (ver investigacion/comunas/pudahuel.json y lo-prado.json)",
+  "mayor": [
+   "¡Adopte un pudú, es el emblema!",
+   "¡Adopte un pudú, es el emblema!",
+   "¡Pasajeros con destino al Audax, embarquen!",
+   "¡Pasajeros con destino al Audax, embarquen!",
+   "¿Ese fichaje lo pidió el técnico o los representantes?",
+   "¡Golazo de bacheo!",
+   "Con este charco, el Audax entrena natación",
+   "Formación 4-4-2: cuatro palas, cuatro escobas y dos conos"
+  ],
+  "orgullo": [
+   "¡Pudahuel: aquí aterriza todo Chile!",
+   "Tenemos aeropuerto y no lo cambiamos por nada",
+   "Audax campeón y Pudahuel sin hoyos (algún día)",
+   "Este hoyo es fuera de juego",
+   "El VAR revisó el bache: ¡es penal!",
+   "Primero la comuna, después el Audax... bueno, empate",
+   "¡Lo Prado: la comuna más perruna!",
+   "Aquí hasta el túnel es pet friendly",
+   "Un quiltro feliz es un vecino feliz",
+   "Querella para el que no recoja",
+   "Lo Prado: más guaus por metro cuadrado"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la Plaza de Armas!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "prop": "⚽",
+  "efecto": "transito",
+  "color": "#27ae60",
+  "sub": "Hincha del Audax: le cobra fuera de juego hasta a los pacos.",
+  "escena": {
+   "toldo": "#27ae60",
+   "items": "🦌🦌🌿",
+   "cartel": "PUDÚ-AHUEL",
+   "gorro": ""
+  },
+  "gent": "pudahuelino",
+  "ruta": 1,
+  "alc2": {
+   "alcalde": "Alcalde Guaudo Ríos",
+   "prop": "🐶",
+   "color": "#a0522d",
+   "escena": {
+    "toldo": "#7cb342",
+    "items": "🐄🌼🐑",
+    "cartel": "UN PRADO DE VERDAD",
+    "gorro": "👒"
+   },
+   "sub": "Defensor de los perritos: se querella contra los pacos que asusten a un quiltro.",
+   "efecto": "transito",
+   "mayor": [
+    "¡Aquí pastan las vacas, como debe ser!",
+    "¡Aquí pastan las vacas, como debe ser!",
+    "¡Baño y corte para su quiltro!",
+    "¡Baño y corte para su quiltro!",
+    "¡Me querello contra este hoyo por maltrato animal!",
+    "Ningún perrito pisa un bache en mi comuna",
+    "Guau guau, vecinos",
+    "Este bache asustó a un quiltro: ¡querella!"
+   ],
+   "orgullo": [
+    "¡Lo Prado: la comuna más perruna!",
+    "Aquí hasta el túnel es pet friendly",
+    "Un quiltro feliz es un vecino feliz",
+    "Querella para el que no recoja",
+    "Lo Prado: más guaus por metro cuadrado"
+   ],
+   "comuna": "Lo Prado"
+  },
+  "story": {
+   "ruta": "Un pudú de Pudú-ahuel quiere conocer un prado de verdad. Llévalo de Parque Gabriela Mistral a Metro San Pablo en Lo Prado."
+  },
+  "fin": {
+   "ruta": "🛣️ ¡Etapa cumplida! ⚽🤝🐶"
+  }
+ }
+}

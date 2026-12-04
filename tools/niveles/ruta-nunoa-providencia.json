@@ -1,0 +1,105 @@
+{
+ "levels": [
+  {
+   "id": "ruta",
+   "name": "El café vegano cruza la frontera",
+   "frm": "Ilustre Municipalidad de Ñuñoa",
+   "to": "Metro Los Leones",
+   "cargo": "especial",
+   "em": "☕",
+   "lab": "CAFÉ SIN DERRAMAR",
+   "failmsg": "Se derramó el café de avena en plena frontera."
+  }
+ ],
+ "cfg": {
+  "comuna": "Ñuñoa → Providencia",
+  "alcalde": "Alcalde Sichelfie",
+  "prop": "🤳",
+  "lema": "¡ETAPA ENTRE COMUNAS!",
+  "mayor": [
+   "¡Bájate del auto y súbete a la bici, vecino!",
+   "¡Bájate del auto y súbete a la bici, vecino!",
+   "¡Grabando reel: vecino, eso no se hace!",
+   "¡Ñoquis con doble Ñ, solo en Ñuñoa!",
+   "¡Ñoquis con doble Ñ, solo en Ñuñoa!",
+   "¡Café, poesía y cuidado con la reja!",
+   "¡Café, poesía y cuidado con la reja!",
+   "No saben cómo quedó la reja...",
+   "Grabando la fiscalización con mi propio celu",
+   "Este hoyo me lo autotrolleo",
+   "¡Ojo con las rejas, vecinos!"
+  ],
+  "orgullo": [
+   "¡Ñuñoa: la comuna con más selfies municipales!",
+   "Plaza Ñuñoa: aquí se graba todo",
+   "Me pegué con la reja y la reja perdió",
+   "Ñuñoa: cultura, plazas y videos verticales",
+   "Like si te gusta el bacheo",
+   "¡Providencia: la comuna mejor evaluada (por mí)!",
+   "Aquí todo pasa por el jurado",
+   "Costanera, Providencia y un buen pincho",
+   "El anticucho perfecto existe",
+   "Nota 7 al que no pise el hoyo"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Hoyos y obras: prensa (ver investigacion/comunas/nunoa.json y providencia.json)",
+  "efecto": "selfie",
+  "color": "#6d8a5a",
+  "sub": "Fiscaliza con su propio celular. Ojo con las rejas.",
+  "escena": {
+   "toldo": "#6d8a5a",
+   "items": "🚲🥑☕",
+   "cartel": "ÑUÑORK · CAFÉ VEGANO",
+   "gorro": "",
+   "ropa": "sweater",
+   "lentes": true,
+   "barba": true
+  },
+  "gent": "ñuñoíno",
+  "ruta": 1,
+  "alc2": {
+   "alcalde": "Alcalde Bellolio-Pincho",
+   "prop": "🍢",
+   "color": "#5f27cd",
+   "escena": {
+    "toldo": "#bbdefb",
+    "items": "😇☁️🌈",
+    "cartel": "DIVINA PROVIDENCIA",
+    "gorro": "😇"
+   },
+   "sub": "Jurado de la Batalla del Anticucho: evalúa pinchos y anula partes.",
+   "efecto": "escritorio",
+   "mayor": [
+    "¡Que la Providencia tape este hoyo!",
+    "¡Que la Providencia tape este hoyo!",
+    "¡Anticucho con nota 7!",
+    "¡Anticucho con nota 7!",
+    "Este anticucho tiene nota 6,5",
+    "Al hoyo le falta sal",
+    "Jurado oficial de la Batalla del Anticucho",
+    "Un pincho más y firmo el decreto"
+   ],
+   "orgullo": [
+    "¡Providencia: la comuna mejor evaluada (por mí)!",
+    "Aquí todo pasa por el jurado",
+    "Costanera, Providencia y un buen pincho",
+    "El anticucho perfecto existe",
+    "Nota 7 al que no pise el hoyo"
+   ],
+   "comuna": "Providencia"
+  },
+  "story": {
+   "ruta": "Ñuñork exporta café de avena a Providencia. Llévalo de Ilustre Municipalidad de Ñuñoa a Metro Los Leones sin derramar: es un tratado internacional."
+  },
+  "fin": {
+   "ruta": "🛣️ ¡Etapa cumplida! 🤳🤝🍢"
+  }
+ }
+}

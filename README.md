@@ -79,6 +79,14 @@ Decisión del usuario: las 34 comunas del Gran Santiago (32 de la provincia de S
 - Regenerar: `python3 -I tools/niveles/ocho_niveles.py [slug ...]` (usa `EXTRA=8 ROT=n` en `build_comuna.py`; si faltan lugares nuevos, reutiliza lugares con un par partida→meta distinto).
 - Bot: 34 comunas × 8 niveles OK (272/272).
 
+
+### 2026-12-03 (noche): Etapas ENTRE COMUNAS
+- Modo nuevo (botón "🛣️ ENTRE COMUNAS" en la portada y en la lista de comunas): 12 etapas largas (4–7 km) de una comuna a la vecina, con el alcalde de salida y el de llegada (`cfg.alc2`).
+- Se arman con `python3 -I tools/niveles/rutas.py` (une calles/lugares/investigación de las 2 comunas → `data/ruta-<a>-<b>.js` y `window.RUTAS` en `comunas.js`). Extremos: lugares de los niveles de cada comuna a ~3,6 km en línea recta, prefiriendo parques, museos, metro, estadios y munis.
+- "¡Hoyo <gentilicio>!" / "¡Evento <gentilicio>!" según la comuna ("maipucino" solo en Maipú).
+- Bot: 12/12 etapas OK.
+- Pendiente opcional: etapas desde/hacia Maipú (su mapa usa otro generador, `tools/build_data.py`).
+
 ## Controles
 - **Táctil:** el auto acelera solo. Arrastra el dedo para moverte de pista. En cada cruce aparecen ⬅ ⬆ ➡ con el nombre de la calle; si no eliges, sigue el GPS (que respeta los sentidos). Botón **FRENO** (o dos dedos).
 - **Teclado:** ← → pista · ↑ acelerar · ↓ / Espacio frenar · A / W / D girar en el cruce · P pausa · M sonido.

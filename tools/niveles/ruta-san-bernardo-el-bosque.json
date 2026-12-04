@@ -1,0 +1,99 @@
+{
+ "levels": [
+  {
+   "id": "ruta",
+   "name": "El San Bernardo busca a Caperucita",
+   "frm": "Parque Colón",
+   "to": "Parroquia del Espíritu Santo",
+   "cargo": "especial",
+   "em": "🐕",
+   "lab": "OLFATO DEL PERRO",
+   "failmsg": "El perro se distrajo con un completo."
+  }
+ ],
+ "cfg": {
+  "comuna": "San Bernardo → El Bosque",
+  "alcalde": "Alcalde White A-y-B",
+  "prop": "🅰️",
+  "lema": "¡ETAPA ENTRE COMUNAS!",
+  "mayor": [
+   "¡El perro San Bernardo rescata conductores!",
+   "¡El perro San Bernardo rescata conductores!",
+   "¡Cueca y tren, capital del folclor!",
+   "¡Cueca y tren, capital del folclor!",
+   "Esta pista es Chile A, la otra es Chile B",
+   "Divido el hoyo en dos",
+   "A la izquierda: A. A la derecha: B",
+   "Halloween municipal todo el año"
+  ],
+  "orgullo": [
+   "¡San Bernardo: capital del folclor!",
+   "Aquí hay pista A y pista B",
+   "Maestranza, folclor y pavimento",
+   "San Bernardo: grande y del sur",
+   "Elija su pista, vecino",
+   "¡El Bosque: la comuna más carnavalera!",
+   "Aquí se bachea bailando",
+   "Cotillón, disfraz y pavimento",
+   "El Bosque: fiesta todo el año",
+   "¡Serpentina para todos!"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Hoyos y obras: prensa (ver investigacion/comunas/san-bernardo.json y el-bosque.json)",
+  "efecto": "transito",
+  "color": "#4b6584",
+  "sub": "Divide la calle en Chile A y Chile B: los pacos se quedan en la B.",
+  "escena": {
+   "toldo": "#4b6584",
+   "items": "🐕🛟🍖",
+   "cartel": "RESCATE SAN BERNARDO",
+   "gorro": ""
+  },
+  "gent": "sanbernardino",
+  "ruta": 1,
+  "alc2": {
+   "alcalde": "Alcalde Zúñiga-Carnaval",
+   "prop": "🎉",
+   "color": "#ff6b81",
+   "escena": {
+    "toldo": "#2e7d32",
+    "items": "🌲🐺🧺",
+    "cartel": "CUIDADO CON EL LOBO",
+    "gorro": "🔴"
+   },
+   "sub": "Carnaval permanente: cotillón, disfraz y transmisión en vivo.",
+   "efecto": "selfie",
+   "mayor": [
+    "¡Caperucita, no te vayas por el atajo!",
+    "¡Caperucita, no te vayas por el atajo!",
+    "¡Que suene el bombo, vecinos!",
+    "¡Que suene el bombo, vecinos!",
+    "¡Traigan cotillón y tapemos este hoyo!",
+    "Disfraz obligatorio para el bacheo",
+    "Cada esquina, una comparsa",
+    "¡Que suene el bombo!"
+   ],
+   "orgullo": [
+    "¡El Bosque: la comuna más carnavalera!",
+    "Aquí se bachea bailando",
+    "Cotillón, disfraz y pavimento",
+    "El Bosque: fiesta todo el año",
+    "¡Serpentina para todos!"
+   ],
+   "comuna": "El Bosque"
+  },
+  "story": {
+   "ruta": "Caperucita se perdió en el bosque de El Bosque. El perro rescatista sale de Parque Colón y debe llegar a Parroquia del Espíritu Santo antes que el lobo."
+  },
+  "fin": {
+   "ruta": "🛣️ ¡Etapa cumplida! 🅰️🤝🎉"
+  }
+ }
+}

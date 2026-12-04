@@ -1,0 +1,100 @@
+{
+ "levels": [
+  {
+   "id": "ruta",
+   "name": "Sandías para el desfile",
+   "frm": "Parque Metropolitano de Santiago",
+   "to": "Estadio Santa Laura-Universidad SEK",
+   "cargo": "especial",
+   "em": "🍉",
+   "lab": "SANDÍA ENTERA",
+   "failmsg": "La sandía explotó en pleno desfile."
+  }
+ ],
+ "cfg": {
+  "comuna": "Recoleta → Independencia",
+  "alcalde": "Alcalde Farmacius Popular",
+  "prop": "💊",
+  "lema": "¡ETAPA ENTRE COMUNAS!",
+  "mayor": [
+   "¡Recolecto todo, hasta los hoyos!",
+   "¡Recolecto todo, hasta los hoyos!",
+   "¡Fruta popular, a precio popular!",
+   "¡Fruta popular, a precio popular!",
+   "Bacheo popular, vecinos",
+   "Este hoyo ahora es parte del proyecto",
+   "Farmacia popular, óptica popular, ¡hoyo popular!",
+   "Lo planificamos colectivamente"
+  ],
+  "orgullo": [
+   "¡Recoleta: popular hasta en el pavimento!",
+   "Si es popular, es de Recoleta",
+   "La Vega, Patronato y un alcalde popular",
+   "Aquí hasta los semáforos son populares",
+   "Próximo: bacheo popular a domicilio",
+   "¡Independencia: comuna tranquila (por ley)!",
+   "Aquí la música se escucha bajito",
+   "Multa que se rompe, multa que se repone",
+   "La Vega abre temprano, las fiestas cierran temprano",
+   "¡Independientes, pero sin ruido!"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la plaza!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "creditos": "Hoyos y obras: prensa (ver investigacion/comunas/recoleta.json y independencia.json)",
+  "efecto": "escritorio",
+  "color": "#b71540",
+  "sub": "Todo es popular: farmacia popular, óptica popular, anulación de partes popular.",
+  "escena": {
+   "toldo": "#43a047",
+   "items": "♻️🗑️📦",
+   "cartel": "RECOLETA RECOLECTA",
+   "gorro": "🧢"
+  },
+  "gent": "recoletano",
+  "ruta": 1,
+  "alc2": {
+   "alcalde": "Alcalde Iglesias-Multón",
+   "prop": "🧾",
+   "color": "#2d3436",
+   "escena": {
+    "toldo": "#d52b1e",
+    "items": "🎆🇨🇱🥁",
+    "cartel": "¡INDEPENDÍZATE!",
+    "gorro": ""
+   },
+   "sub": "Fiscalizador de fiestas: a los pacos también les cursa multa.",
+   "efecto": "transito",
+   "mayor": [
+    "¡Viva la independencia... de los hoyos!",
+    "¡Viva la independencia... de los hoyos!",
+    "¡Usted botó basura: multa en vivo!",
+    "¡Silencio, que corren los caballos!",
+    "¡Silencio, que corren los caballos!",
+    "¡Toc toc! Fiscalización de ruidos molestos",
+    "Este hoyo hace mucho ruido: ¡multa!",
+    "Rompa la multa si quiere, tengo más",
+    "Son las 3 AM, ¿sabe dónde está su parlante?"
+   ],
+   "orgullo": [
+    "¡Independencia: comuna tranquila (por ley)!",
+    "Aquí la música se escucha bajito",
+    "Multa que se rompe, multa que se repone",
+    "La Vega abre temprano, las fiestas cierran temprano",
+    "¡Independientes, pero sin ruido!"
+   ],
+   "comuna": "Independencia"
+  },
+  "story": {
+   "ruta": "Recoleta recolectó sandías y Independencia tiene desfile. Llévalas de Parque Metropolitano de Santiago a Estadio Santa Laura-Universidad SEK: ¡que lleguen enteras!"
+  },
+  "fin": {
+   "ruta": "🛣️ ¡Etapa cumplida! 💊🤝🧾"
+  }
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "levels": [
+  {
+   "id": "ruta",
+   "name": "Sopaipillas para la Batalla del Anticucho",
+   "frm": "Barrio Lastarria",
+   "to": "Parque República de Ecuador",
+   "cargo": "sopaipillas"
+  }
+ ],
+ "cfg": {
+  "comuna": "Santiago → Providencia",
+  "alcalde": "Alcalde Cuecabordes",
+  "lema": "¡ETAPA ENTRE COMUNAS!",
+  "creditos": "Hoyos y obras: prensa (ver investigacion/comunas/santiago.json y providencia.json)",
+  "mayor": [
+   "¡Sopaipillas calientitas, casera!",
+   "¡Sopaipillas calientitas, casera!",
+   "¡Esto huele mal! ¡Traigan las hidrolavadoras!",
+   "¡Un, dos, tres... y vuelta! Ensayando la cueca",
+   "Mi perro Morochito es jefe de seguridad",
+   "¡Fuera los toldos azules! ...menos el de Morochito",
+   "Pañuelo arriba, vecinos"
+  ],
+  "orgullo": [
+   "¡Santiago: la comuna más capital de Chile!",
+   "Aquí está La Moneda... y mi pie de cueca",
+   "Morochito aprobó este hoyo como patrimonio",
+   "No bailo con el Presidente: bailo con los vecinos",
+   "Plaza de Armas: punto cero del taco nacional",
+   "¡Zapateo, zapateo y tapo el hoyo!",
+   "¡Providencia: la comuna mejor evaluada (por mí)!",
+   "Aquí todo pasa por el jurado",
+   "Costanera, Providencia y un buen pincho",
+   "El anticucho perfecto existe",
+   "Nota 7 al que no pise el hoyo"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la Plaza de Armas!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "prop": "🐕",
+  "efecto": "selfie",
+  "color": "#2c3e50",
+  "sub": "Ensaya cueca en redes con Morochito, su perro jefe de Seguridad.",
+  "escena": {
+   "toldo": "#d63031",
+   "items": "🟠🟠🌶️",
+   "cartel": "SOPAIPILLAS $300",
+   "gorro": ""
+  },
+  "gent": "santiaguino",
+  "ruta": 1,
+  "alc2": {
+   "alcalde": "Alcalde Bellolio-Pincho",
+   "prop": "🍢",
+   "color": "#5f27cd",
+   "escena": {
+    "toldo": "#bbdefb",
+    "items": "😇☁️🌈",
+    "cartel": "DIVINA PROVIDENCIA",
+    "gorro": "😇"
+   },
+   "sub": "Jurado de la Batalla del Anticucho: evalúa pinchos y anula partes.",
+   "efecto": "escritorio",
+   "mayor": [
+    "¡Que la Providencia tape este hoyo!",
+    "¡Que la Providencia tape este hoyo!",
+    "¡Anticucho con nota 7!",
+    "¡Anticucho con nota 7!",
+    "Este anticucho tiene nota 6,5",
+    "Al hoyo le falta sal",
+    "Jurado oficial de la Batalla del Anticucho",
+    "Un pincho más y firmo el decreto"
+   ],
+   "orgullo": [
+    "¡Providencia: la comuna mejor evaluada (por mí)!",
+    "Aquí todo pasa por el jurado",
+    "Costanera, Providencia y un buen pincho",
+    "El anticucho perfecto existe",
+    "Nota 7 al que no pise el hoyo"
+   ],
+   "comuna": "Providencia"
+  },
+  "story": {
+   "ruta": "Alcalde Cuecabordes le manda sopaipillas a Alcalde Bellolio-Pincho para la Batalla del Anticucho. Sales del carrito en Barrio Lastarria y cruzas a Providencia hasta Parque República de Ecuador. ¡Que lleguen crocantes!"
+  },
+  "fin": {
+   "ruta": "🛣️ ¡Etapa cumplida! 🐕🤝🍢"
+  }
+ }
+}

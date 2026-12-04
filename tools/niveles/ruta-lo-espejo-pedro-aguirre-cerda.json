@@ -1,0 +1,102 @@
+{
+ "levels": [
+  {
+   "id": "ruta",
+   "name": "Espejito para el doctor",
+   "frm": "Parque Central Avenida Salvador Allende",
+   "to": "Parque Pierre Dubois",
+   "cargo": "especial",
+   "em": "🪞",
+   "lab": "ESPEJO SIN TRIZAR",
+   "failmsg": "Se trizó el espejo: 7 años de baches."
+  }
+ ],
+ "cfg": {
+  "comuna": "Lo Espejo → Pedro Aguirre Cerda",
+  "alcalde": "Alcaldesa Planillez",
+  "lema": "¡ETAPA ENTRE COMUNAS!",
+  "creditos": "Hoyos y obras: prensa (ver investigacion/comunas/lo-espejo.json y pedro-aguirre-cerda.json)",
+  "mayor": [
+   "¡Espejito, espejito: ¿quién tiene menos hoyos?",
+   "¡Espejito, espejito: ¿quién tiene menos hoyos?",
+   "¡Reineta fresquita del Terminal Pesquero!",
+   "¡Reineta fresquita del Terminal Pesquero!",
+   "Según mi planilla, este hoyo cuesta 3 lucas",
+   "Fila 14, columna B: ¡hoyo tapado!",
+   "El bache tiene retorno social positivo",
+   "Hago la compensación y vuelvo"
+  ],
+  "orgullo": [
+   "¡Lo Espejo: la comuna que se mira y se gusta!",
+   "Todo cuadra en mi Excel, hasta los hoyos",
+   "Terminal Pesquero: el pescado más fresco de Chile",
+   "Si te miras en un charco, ves Lo Espejo",
+   "Planilla al día, vecinos",
+   "Economía y bacheo: mi especialidad",
+   "¡PAC: gobernar es bachear!",
+   "Lo Valledor: la palta más barata de Chile",
+   "Aquí el alcalde te atiende y te receta",
+   "Este hoyo ya tiene hora al especialista",
+   "La Victoria: historia pura de Santiago",
+   "Receta del día: vecinos felices"
+  ],
+  "ordenes": [
+   "¡Prioridad máxima: multar palomas en la Plaza de Armas!",
+   "¡Todos a contar conos en la avenida!",
+   "Urgente: revisen si el pasto está muy verde",
+   "Vayan a medir la altura de los lomos de toro",
+   "¡Escolten mi maletín, quedó solito!",
+   "Necesito un informe sobre el color de las micros"
+  ],
+  "prop": "📊",
+  "efecto": "escritorio",
+  "color": "#2980b9",
+  "sub": "Economista: todo pasa por su planilla, hasta tus partes.",
+  "escena": {
+   "toldo": "#90caf9",
+   "items": "🪞🪞✨",
+   "cartel": "ESPEJITO, ESPEJITO",
+   "gorro": ""
+  },
+  "gent": "loespejino",
+  "ruta": 1,
+  "alc2": {
+   "alcalde": "Doctor Asturreceta",
+   "prop": "🩺",
+   "color": "#ecf0f1",
+   "escena": {
+    "toldo": "#27ae60",
+    "items": "📚✏️🍎",
+    "cartel": "GOBERNAR ES BACHEAR",
+    "gorro": "🎓"
+   },
+   "sub": "El doctor-alcalde: te receta, te da licencia y te anula el parte.",
+   "efecto": "escritorio",
+   "mayor": [
+    "¡Gobernar es educar... y bachear!",
+    "¡Gobernar es educar... y bachear!",
+    "¡Palta Hass, receta del doctor!",
+    "¡Palta Hass, receta del doctor!",
+    "Tome dos cuadrillas cada ocho horas",
+    "Diagnóstico: bache crónico. Receta: asfalto",
+    "Abra la boca y diga \"¡bacheo!\"",
+    "Licencia médica para este hoyo"
+   ],
+   "orgullo": [
+    "¡PAC: gobernar es bachear!",
+    "Lo Valledor: la palta más barata de Chile",
+    "Aquí el alcalde te atiende y te receta",
+    "Este hoyo ya tiene hora al especialista",
+    "La Victoria: historia pura de Santiago",
+    "Receta del día: vecinos felices"
+   ],
+   "comuna": "Pedro Aguirre Cerda"
+  },
+  "story": {
+   "ruta": "El Doctor de Pedro Aguirre Cerda necesita un espejo para revisar gargantas. Lleva el de Parque Central Avenida Salvador Allende hasta Parque Pierre Dubois sin trizarlo."
+  },
+  "fin": {
+   "ruta": "🛣️ ¡Etapa cumplida! 📊🤝🩺"
+  }
+ }
+}
