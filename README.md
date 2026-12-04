@@ -1,4 +1,4 @@
-# Esquiva Hoyos — Maipú
+# Esquiva Hoyos — Gran Santiago (35 comunas, multiverso de SHILE)
 
 Juego 2D de misiones por **calles reales de Maipú** (con su sentido real): rescata michis, reparte tortas, completos y sopaipillas, esquiva hoyos de verdad y arráncate de pacos que siempre hacen el ridículo.
 
@@ -93,6 +93,12 @@ Decisión del usuario: las 34 comunas del Gran Santiago (32 de la provincia de S
 - **📅 Desafío del día:** comuna + nivel elegidos con un hash de la fecha (igual para todos); enlace `?c=<comuna>&reto=AAAA-MM-DD` abre directo el nivel; guarda tu mejor tiempo del día.
 - **🏆 Ranking de comunas:** lee el contador público de GoatCounter por comuna. **Requiere activar** en GoatCounter → Settings → "Allow adding visitor counts on your website" (hoy responde 403; mientras tanto muestra "aún no tiene datos").
 - Ideas del agente en `investigacion/IDEAS-MEJORAS.md` (28 ideas + 11 problemas).
+
+
+### 2026-12-03 (noche): Mejoras tanda 1 (ideas del agente)
+- ⚙️ Opciones (portada, arriba a la izquierda): viñetas normales/cortas/apagadas (por defecto cortas si el sistema pide menos movimiento), texto grande, modo tranquilo (sin pacos, carga 40 % más resistente), cambiar de pista tocando izquierda/derecha, vibración, gráficos auto/alta/liviana (auto baja la resolución si caen los FPS).
+- Cargas especiales con personalidad según su emoji: frágil, se enfría o se impacienta (`PERFIL` en index.html). Tip de falla según la carga.
+- Etapas entre comunas: frase final de los 2 alcaldes. Moneda de estrella suena una vez. Textos repetidos corregidos (piano, empanadas de Peñalolén).
 
 ## Controles
 - **Táctil:** el auto acelera solo. Arrastra el dedo para moverte de pista. En cada cruce aparecen ⬅ ⬆ ➡ con el nombre de la calle; si no eliges, sigue el GPS (que respeta los sentidos). Botón **FRENO** (o dos dedos).

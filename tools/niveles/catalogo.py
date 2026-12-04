@@ -42,7 +42,7 @@ CAT = [
  m('sillon', 'La mudanza del sillón', 'especial', 'La tía se cambia de casa: el sillón va de {A} a {B} en el techo.', '🛋️ ¡Sillón instalado!', '🛋️', 'SILLÓN ENTERO', 'El sillón perdió un brazo.'),
  m('plantas', 'Las plantas de la vecina', 'especial', 'La vecina se cambió a {B} y sus plantas siguen en {A}. Que no se caiga la tierra.', '🪴 ¡Plantas felices!', '🪴', 'TIERRA EN LA MACETA', 'Llegaron puros palitos.'),
  m('trofeo', 'El trofeo del campeonato', 'especial', 'El equipo del barrio salió campeón. Lleva la copa de {A} a {B} para la celebración.', '🏆 ¡Campeones!', '🏆', 'TROFEO BRILLANTE', 'La copa quedó abollada.', tk=['estadio', 'parque', 'muni']),
- m('piano', 'El piano del colegio', 'especial', 'El acto del colegio es en {B} y el piano viene desde {A}. Cada hoyo lo desafina.', '🎹 ¡Concierto afinado!', '🎹', 'PIANO AFINADO', 'El piano sonó como bocina de micro.'),
+ m('piano', 'El piano del colegio', 'especial', 'El acto del colegio es en {B} y el piano viene desde {A}. Cada hoyo lo desafina.', '🎹 ¡Concierto afinado!', '🎹', 'PIANO AFINADO', 'El piano sonó como gato con hipo.'),
  m('maqueta', 'La maqueta del colegio', 'especial', 'La maqueta del sistema solar se entrega hoy en {B}. Está en {A}: ¡que no se caiga Saturno!', '🪐 ¡Nota 7!', '🪐', 'MAQUETA ENTERA', 'Se cayeron los planetas.'),
  m('remedios', 'Los remedios del tata', 'especial', 'El tata necesita sus remedios en {B} a la hora. Están en {A}.', '💊 ¡A tiempo, tata!', '💊', 'A LA HORA', 'Llegaste tarde y el tata te retó.', rush=True),
  m('lentes', 'Los lentes del tata', 'especial', 'El tata dejó los lentes en {A} y no puede leer el diario en {B}.', '👓 ¡El tata ya puede leer!', '👓', 'LENTES SIN RAYAR', 'Los lentes quedaron rayados.'),

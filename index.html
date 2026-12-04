@@ -55,11 +55,14 @@ function mulberry(a){ return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Mat
 
 // ---------- Pantalla (se adapta al alto del teléfono) ----------
 let W = 480, H = 800, KPX = 1, SAFE_T = 0, SAFE_B = 0;
+const OPT = Object.assign({ vin:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'corta' : 'normal', grande:false, tranquilo:false, toques:false, vibra:true, calidad:'auto' }, store.get('opt', {}));
+const optSet = (k, v) => { OPT[k] = v; store.set('opt', OPT); if (k === 'calidad') resize(); };
+let LIVIANO = OPT.calidad === 'liviana';   // en 'auto' se activa solo si bajan los FPS
 function resize(){
   const vw = innerWidth, vh = innerHeight;
   H = Math.round(clamp(480 * vh / vw, 640, 1040));
   const cssW = Math.min(vw, vh * W / H), cssH = cssW * H / W;
-  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  const dpr = LIVIANO || OPT.calidad === 'liviana' ? 1 : Math.min(2, window.devicePixelRatio || 1);
   cv.style.width = cssW + 'px'; cv.style.height = cssH + 'px'; cv.style.marginTop = Math.max(0, (vh - cssH) / 2) + 'px';
   cv.width = Math.round(cssW * dpr); cv.height = Math.round(cssH * dpr); KPX = cv.width / W;
   const s = getComputedStyle(document.getElementById('safe'));
@@ -174,7 +177,16 @@ const CARGO = {
   especial:  { ico:'🎁', lab:'ENCARGO',           hoyo:6,  choque:9,  curva:4, agua:3, paco:7,  decay:0.15, churu:2, fail:'¡El encargo llegó hecho pebre!' },
   sopaipillas:{ ico:'🟠', lab:'CROCANCIA',        hoyo:3,  choque:5,  curva:2, agua:4, paco:5,  decay:0.18, churu:1, fail:'Sopaipillas aguachentas. Fome.' },
 };
-const cargoDe = L => L.cargo === 'especial' ? Object.assign({}, CARGO.especial, L.em && { ico:L.em }, L.lab && { lab:L.lab }, L.failmsg && { fail:L.failmsg }) : CARGO[L.cargo];
+const PERFIL = {   // personalidad de las cargas especiales, según su emoji
+  frio:{ em:'🍦🍕🥖🥟🥪🍔🌽🍩🍫🍢🫖☕🍲🥧', d:{ hoyo:4, choque:7, curva:3, agua:10, decay:0.5 }, tip:'Se enfría o se derrite: ve directo y evita los charcos.' },
+  fragil:{ em:'🎹📺🪞🍰🎈🪐🛋️👓🍞🎄🏆🐠🥚🍉🦕✈️👑🔤💐🍓🍑🥤💧🎨🎸🛹🪴🎿🚀🧺🐷🍾', d:{ hoyo:11, choque:15, curva:7, agua:3, decay:0.05 }, tip:'Es frágil: frena antes de los hoyos y no choques.' },
+  impaciente:{ em:'👵👶🎺💊📱🧻🐢📄🦜🐹🐣🐶🐑🦌🐔🦇🐉🐇🐕🎭🩹🇨🇱🔥📦🚲🎁⚽🥑', d:{ hoyo:3, choque:6, curva:3, agua:3, decay:0.42 }, tip:'Se impacienta: el tiempo corre, toma el camino más corto.' } };
+const perfilDe = em => { for (const k in PERFIL) if (em && Array.from(PERFIL[k].em).includes(em)) return k; return null; };
+const cargoDe = L => { if (L.cargo !== 'especial') return CARGO[L.cargo]; const pf = perfilDe(L.em);
+  return Object.assign({}, CARGO.especial, pf && PERFIL[pf].d, pf && { perfil:pf }, L.em && { ico:L.em }, L.lab && { lab:L.lab }, L.failmsg && { fail:L.failmsg }); };
+const TIP_CARGA = { gato:'El michi se asusta con frenazos y curvas: maneja suave.', torta:'La torta sufre con cada hoyo y choque: frena antes.', completos:'Los completos se enfrían: no te demores y evita los charcos.',
+  novia:'La novia se impacienta: toma el camino más corto (o el metro).', huevos:'Los huevos se quiebran: esquiva hoyos y puestos de feria.', sopaipillas:'Con lluvia se ponen aguachentas: evita los charcos.', procer:'El prócer se cansa: no te demores.' };
+const tipFalla = () => (G.C && G.C.perfil ? PERFIL[G.C.perfil].tip : TIP_CARGA[G.L.cargo]) || 'Frena antes de las curvas y esquiva los hoyos.';
 const STORY = {
   michi: 'Un michi de la Plaza Bueras lleva 3 días sin churu y ya está maullando ópera. Llévalo al Mercado de Maipú. Cada hoyo lo asusta: si se asusta mucho, ¡salta del auto y hay que pillarlo!',
   torta: 'La tía cumple 80 en Boulevard Terrazas y tú llevas la torta de 3 pisos en el techo. Cada hoyo y cada choque la desarman.',
@@ -318,6 +330,7 @@ const SFX = (() => {
 function rr(x, y, w, h, r){ r = Math.min(r, Math.abs(w) / 2, Math.abs(h) / 2); ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
 function font(size, w = 900){ ctx.font = `${w} ${size}px "Arial Black", "Arial Rounded MT Bold", Impact, sans-serif`; }
 function txt(s, x, y, size, fill = '#ffe14d', align = 'center', stroke = true, maxW){
+  if (OPT.grande && scene === 'play') size = Math.round(size * 1.18);
   font(size); if (maxW) while (size > 8 && ctx.measureText(s).width > maxW) font(--size);
   ctx.textAlign = align; ctx.textBaseline = 'middle';
   if (stroke){ ctx.lineWidth = Math.max(3, size / 5); ctx.strokeStyle = '#1a1a1a'; ctx.lineJoin = 'round'; ctx.strokeText(s, x, y); }
@@ -460,6 +473,7 @@ cv.addEventListener('pointerdown', e => {
   const p = tp(e), b = hitBtn(p);
   if (scene === 'play' && G.comic && !G.paused && !(b && b.id === 'pause')){ skipComic(); ptrs.set(e.pointerId, { kind:'btn' }); return; }
   if (b){ if (b.hold) ptrs.set(e.pointerId, { kind:'hold', id:b.id }); else { ptrs.set(e.pointerId, { kind:'btn' }); SFX.click(); b.fn(); } }
+  else if (OPT.toques && scene === 'play' && G.P && G.state === 'run' && !G.comic){ G.P.tgtLat += (p.x < W / 2 ? -1 : 1) * LW; ptrs.set(e.pointerId, { kind:'btn' }); }
   else ptrs.set(e.pointerId, { kind:'steer', lastX:p.x });
 });
 cv.addEventListener('pointermove', e => {
@@ -709,7 +723,8 @@ function msg(s, life = 1.6, size = 26, col = '#ffe14d', dy = 0, sub){
 }
 function pop(s, x, y, col = '#fff', size = 18){ G.fx.push({ k:'txt', s, x, y, t:0, life:1.8, col, size }); }
 function damage(kind, mult = 1){
-  const v = G.C[kind] * mult * VEH[VSEL].cargo; if (!v) return;
+  const v = G.C[kind] * mult * VEH[VSEL].cargo * (OPT.tranquilo ? 0.6 : 1); if (!v) return;
+  if (kind === 'hoyo' && OPT.vibra && navigator.vibrate) try { navigator.vibrate(35); } catch(e){}
   G.dlog = G.dlog || {}; G.dlog[kind] = (G.dlog[kind] || 0) + v;
   G.meter = Math.max(0, G.meter - v);
 }
@@ -720,6 +735,7 @@ const COMIC_FIG = {        // alto y pie de cada figura (en px a escala 1) para 
   alcalde:{ h:80, foot:32, sc:4.4 }, paco:{ h:52, foot:20, sc:5.6 }, general:{ h:52, foot:18, sc:6 },
   ministro:{ h:54, foot:15, sc:5.6 }, perro:{ h:26, foot:9, sc:9 }, pika:{ h:52, foot:18, sc:5.6 } };
 function comic(o){
+  if (OPT.vin === 'no'){ msg(o.title || o.name, 1.8, 20, o.col || '#ffe14d', 0, o.line || o.sub); return; }
   // o = { who, name, line, title, sub, col, tool, minor, snd }
   if (o.minor && (G.comic || G.time - (G.comicEnd || -99) < 6)){ msg(o.title || o.name, 1.6, 20, o.col || '#ffe14d', 0, o.sub || o.line); return; }
   if (G.comic){ G.comicQ = G.comicQ || []; if (G.comicQ.length < 3) G.comicQ.push(o); return; }
@@ -728,6 +744,7 @@ function comic(o){
 function startComic(o, quick){
   const n = (o.line || '').length + (o.sub || '').length + (o.title || '').length;
   G.comic = Object.assign({ t:quick ? COMIC_SLOW : 0, dur:clamp(2.8 + n / 16, 3.4, 7), col:'#ffd23f', orb:(Math.random() < 0.5 ? -1 : 1) * 0.55 }, o);
+  if (OPT.vin === 'corta') G.comic.dur = Math.max(2, G.comic.dur * 0.55);
   G.comic.end = COMIC_SLOW + G.comic.dur;
   SFX.whistle(); if (o.snd && SFX[o.snd]) SFX[o.snd]();
 }
@@ -1072,6 +1089,7 @@ function spawnBoss(){
   G.msgs = []; comic({ who:'general', name:'GRAL. BIGOTÓN', title:'⚠️ JEFE FINAL', col:'#e8414c', line:'¡ALTO! ¡Soy el General Bigotón y esto va a mis memorias!', sub:'Quítale sus 3 medallas: hazlo caer en hoyos, charcos y trampas de tus aliados' });
 }
 function spawnCop(x, y, text){
+  if (OPT.tranquilo) return;   // modo tranquilo: sin persecuciones
   if (G.cops.filter(c => !c.boss).length >= 3) return;
   const d = Math.max(0, G.trailD - (x === null ? 70 : 32)), p = trailAt(d);
   const names = G.L.id === 'abrazo' ? ['REALISTA 1', 'CABO OSORIO', 'TAMBOR MAYOR', 'GRANADERO PERDIDO', 'SGTO. MAPA AL REVÉS'] : COPNAMES;
@@ -1743,7 +1761,7 @@ const DROPS = Array.from({ length:110 }, () => ({ x:Math.random(), y:Math.random
 function drawRain(){
   ctx.fillStyle = 'rgba(40,60,90,.18)'; ctx.fillRect(0, 0, W, H);
   ctx.strokeStyle = 'rgba(200,225,255,.55)'; ctx.lineWidth = 1.3; ctx.beginPath();
-  for (const d of DROPS){ const y = ((d.y + G.time * d.s * 1.3) % 1) * H, x = ((d.x + G.time * 0.08) % 1) * W; ctx.moveTo(x, y); ctx.lineTo(x - 4, y + 16); }
+  for (const d of (LIVIANO ? DROPS.slice(0, DROPS.length / 3 | 0) : DROPS)){ const y = ((d.y + G.time * d.s * 1.3) % 1) * H, x = ((d.x + G.time * 0.08) % 1) * W; ctx.moveTo(x, y); ctx.lineTo(x - 4, y + 16); }
   ctx.stroke();
 }
 function fmtT(t){ const m = Math.floor(t / 60), s = t - m * 60; return `${m}:${s < 10 ? '0' : ''}${s.toFixed(1)}`; }
@@ -1890,6 +1908,26 @@ function drawRanking(){
       txt(`${i + 1}. ${r.n}`, 26, y + bh / 2 + 5, Math.min(15, bh * 0.45), '#fff', 'left', true, W - 120); txt(r.v.toLocaleString('es-CL'), W - 26, y + bh / 2 + 5, Math.min(15, bh * 0.45), '#fff', 'right', true); }); }
   button('VOLVER', W / 2, H - SAFE_B - 44, 180, 44, '#9fd8ff', () => { scene = 'title'; menuT = 0; });
 }
+function drawOpciones(){
+  UI = []; menuBg();
+  txt('⚙️ OPCIONES', W / 2, SAFE_T + 40, 28, '#ffd23f');
+  const F = [['vin', 'Viñetas de personajes', [['normal', 'Normales'], ['corta', 'Cortas'], ['no', 'Apagadas']]],
+    ['grande', 'Texto grande al jugar', [[false, 'No'], [true, 'Sí']]],
+    ['tranquilo', 'Modo tranquilo (sin pacos, carga resistente)', [[false, 'No'], [true, 'Sí']]],
+    ['toques', 'Cambiar de pista', [[false, 'Arrastrar'], [true, 'Tocar izq./der.']]],
+    ['vibra', 'Vibrar al caer en un hoyo (Android)', [[true, 'Sí'], [false, 'No']]],
+    ['calidad', 'Gráficos', [['auto', 'Auto'], ['alta', 'Alta'], ['liviana', 'Liviana']]]];
+  let y = SAFE_T + 80; const gap = Math.min(92, (H - y - SAFE_B - 100) / F.length);
+  for (const [k, lab, ops] of F){
+    ctx.font = '800 14px Arial'; ctx.fillStyle = '#fff'; ctx.textAlign = 'left'; ctx.fillText(lab, 22, y + 14, W - 44);
+    const bw = (W - 44 - (ops.length - 1) * 8) / ops.length;
+    ops.forEach(([v, t], i) => { const x = 22 + i * (bw + 8), on = OPT[k] === v;
+      ctx.fillStyle = on ? '#2f5d3a' : 'rgba(30,36,46,.92)'; ctx.strokeStyle = on ? '#7dff8a' : '#556'; ctx.lineWidth = 2; rr(x, y + 24, bw, 38, 9); ctx.fill(); ctx.stroke();
+      ctx.font = '800 13px Arial'; ctx.fillStyle = on ? '#fff' : '#bcd'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(t, x + bw / 2, y + 43, bw - 8); ctx.textBaseline = 'alphabetic';
+      UI.push({ x, y:y + 24, w:bw, h:38, fn:() => optSet(k, v) }); });
+    y += gap; }
+  button('VOLVER', W / 2, H - SAFE_B - 44, 180, 44, '#9fd8ff', () => { scene = 'title'; menuT = 0; });
+}
 function drawTitle(){
   UI = []; menuBg(); if (!menuMusic){ menuMusic = true; SFX.music(6); }
   const t = menuT, y0 = SAFE_T + H * 0.13;
@@ -1918,6 +1956,7 @@ function drawTitle(){
   ctx.fillText('Caricaturas del multiverso de SHILE: personajes y nombres ficticios.', W / 2, H - SAFE_B - 40, W - 16);
   ctx.fillText('Cualquier similitud con personas reales (o con Chile) es pura coincidencia.', W / 2, H - SAFE_B - 26, W - 16);
   UI.push({ x:W - 56, y:SAFE_T + 8, w:48, h:44, fn:() => SFX.toggle() }); emoji(SFX.on ? '🔊' : '🔇', W - 32, SAFE_T + 30, 22);
+  UI.push({ x:8, y:SAFE_T + 8, w:48, h:44, fn:() => { scene = 'opciones'; menuT = 0; } }); emoji('⚙️', 32, SAFE_T + 30, 22);
 }
 let verRutas = /^ruta-/.test(window.COMUNA);   // pantalla de etapas entre comunas
 function drawComunas(){
@@ -1986,7 +2025,7 @@ function drawEnd(){
   txt(ok ? '¡ENTREGADO!' : '¡FALLASTE!', W / 2, y0 + 50, 40, ok ? '#7dff8a' : '#ff6b6b');
   let y = y0 + 100;
   if (ok){
-    for (let k = 0; k < 3; k++){ const sh = menuT > 0.3 + k * 0.3; txt('★', W / 2 - 70 + k * 70, y + 10, sh ? 58 : 40, k < G.stars && sh ? '#ffd23f' : '#444'); if (sh && k < G.stars && menuT < 0.4 + k * 0.3) SFX.coin(); }
+    for (let k = 0; k < 3; k++){ const sh = menuT > 0.3 + k * 0.3; txt('★', W / 2 - 70 + k * 70, y + 10, sh ? 58 : 40, k < G.stars && sh ? '#ffd23f' : '#444'); if (sh && k < G.stars && (G.starSnd || 0) <= k){ G.starSnd = k + 1; SFX.coin(); } }
     y += 70;
     const lines = [`Tiempo: ${fmtT(G.t)}${G.pen ? `  + partes ${G.pen} s = ${fmtT(G.total)}` : ''}`, `Meta ★: ${fmtT(G.par)}`, `${G.C.lab}: ${Math.round(G.meter)} %`, `Churus: ${G.churus}   ·   Hoyos: ${G.hits}   ·   Partes: ${G.caught}`];
     if (G.bossDown) lines.push('🎖️ ¡Derrotaste al General Bigotón!'); else if (G.bossOn) lines.push('El General Bigotón conservó alguna medalla');
@@ -1995,10 +2034,13 @@ function drawEnd(){
     if (!G.orgullo) G.orgullo = pick(ORGULLO);
     const fin = Object.assign({ feria:'🥚 ¡Huevos sanos para la abuela!', abrazo:'🤝 ¡Abrazo de Maipú! «¡Gloria al salvador de Chile!»', michi:'😻 ¡El michi tiene su churu!', torta:'🎂 ¡Feliz cumpleaños, tía!', compl:'🌭 ¡La galería feliz!', novia:'💒 ¡Sí, acepto!', sopa:'🟠 ¡Sopaipillas crocantes!', noche:'😼 Michi rescatado y pacos perdidos' }, CFG.fin || {})[G.L.id];
     y += 8; txt(fin, W / 2, y, 18, '#ffd23f', 'center', true, W - 60);
+    if (CFG.alc2 && !G.orgullo2){ G.orgullo = pick(CFG.orgullo.slice(0, CFG.orgullo.length - (CFG.alc2.orgullo || []).length)) || G.orgullo; G.orgullo2 = pick(CFG.alc2.orgullo || ['¡En mi comuna los hoyos son más bonitos!']); }
     y += 34; ctx.font = '800 13px Arial'; ctx.fillStyle = '#ffb347'; ctx.textAlign = 'center'; ctx.fillText(ALC + ': "' + G.orgullo + '"', W / 2, y, W - 60);
+    if (G.orgullo2){ y += 20; ctx.fillStyle = CFG.alc2.color && txtOn(CFG.alc2.color) === '#1a1a1a' ? CFG.alc2.color : '#9fd8ff'; ctx.fillText(CFG.alc2.alcalde + ': "' + G.orgullo2 + '"', W / 2, y, W - 60); }
+    if (OPT.tranquilo){ y += 22; ctx.fillStyle = '#9fd8ff'; ctx.fillText('😌 Modo tranquilo', W / 2, y, W - 60); }
   } else {
     for (const l of wrap(G.why || '', W - 80, 18, 800)){ txt(l, W / 2, y, 18, '#fff', 'center', true); y += 28; }
-    ctx.font = '700 13px Arial'; ctx.fillStyle = '#cde'; ctx.textAlign = 'center'; ctx.fillText('Tip: frena antes de las curvas y esquiva los hoyos (los pacos no).', W / 2, y + 16, W - 60);
+    ctx.font = '700 13px Arial'; ctx.fillStyle = '#cde'; ctx.textAlign = 'center'; ctx.fillText('Tip: ' + tipFalla(), W / 2, y + 16, W - 60);
   }
   const by = H - SAFE_B - 170;
   if (ok && G.i + 1 < LV.length) button('SIGUIENTE NIVEL', W / 2, by, 260, 56, '#7dff8a', () => { G = { i:G.i + 1, time:0 }; scene = 'intro'; menuT = 0; }, true);
@@ -2011,7 +2053,7 @@ function drawEnd(){
 }
 
 // ---------- Bucle ----------
-let lastT = performance.now(), lastErr = null;
+let lastT = performance.now(), lastErr = null, fpsT = 0, fpsN = 0;
 function frame(dt){
   update(dt);
   if (scene === 'play' && !G.paused && G.state !== 'done') SFX.musicTick(G.cops && G.cops.length > 0); else SFX.musicTick(false);
@@ -2020,12 +2062,14 @@ function frame(dt){
   else if (scene === 'levels') drawLevels();
   else if (scene === 'comunas') drawComunas();
   else if (scene === 'ranking') drawRanking();
+  else if (scene === 'opciones') drawOpciones();
   else if (scene === 'intro') drawIntro();
   else if (scene === 'play') drawPlay();
   else if (scene === 'end') drawEnd();
 }
 function loop(now){
   const dt = window.__freeze ? 0 : Math.min(0.05, (now - lastT) / 1000); lastT = now;
+  if (OPT.calidad === 'auto' && !LIVIANO && scene === 'play' && !document.hidden){ fpsT += dt; fpsN++; if (fpsT > 3){ if (fpsN / fpsT < 38){ LIVIANO = true; resize(); } fpsT = 0; fpsN = 0; } }
   try { frame(dt); }
   catch (e){
     if (!lastErr) console.error(e);
