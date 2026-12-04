@@ -134,6 +134,7 @@
    "fail": "Se derramó la pintura: la calle quedó arcoíris.",
    "story": "La Pintana pinta hasta los hoyos. Lleva los tarros de {A} a {B}.",
    "fin": "🎨 ¡Hoyos de colores!"
-  }
+  },
+  "gent": "pintanino"
  }
 }

@@ -137,6 +137,7 @@
    "fail": "Se desarmaron las cajas: todo a luca... en el suelo.",
    "story": "El toldo azul de {ALC} se quedó sin calcetines ni cargadores. Lleva las cajas de {A} a {B} antes de que cierre el comercio.",
    "fin": "📦 ¡Todo a luca otra vez!"
-  }
+  },
+  "gent": "estacioncentralino"
  }
 }

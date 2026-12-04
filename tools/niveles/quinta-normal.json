@@ -143,6 +143,7 @@
    "fail": "El dinosaurio quedó armado al revés: ahora es \"normal\".",
    "story": "Un hueso de dinosaurio se fue a la licitación por error. Llévalo de {A} a {B} antes de que lo liciten de nuevo.",
    "fin": "🦕 ¡Dinosaurio completo y licitado!"
-  }
+  },
+  "gent": "quintanormalino"
  }
 }

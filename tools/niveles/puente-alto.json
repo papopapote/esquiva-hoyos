@@ -148,6 +148,7 @@
    "fail": "Se cayeron las monedas: adiós bacheo.",
    "story": "La alcancía para tapar hoyos está llena. Llévala de {A} a {B} sin perder monedas en los baches.",
    "fin": "🐷 ¡Ahorro para el bacheo!"
-  }
+  },
+  "gent": "puentealtino"
  }
 }

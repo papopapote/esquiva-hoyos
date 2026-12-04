@@ -141,6 +141,7 @@
    "fail": "Morochito se aburrió y se fue a bailar cueca solo.",
    "story": "Morochito, el perro jefe de seguridad, tiene hora de peluquería en {B}. Lo recoges en {A}. Si lo zarandeas, se baja a perseguir palomas.",
    "fin": "🐕 ¡Morochito regio y peinado!"
-  }
+  },
+  "gent": "santiaguino"
  }
 }

@@ -145,6 +145,7 @@
    "fail": "La pelota se desinfló. Jugaron con una naranja.",
    "story": "La escuela de fútbol juega la final en {B} y la única pelota está en {A}. ¡Táctica, táctica!",
    "fin": "⚽ ¡Golazo del Profe!"
-  }
+  },
+  "gent": "maculino"
  }
 }

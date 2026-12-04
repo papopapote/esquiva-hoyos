@@ -148,6 +148,7 @@
    "fail": "El skate quedó rayado. El alcalde se cayó igual.",
    "story": "{ALC} quiere hacer un truco en {B} y olvidó el skate en {A}. Llévalo... y que no se caiga de nuevo.",
    "fin": "🛹 ¡Kickflip... y porrazo!"
-  }
+  },
+  "gent": "huechurabino"
  }
 }

@@ -147,6 +147,7 @@
    "fail": "Las gallinas se escaparon a cruzar la calle.",
    "story": "El campesino de La Granja vende gallinas en {B}. Llévalas de {A} sin que se asusten (ni pongan huevos en el auto).",
    "fin": "🐔 ¡Cocorocó!"
-  }
+  },
+  "gent": "granjino"
  }
 }

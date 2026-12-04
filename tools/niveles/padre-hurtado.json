@@ -143,6 +143,7 @@
    "fail": "¡¡¡Se derramó toda la leche!!!",
    "story": "¡¡¡La lechería necesita llevar los tarros de {A} a {B}!!! ¡¡¡Cada hoyo bota un poco!!!",
    "fin": "🥛 ¡¡¡Leche fresquita!!!"
-  }
+  },
+  "gent": "padrehurtadino"
  }
 }

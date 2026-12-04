@@ -153,6 +153,7 @@
    "fail": "Se derramó el café de avena. Drama en Ñuñork.",
    "story": "La reunión de la asamblea en {B} no parte sin café de avena. Llévalo de {A} sin derramar: ¡bájate del auto... no, todavía no!",
    "fin": "☕ ¡Café vegano y asamblea feliz!"
-  }
+  },
+  "gent": "ñuñoíno"
  }
 }

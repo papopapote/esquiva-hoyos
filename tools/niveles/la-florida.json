@@ -139,6 +139,7 @@
    "fail": "Llegaron puros tallos.",
    "story": "Lleva el ramo de {A} a {B}: La Florida florece... si no lo machucas.",
    "fin": "💐 ¡La Florida florece!"
-  }
+  },
+  "gent": "floridano"
  }
 }

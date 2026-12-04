@@ -147,6 +147,7 @@
    "fail": "Llegaron frías. La peña se fue a otra peña.",
    "story": "Hay peña folclórica en {B} y las empanadas salen de {A}. Llévalas calientitas.",
    "fin": "🥟 ¡Empanadas y guitarreo!"
-  }
+  },
+  "gent": "peñalolino"
  }
 }

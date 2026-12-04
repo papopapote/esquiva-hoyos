@@ -139,6 +139,7 @@
    "fail": "Se acabaron las curitas: los hoyos siguen heridos.",
    "story": "{ALC} quiere ponerle una curita a cada hoyo. Lleva la caja gigante de {A} a {B}.",
    "fin": "🩹 ¡Hoyos curados!"
-  }
+  },
+  "gent": "quilicurano"
  }
 }

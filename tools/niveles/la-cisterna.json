@@ -147,6 +147,7 @@
    "fail": "Se derramó el bidón. Solo llegó la humedad.",
    "story": "Se cortó el agua en {B}. Lleva el bidón gigante desde {A} sin botar una gota.",
    "fin": "💧 ¡Agua para todos!"
-  }
+  },
+  "gent": "cisternino"
  }
 }

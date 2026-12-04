@@ -147,6 +147,7 @@
    "fail": "Se rompieron las máscaras. Nadie sabe quién es quién.",
    "story": "¿Cuál es el alcalde verdadero? Lleva las máscaras de {A} a {B} para resolver el misterio.",
    "fin": "🎭 ¡Misterio resuelto... o no!"
-  }
+  },
+  "gent": "sanramonino"
  }
 }

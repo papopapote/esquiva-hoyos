@@ -147,6 +147,7 @@
    "fail": "El perro se tomó el barrilito y se durmió.",
    "story": "El perro rescatista necesita su barrilito en {B}. Está en {A}, recién llenado.",
    "fin": "🐕 ¡Rescate perfecto!"
-  }
+  },
+  "gent": "sanbernardino"
  }
 }

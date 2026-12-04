@@ -142,6 +142,7 @@
    "fail": "El pudú se asustó y se fue al aeropuerto a tomar un vuelo.",
    "story": "Un pudú apareció en {A} y quiere volver a su refugio en {B}. Es chiquitito y se asusta con cada bache.",
    "fin": "🦌 ¡Pudú a salvo en Pudú-ahuel!"
-  }
+  },
+  "gent": "pudahuelino"
  }
 }

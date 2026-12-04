@@ -135,6 +135,7 @@
    "fail": "La maqueta perdió las alas. Ahora es un submarino.",
    "story": "El museo de aviación necesita la maqueta para la expo. Llévala de {A} a {B}: los hoyos le arrancan las alas.",
    "fin": "✈️ ¡Aterrizaje perfecto!"
-  }
+  },
+  "gent": "cerrillano"
  }
 }

@@ -149,6 +149,7 @@
    "fail": "La oveja se fue a pastar a otra comuna.",
    "story": "Una oveja del prado se arrancó a {A}. Devuélvela a {B} antes de que se coma las plazas.",
    "fin": "🐑 ¡Beee-nvenida a casa!"
-  }
+  },
+  "gent": "lopradino"
  }
 }

@@ -149,6 +149,7 @@
    "fail": "El lobo se comió la canasta.",
    "story": "Caperucita te encargó la canasta para la abuelita: sale de {A} y la abuela espera en {B}. No tomes atajos: el lobo maneja un colectivo.",
    "fin": "🧺 ¡La abuelita feliz y el lobo a dieta!"
-  }
+  },
+  "gent": "bosquino"
  }
 }

@@ -148,6 +148,7 @@
    "fail": "La bandera quedó arrugada. ¡Independízate de la plancha!",
    "story": "Para el desfile se necesita la bandera gigante. Llévala planchadita de {A} a {B}.",
    "fin": "🇨🇱 ¡Viva la independencia (de los hoyos)!"
-  }
+  },
+  "gent": "independino"
  }
 }

@@ -132,6 +132,7 @@
    "fail": "Se perdieron letras: ahora dice \"RENCA LA LL...\".",
    "story": "Las letras del cerro fueron a pintura. Llévalas de {A} a {B} sin perder ninguna: ¡Renca la lleva!",
    "fin": "🔤 ¡RENCA LA LLEVA, completito!"
-  }
+  },
+  "gent": "renquino"
  }
 }

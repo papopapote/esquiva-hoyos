@@ -139,6 +139,7 @@
    "fail": "Se cayeron las joyas. ¡Que les corten la cinta!",
    "story": "Su Majestad necesita su corona en {B} para inaugurar algo. Está en {A}, recién pulida.",
    "fin": "👑 ¡Larga vida a la Reina!"
-  }
+  },
+  "gent": "reinino"
  }
 }

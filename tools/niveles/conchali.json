@@ -148,6 +148,7 @@
    "fail": "La guitarra se desafinó: ahora suena a bocina.",
    "story": "{ALC} tiene show en {B} y dejó su guitarra en {A}. Cada hoyo la desafina.",
    "fin": "🎸 ¡Chica ricaaa... digo, show perfecto!"
-  }
+  },
+  "gent": "conchalino"
  }
 }

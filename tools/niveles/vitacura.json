@@ -147,6 +147,7 @@
    "fail": "Se derramó el batido: la calle quedó con vitamina C.",
    "story": "Vita-Cura necesita su batido de vitaminas en {B}. Llévalo de {A} sin derramar.",
    "fin": "🥤 ¡Vitamina C para todos!"
-  }
+  },
+  "gent": "vitacurano"
  }
 }

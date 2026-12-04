@@ -149,6 +149,7 @@
    "fail": "El murciélago se escapó al Costanera Center.",
    "story": "El Conde perdió a su mascota en {A}. Llévala al castillo en {B} antes de que salga el sol.",
    "fin": "🦇 ¡Bienvenido al castillo... ahora sálgase!"
-  }
+  },
+  "gent": "condino"
  }
 }

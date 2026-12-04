@@ -149,6 +149,7 @@
    "fail": "El cohete despegó solo. Lo buscan en Marte.",
    "story": "El colegio armó un cohete para la feria científica. Llévalo de {A} a {B} sin que se le caigan las aletas.",
    "fin": "🚀 ¡Despegue desde Cerro Nave-ia!"
-  }
+  },
+  "gent": "cerronavino"
  }
 }

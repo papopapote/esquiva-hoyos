@@ -147,6 +147,7 @@
    "fail": "El dragón se enojó y quemó un letrero.",
    "story": "San Miguel venció al dragón, pero quedó un dragoncito guagua en {A}. Llévalo al refugio en {B}.",
    "fin": "🐉 ¡Dragoncito a salvo!"
-  }
+  },
+  "gent": "sanmiguelino"
  }
 }
