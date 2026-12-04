@@ -100,6 +100,14 @@ Decisión del usuario: las 34 comunas del Gran Santiago (32 de la provincia de S
 - Cargas especiales con personalidad según su emoji: frágil, se enfría o se impacienta (`PERFIL` en index.html). Tip de falla según la carga.
 - Etapas entre comunas: frase final de los 2 alcaldes. Moneda de estrella suena una vez. Textos repetidos corregidos (piano, empanadas de Peñalolén).
 
+
+### 2026-12-03 (noche): Mejoras tanda 2 (volver a jugar)
+- Progreso global en `localStorage` (`eh2_glob`): los churus se guardan entre partidas.
+- 🛠️ **Garaje** (pantalla de niveles): 10 pinturas y 8 adornos que se compran con churus.
+- 📒 **Mi SHILE:** pasaporte con mapa de las 35 comunas (timbre = 8 niveles; dorado = 24 ★), 20 logros y álbum de alcaldes y decretos. El centro de cada comuna (`la`, `lo`) y su ícono (`window.PROPS`) están en `comunas.js`.
+- Enlace directo a un nivel: `?c=<comuna>&n=4`.
+- Opciones: copiar o pegar un **código de respaldo** del progreso.
+
 ## Controles
 - **Táctil:** el auto acelera solo. Arrastra el dedo para moverte de pista. En cada cruce aparecen ⬅ ⬆ ➡ con el nombre de la calle; si no eliges, sigue el GPS (que respeta los sentidos). Botón **FRENO** (o dos dedos).
 - **Teclado:** ← → pista · ↑ acelerar · ↓ / Espacio frenar · A / W / D girar en el cruce · P pausa · M sonido.

@@ -56,6 +56,8 @@ function mulberry(a){ return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Mat
 // ---------- Pantalla (se adapta al alto del teléfono) ----------
 let W = 480, H = 800, KPX = 1, SAFE_T = 0, SAFE_B = 0;
 const OPT = Object.assign({ vin:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'corta' : 'normal', grande:false, tranquilo:false, toques:false, vibra:true, calidad:'auto' }, store.get('opt', {}));
+const GLOB = Object.assign({ churus:0, gastado:0, caught:0, mayores:0, comunas:{}, logros:{}, album:{}, decretos:{}, garaje:{ pint:null, adorno:null, tiene:[] } }, store.get('glob', {}));
+const saveGlob = () => store.set('glob', GLOB), billetera = () => GLOB.churus - GLOB.gastado;
 const optSet = (k, v) => { OPT[k] = v; store.set('opt', OPT); if (k === 'calidad') resize(); };
 let LIVIANO = OPT.calidad === 'liviana';   // en 'auto' se activa solo si bajan los FPS
 function resize(){
@@ -628,7 +630,7 @@ function updateMinistro(dt, run){
   // decretos absurdos
   G.decT -= dt;
   if (G.decree){ G.decree.t -= dt; if (G.decree.t <= 0){ msg('Decreto derogado', 1, 16, '#ddd', 140); G.decree = null; } }
-  if (run && G.decT <= 0 && !G.decree){ G.decT = rnd(26, 38); const d = pick(DECRETOS.filter(d => !(d.k === 'pacos30' && !G.cops.length))); G.decree = Object.assign({ t:18, n:Math.floor(rnd(1000, 9999)) }, d); SFX.whistle(); comic({ who:'ministro', name:'MINISTRO BAGATELA', title:'📜 DECRETO N° ' + G.decree.n, col:'#b28dff', line:d.tx, minor:true }); }
+  if (run && G.decT <= 0 && !G.decree){ G.decT = rnd(26, 38); const d = pick(DECRETOS.filter(d => !(d.k === 'pacos30' && !G.cops.length))); G.decree = Object.assign({ t:18, n:Math.floor(rnd(1000, 9999)) }, d); GLOB.decretos[d.k] = 1; saveGlob(); SFX.whistle(); comic({ who:'ministro', name:'MINISTRO BAGATELA', title:'📜 DECRETO N° ' + G.decree.n, col:'#b28dff', line:d.tx, minor:true }); }
   if (G.decree && run){
     if (G.decree.k === 'recto') P.tgtLat += Math.sin(G.t * 2.6) * dt * 5;
     if (G.decree.k === 'cumbia'){ G.cumT -= dt; if (G.cumT <= 0){ G.cumT = 1.6; SFX.cumbia(); } }
@@ -659,7 +661,7 @@ function updateMayor(dt, run){
   for (const m of G.mayor){
     m.bubT -= dt;
     const d = Math.hypot(m.x - P.x, m.y - P.y);
-    if (!m.seen && d < 70){ m.seen = true; G.mayorSeen = (G.mayorSeen || 0) + 1;
+    if (!m.seen && d < 70){ m.seen = true; G.mayorSeen = (G.mayorSeen || 0) + 1; GLOB.mayores++; { const cn = (m.c && m.c.comuna) || CFG.comuna || 'Maipú', k = (window.COMUNAS.find(x => x.n === cn) || { s:window.COMUNA }).s; GLOB.album[k] = 1; } saveGlob();
       m.bub = Math.random() < 0.5 ? pick(m.c.orgullo || ORGULLO) : pick(m.c.mayor || MAYOR[m.t]); m.bubT = Math.max(4, m.bub.length / 8);
       comic({ mc:m.c, who:'alcalde', tool:m.t, name:(m.c.alcalde || ALC).toUpperCase(), col:'#ff9f43', line:m.bub, snd:'coin',
         title:G.mayorSeen === 1 ? '¡APARECIÓ EL ALCALDE!' : pick(['¿OTRA VEZ EL ALCALDE?', '¿¡CÓMO LLEGÓ ANTES QUE YO!?', '¡EL ALCALDE ESTÁ EN TODAS!']),
@@ -1158,6 +1160,32 @@ function updateCops(dt, run){
   G.cops = G.cops.filter(c => !c.lost);
 }
 
+const LOGROS = [
+  ['primera', '📦', 'Primera entrega', 'Termina tu primer nivel'], ['hoyofobico', '🙈', 'Hoyo-fóbico', 'Termina un nivel sin caer en hoyos'],
+  ['tres', '⭐', 'Tres estrellas', 'Saca 3 estrellas en un nivel'], ['bigoton', '🎖️', 'Bigotón al suelo', 'Derrota al General Bigotón'],
+  ['lluvia', '🌧️', 'Bajo la lluvia', 'Termina un nivel con lluvia'], ['noche', '🌙', 'Noctámbulo', 'Termina un nivel de noche'],
+  ['michi', '😻', 'Michi feliz', 'Entrega al michi sin que se arranque'], ['apenas', '😅', 'Por un pelo', 'Entrega con la barra bajo 10 %'],
+  ['paco5', '🚓', 'Amigo del paco', 'Acumula 5 partes'], ['ruta', '🛣️', 'Viajero', 'Termina una etapa entre comunas'],
+  ['reto', '📅', 'Retador', 'Termina el desafío del día'], ['turista', '🧳', 'Turista', 'Entrega en 10 comunas'],
+  ['mochilero', '🗺️', 'Mochilero de SHILE', 'Entrega en las 35 comunas'], ['churu100', '💜', 'Coleccionista', 'Junta 100 churus'],
+  ['churu500', '💰', 'Magnate del churu', 'Junta 500 churus'], ['alcaldes', '🎩', 'Fan de los alcaldes', 'Ve 50 apariciones de alcaldes'],
+  ['timbre', '🛂', 'Primer timbre', 'Completa los 8 niveles de una comuna'], ['oro', '🥇', 'Timbre dorado', '3 estrellas en los 8 niveles de una comuna'],
+  ['zen', '😌', 'Zen', 'Termina un nivel en modo tranquilo'], ['garaje', '🎨', 'Tuning de barrio', 'Compra algo en el garaje']];
+function logro(k){ if (GLOB.logros[k]) return; GLOB.logros[k] = Date.now(); (G.nuevos = G.nuevos || []).push(k); }
+function premiar(){   // se llama al entregar: churus, timbres del pasaporte y logros
+  GLOB.churus += G.churus; GLOB.caught += G.caught || 0;
+  const slug = window.COMUNA, ruta = /^ruta-/.test(slug);
+  if (!ruta){ const done = LV.filter(L => SAVE[L.id]).length, oro = LV.every(L => SAVE[L.id] && SAVE[L.id].stars === 3);
+    GLOB.comunas[slug] = { d:done, t:done >= LV.length ? (oro ? 2 : 1) : 0 }; }
+  const C = Object.values(GLOB.comunas);
+  logro('primera'); if (!G.hits) logro('hoyofobico'); if (G.stars === 3) logro('tres'); if (G.bossDown) logro('bigoton');
+  if (G.L.rain) logro('lluvia'); if (G.L.night) logro('noche'); if (G.L.cargo === 'gato' && !G.escaped) logro('michi'); if (G.meter < 10) logro('apenas');
+  if (GLOB.caught >= 5) logro('paco5'); if (ruta) logro('ruta'); if (RETO_ON && RETO_HOY.c.s === slug && G.i === Math.min(RETO_HOY.lv, LV.length - 1)) logro('reto');
+  if (C.filter(c => c.d).length >= 10) logro('turista'); if (C.filter(c => c.d).length >= 35) logro('mochilero');
+  if (GLOB.churus >= 100) logro('churu100'); if (GLOB.churus >= 500) logro('churu500'); if (GLOB.mayores >= 50) logro('alcaldes');
+  if (C.some(c => c.t >= 1)) logro('timbre'); if (C.some(c => c.t === 2)) logro('oro'); if (OPT.tranquilo) logro('zen');
+  saveGlob();
+}
 function finish(ok, why){
   G.state = 'done'; G.ok = ok; G.why = why; menuMusic = false; G.endT = 0; G.total = G.t + G.pen;
   SFX.siren(0); SFX.engine(0, false); SFX.rain(false);
@@ -1166,6 +1194,7 @@ function finish(ok, why){
     const prev = SAVE[G.L.id];
     if (!prev || G.stars > prev.stars || (G.stars === prev.stars && G.total < prev.time)) SAVE[G.L.id] = { stars:Math.max(G.stars, prev ? prev.stars : 0), time:Math.min(G.total, prev ? prev.time : 1e9) };
     store.set(PKEY, SAVE); SFX.win();
+    premiar();
     if (RETO_ON && G.i === Math.min(RETO_HOY.lv, LV.length - 1) && RETO_HOY.c.s === window.COMUNA){ const k = 'reto_' + RETO_HOY.fecha, b = store.get(k, null); if (b === null || G.total < b) store.set(k, G.total); G.retoBest = store.get(k, null); }
   } else SFX.lose();
   const tok = G; setTimeout(() => { if (G === tok && scene === 'play'){ scene = 'end'; menuT = 0; } }, ok ? 900 : 1300);
@@ -1455,7 +1484,8 @@ function drawPlay(){
     const ang = P.ang + (P.spin > 0 ? Math.sin(P.spin * 30) * 0.12 : 0) + (P.lat - P.tgtLat) * -0.03;
     if (P.turbo > 0){ ctx.save(); ctx.translate(P.vx, P.vy); ctx.rotate(ang + Math.PI / 2); ctx.fillStyle = `rgba(255,${150 + Math.random() * 100 | 0},40,.8)`; ctx.beginPath(); ctx.moveTo(-0.8, 2.4); ctx.lineTo(0, 2.4 + rnd(2, 4)); ctx.lineTo(0.8, 2.4); ctx.fill(); ctx.restore(); }
     const V = VEH[VSEL];
-    car3d(P.vx, P.vy, ang, V.len, V.wid, V.col, { kind:V.kind, brake:brakeHeld || keys.Space || keys.ArrowDown, after:() => {
+    car3d(P.vx, P.vy, ang, V.len, V.wid, GLOB.garaje.pint || V.col, { kind:V.kind, brake:brakeHeld || keys.Space || keys.ArrowDown, after:() => {
+      if (GLOB.garaje.adorno){ ctx.save(); ctx.rotate(-Math.PI / 2); emoji(GLOB.garaje.adorno, -V.len * 0.32, 0, 1.6); ctx.restore(); }
       if (V.moto){ ctx.fillStyle = '#fff'; ctx.strokeStyle = '#222'; ctx.lineWidth = 0.12; ctx.beginPath(); ctx.arc(0, 0.1, 0.5, 0, TAU); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#e8414c'; ctx.fillRect(-0.55, 0.5, 1.1, 0.8); }
       if (V.id === 'furgon'){ ctx.fillStyle = '#1a1a1a'; ctx.fillRect(-0.9, -1.2, 1.8, 0.5); }
       if (G.L.cargo !== 'torta') return; const t = G.meter / 100; ctx.rotate(Math.sin(G.time * 3) * (1 - t) * 0.2);
@@ -1908,6 +1938,74 @@ function drawRanking(){
       txt(`${i + 1}. ${r.n}`, 26, y + bh / 2 + 5, Math.min(15, bh * 0.45), '#fff', 'left', true, W - 120); txt(r.v.toLocaleString('es-CL'), W - 26, y + bh / 2 + 5, Math.min(15, bh * 0.45), '#fff', 'right', true); }); }
   button('VOLVER', W / 2, H - SAFE_B - 44, 180, 44, '#9fd8ff', () => { scene = 'title'; menuT = 0; });
 }
+const PINTURAS = [['#ffcf3f', 'Amarillo Tico', 0], ['#e8414c', 'Rojo Micro', 30], ['#2ecc71', 'Verde Feria', 30], ['#3498db', 'Azul Toldo', 40], ['#9b59b6', 'Morado Ñuñork', 50],
+  ['#ff8ad8', 'Rosado Pikachu', 60], ['#2b2b2b', 'Negro Colectivo', 60], ['#f4f4f4', 'Blanco no-soy-paco', 80], ['#ff6b00', 'Naranjo Cono', 80], ['#d4af37', 'Dorado Alcalde', 200]];
+const ADORNOS = [['🚩', 'Banderita', 20], ['🐶', 'Perrito', 40], ['🧸', 'Peluche', 40], ['🇨🇱', 'Bandera', 50], ['🎄', 'Arbolito', 60], ['🦖', 'Dinosaurio', 80], ['👑', 'Corona', 120], ['🕳️', 'Hoyo de recuerdo', 150]];
+let garMsg = '', garT = 0;
+function comprar(id, precio, equipar){
+  const gj = GLOB.garaje;
+  if (gj.tiene.includes(id) || !precio){ equipar(); saveGlob(); return; }
+  if (billetera() < precio){ garMsg = 'Te faltan ' + (precio - billetera()) + ' churus. ¡Juega más niveles!'; garT = 2.5; return; }
+  GLOB.gastado += precio; gj.tiene.push(id); equipar(); logro('garaje'); saveGlob(); garMsg = '¡Comprado!'; garT = 1.5; SFX.coin();
+}
+function drawGaraje(){
+  UI = []; menuBg(); const gj = GLOB.garaje;
+  txt('🛠️ GARAJE', W / 2, SAFE_T + 36, 28, '#ffd23f'); txt('💜 ' + billetera() + ' churus', W / 2, SAFE_T + 66, 16, '#e5b3ff');
+  { const V = VEH[VSEL]; ctx.save(); ctx.translate(W / 2, SAFE_T + 112); ctx.scale(9, 9); ctx.rotate(Math.PI / 2); drawCar(Math.min(V.len, 6), V.wid, gj.pint || V.col, { kind:V.kind }); ctx.restore(); if (gj.adorno) emoji(gj.adorno, W / 2 - 22, SAFE_T + 104, 22); }
+  const grid = (lista, y0, tipo) => { const cols = 4, bw = (W - 32 - 3 * 8) / cols, bh = 58;
+    lista.forEach(([v, n, pr], i) => { const x = 16 + (i % cols) * (bw + 8), y = y0 + Math.floor(i / cols) * (bh + 8), id = tipo + v, tiene = gj.tiene.includes(id) || !pr, on = tipo === 'p' ? (gj.pint || '#ffcf3f') === v : gj.adorno === v;
+      ctx.fillStyle = on ? '#2f5d3a' : 'rgba(30,36,46,.92)'; ctx.strokeStyle = on ? '#7dff8a' : tiene ? '#ffd23f' : '#556'; ctx.lineWidth = 2; rr(x, y, bw, bh, 9); ctx.fill(); ctx.stroke();
+      if (tipo === 'p'){ ctx.fillStyle = v; ctx.strokeStyle = '#111'; ctx.beginPath(); ctx.arc(x + bw / 2, y + 20, 11, 0, TAU); ctx.fill(); ctx.stroke(); } else emoji(v, x + bw / 2, y + 20, 22);
+      ctx.font = '700 10px Arial'; ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.fillText(tiene ? n : '💜 ' + pr, x + bw / 2, y + 47, bw - 6);
+      UI.push({ x, y, w:bw, h:bh, fn:() => comprar(id, pr, () => { if (tipo === 'p') gj.pint = v === '#ffcf3f' ? null : v; else gj.adorno = on ? null : v; }) }); }); };
+  txt('PINTURA', 20, SAFE_T + 160, 15, '#9fd8ff', 'left'); grid(PINTURAS, SAFE_T + 174, 'p');
+  txt('ADORNO (toca de nuevo para quitarlo)', 20, SAFE_T + 384, 14, '#9fd8ff', 'left', true, W - 40); grid(ADORNOS, SAFE_T + 398, 'a');
+  if (garT > 0){ garT -= 1 / 60; txt(garMsg, W / 2, H - SAFE_B - 92, 14, '#7dff8a', 'center', true, W - 30); }
+  button('VOLVER', W / 2, H - SAFE_B - 44, 180, 44, '#9fd8ff', () => { scene = 'levels'; menuT = 0; });
+}
+let tabShile = 0; const ALB_PROP = window.PROPS || {};
+function drawShile(){
+  UI = []; menuBg();
+  txt('📒 MI SHILE', W / 2, SAFE_T + 34, 26, '#ffd23f');
+  ['🛂 Pasaporte', '🏅 Logros', '🎩 Álbum'].forEach((t, i) => { const bw = (W - 32 - 16) / 3, x = 16 + i * (bw + 8), y = SAFE_T + 56;
+    ctx.fillStyle = tabShile === i ? '#2f5d3a' : 'rgba(30,36,46,.92)'; ctx.strokeStyle = tabShile === i ? '#7dff8a' : '#556'; ctx.lineWidth = 2; rr(x, y, bw, 36, 9); ctx.fill(); ctx.stroke();
+    ctx.font = '800 13px Arial'; ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.fillText(t, x + bw / 2, y + 23, bw - 6); UI.push({ x, y, w:bw, h:36, fn:() => { tabShile = i; } }); });
+  const top = SAFE_T + 104, bot = H - SAFE_B - 80;
+  if (tabShile === 0){
+    const L = window.COMUNAS.filter(c => c.la), la0 = Math.min(...L.map(c => c.la)), la1 = Math.max(...L.map(c => c.la)), lo0 = Math.min(...L.map(c => c.lo)), lo1 = Math.max(...L.map(c => c.lo));
+    const sx = (W - 70) / (lo1 - lo0), sy = (bot - top - 70) / (la1 - la0), k = Math.min(sx, sy * 1.2);
+    const n = L.filter(c => (GLOB.comunas[c.s] || {}).t).length;
+    txt('Timbres: ' + n + ' / ' + L.length + '   ·   🟢 timbre   🥇 dorado   🔵 jugada', W / 2, top + 6, 12, '#cde', 'center', true, W - 20);
+    for (const c of L){ const x = W / 2 + (c.lo - (lo0 + lo1) / 2) * k, y = top + 36 + (la1 - c.la) * (bot - top - 70) / (la1 - la0), g = GLOB.comunas[c.s] || {};
+      ctx.fillStyle = g.t === 2 ? '#ffd23f' : g.t ? '#2ecc71' : g.d ? '#3498db' : 'rgba(80,90,100,.85)'; ctx.strokeStyle = c.s === window.COMUNA ? '#fff' : '#1a1a1a'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.arc(x, y, 15, 0, TAU); ctx.fill(); ctx.stroke();
+      ctx.font = '800 8px Arial'; ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.fillText(c.n.replace(/^(Lo|La|El|San|Pedro|Padre|Quinta|Estación|Cerro|Las|Puente) /, '').slice(0, 7), x, y + 3);
+      if (g.t) emoji(g.t === 2 ? '🥇' : '🛂', x + 11, y - 11, 11);
+      UI.push({ x:x - 15, y:y - 15, w:30, h:30, fn:() => { store.set('comuna', c.s); location.href = location.pathname + '?c=' + c.s; } }); }
+    txt('Toca una comuna para ir a jugarla', W / 2, bot + 4, 11, '#9fd8ff');
+  } else if (tabShile === 1){
+    const n = Object.keys(GLOB.logros).length, rh = Math.min(44, (bot - top - 20) / Math.ceil(LOGROS.length / 2) - 4), bw = (W - 40) / 2;
+    txt(n + ' / ' + LOGROS.length + ' logros', W / 2, top + 4, 13, '#cde');
+    LOGROS.forEach(([k, e, nm, d], i) => { const x = 16 + (i % 2) * (bw + 8), y = top + 18 + Math.floor(i / 2) * (rh + 4), on = !!GLOB.logros[k];
+      ctx.fillStyle = on ? 'rgba(47,93,58,.95)' : 'rgba(30,36,46,.8)'; rr(x, y, bw, rh, 8); ctx.fill();
+      ctx.globalAlpha = on ? 1 : 0.35; emoji(e, x + 18, y + rh / 2, 20); ctx.globalAlpha = 1;
+      ctx.font = '800 11px Arial'; ctx.fillStyle = on ? '#fff' : '#99a'; ctx.textAlign = 'left'; ctx.fillText(nm, x + 34, y + rh * 0.42, bw - 40);
+      ctx.font = '600 9px Arial'; ctx.fillStyle = on ? '#cfe' : '#778'; ctx.fillText(d, x + 34, y + rh * 0.78, bw - 40); });
+  } else {
+    const L = window.COMUNAS, cols = 5, bw = (W - 32 - 4 * 6) / cols, bh = Math.min(64, (bot - top - 60) / Math.ceil(L.length / cols) - 6), nv = L.filter(c => GLOB.album[c.s]).length;
+    txt('Alcaldes vistos: ' + nv + ' / ' + L.length + '   ·   Decretos vividos: ' + Object.keys(GLOB.decretos).length + ' / ' + DECRETOS.length, W / 2, top + 4, 12, '#cde', 'center', true, W - 20);
+    L.forEach((c, i) => { const x = 16 + (i % cols) * (bw + 6), y = top + 20 + Math.floor(i / cols) * (bh + 6), on = !!GLOB.album[c.s];
+      ctx.fillStyle = on ? 'rgba(255,248,225,.95)' : 'rgba(30,36,46,.8)'; ctx.strokeStyle = on ? '#ffb347' : '#445'; ctx.lineWidth = 2; rr(x, y, bw, bh, 8); ctx.fill(); ctx.stroke();
+      emoji(on ? (c.s === 'maipu' ? '💪' : (ALB_PROP[c.s] || '🎩')) : '❔', x + bw / 2, y + bh * 0.4, Math.min(24, bh * 0.45));
+      ctx.font = '700 8px Arial'; ctx.fillStyle = on ? '#333' : '#889'; ctx.textAlign = 'center'; ctx.fillText(c.n, x + bw / 2, y + bh * 0.86, bw - 4); });
+  }
+  button('VOLVER', W / 2, H - SAFE_B - 40, 180, 44, '#9fd8ff', () => { scene = 'levels'; menuT = 0; });
+}
+function respaldo(){ const o = {}; for (let i = 0; i < localStorage.length; i++){ const k = localStorage.key(i); if (k.startsWith('eh2_')) o[k] = localStorage.getItem(k); }
+  const code = btoa(unescape(encodeURIComponent(JSON.stringify(o))));
+  if (navigator.clipboard) navigator.clipboard.writeText(code).then(() => { garMsg = 'Código copiado: guárdalo en tus notas'; garT = 3; }, () => prompt('Copia tu código de respaldo:', code)); else prompt('Copia tu código de respaldo:', code); }
+function restaurar(){ const c = prompt('Pega tu código de respaldo:'); if (!c) return;
+  try { const o = JSON.parse(decodeURIComponent(escape(atob(c.trim())))); for (const k in o) if (k.startsWith('eh2_')) localStorage.setItem(k, o[k]); location.reload(); } catch(e){ garMsg = 'Código no válido'; garT = 2.5; } }
 function drawOpciones(){
   UI = []; menuBg();
   txt('⚙️ OPCIONES', W / 2, SAFE_T + 40, 28, '#ffd23f');
@@ -1926,6 +2024,9 @@ function drawOpciones(){
       ctx.font = '800 13px Arial'; ctx.fillStyle = on ? '#fff' : '#bcd'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(t, x + bw / 2, y + 43, bw - 8); ctx.textBaseline = 'alphabetic';
       UI.push({ x, y:y + 24, w:bw, h:38, fn:() => optSet(k, v) }); });
     y += gap; }
+  button('📋 COPIAR RESPALDO', W / 2 - 112, H - SAFE_B - 100, 210, 38, '#ffe14d', respaldo);
+  button('📥 PEGAR RESPALDO', W / 2 + 112, H - SAFE_B - 100, 210, 38, '#ffb347', restaurar);
+  if (garT > 0){ garT -= 1 / 60; txt(garMsg, W / 2, H - SAFE_B - 134, 13, '#7dff8a', 'center', true, W - 30); }
   button('VOLVER', W / 2, H - SAFE_B - 44, 180, 44, '#9fd8ff', () => { scene = 'title'; menuT = 0; });
 }
 function drawTitle(){
@@ -1979,7 +2080,7 @@ function drawLevels(){
   UI = []; menuBg();
   txt('NIVELES · ' + CNAME.toUpperCase(), W / 2, SAFE_T + 40, 26, '#ffd23f', 'center', true, W - 30);
   { const V = VEH[VSEL], y = SAFE_T + 70; ctx.fillStyle = 'rgba(30,36,46,.92)'; ctx.strokeStyle = '#9fd8ff'; ctx.lineWidth = 2; rr(16, y, W - 32, 62, 14); ctx.fill(); ctx.stroke();
-    ctx.save(); ctx.translate(82, y + 31); ctx.scale(7, 7); ctx.rotate(Math.PI / 2); drawCar(Math.min(V.len, 7), V.wid, V.col, { kind:V.kind }); ctx.restore();
+    ctx.save(); ctx.translate(82, y + 31); ctx.scale(7, 7); ctx.rotate(Math.PI / 2); drawCar(Math.min(V.len, 7), V.wid, GLOB.garaje.pint || V.col, { kind:V.kind }); ctx.restore();
     txt(V.n, 140, y + 20, 16, '#fff', 'left', true, W - 230); ctx.font = '700 11px Arial'; ctx.fillStyle = '#bcd'; ctx.textAlign = 'left'; ctx.fillText(V.d, 140, y + 44, W - 230);
     const nx = d => () => { VSEL = (VSEL + d + VEH.length) % VEH.length; store.set('veh', VSEL); };
     txt('◀', 34, y + 31, 22, '#9fd8ff'); txt('▶', W - 34, y + 31, 22, '#9fd8ff'); UI.push({ x:16, y, w:44, h:62, fn:nx(-1) }); UI.push({ x:W - 60, y, w:44, h:62, fn:nx(1) }); }
@@ -1995,7 +2096,10 @@ function drawLevels(){
     if (sv){ ctx.font = '700 11px Arial'; ctx.fillStyle = '#9fd8ff'; ctx.textAlign = 'center'; ctx.fillText(fmtT(sv.time), W - 70, y + h * 0.75); }
     if (ok) UI.push({ x:16, y, w:W - 32, h, fn:() => { G = { i, time:0 }; scene = 'intro'; menuT = 0; } });
   });
-  button('VOLVER', W / 2, H - SAFE_B - 50, 180, 48, '#9fd8ff', () => { scene = 'title'; menuT = 0; });
+  button('🛠️ GARAJE', W / 2 - 150, H - SAFE_B - 50, 140, 48, '#ffb3e6', () => { scene = 'garaje'; menuT = 0; });
+  button('📒 MI SHILE', W / 2, H - SAFE_B - 50, 140, 48, '#ffe14d', () => { scene = 'shile'; menuT = 0; });
+  button('VOLVER', W / 2 + 150, H - SAFE_B - 50, 140, 48, '#9fd8ff', () => { scene = 'title'; menuT = 0; });
+  txt('💜 ' + billetera(), W - 24, SAFE_T + 40, 14, '#e5b3ff', 'right');
 }
 function drawIntro(){
   UI = []; menuBg();
@@ -2048,6 +2152,7 @@ function drawEnd(){
   button('REINTENTAR', W / 2, by + 66, 220, 48, '#ffd23f', () => startLevel(G.i), !ok);
   button('NIVELES', W / 2 - 92, by + 124, 170, 44, '#9fd8ff', () => { scene = 'levels'; menuT = 0; });
   button('📤 COMPARTIR', W / 2 + 92, by + 124, 170, 44, '#ffb3e6', compartir);
+  if (G.nuevos && G.nuevos.length){ const l = LOGROS.find(x => x[0] === G.nuevos[Math.floor(menuT / 2) % G.nuevos.length]); txt('🏅 ¡Logro! ' + l[1] + ' ' + l[2], W / 2, by - 96, 15, '#ffd23f', 'center', true, W - 40); }
   if (G.retoBest) txt('📅 Desafío del día · tu mejor: ' + fmtT(G.retoBest), W / 2, by - 48, 14, '#ffe14d', 'center', true, W - 40);
   if (shareT > 0){ shareT -= 1 / 60; ctx.globalAlpha = Math.min(1, shareT); txt(shareMsg, W / 2, by - 72, 13, '#7dff8a', 'center', true, W - 30); ctx.globalAlpha = 1; }
 }
@@ -2063,6 +2168,8 @@ function frame(dt){
   else if (scene === 'comunas') drawComunas();
   else if (scene === 'ranking') drawRanking();
   else if (scene === 'opciones') drawOpciones();
+  else if (scene === 'garaje') drawGaraje();
+  else if (scene === 'shile') drawShile();
   else if (scene === 'intro') drawIntro();
   else if (scene === 'play') drawPlay();
   else if (scene === 'end') drawEnd();
@@ -2080,7 +2187,8 @@ function loop(now){
   requestAnimationFrame(loop);
 }
 resize();
-if (RETO){ G = { i:Math.min(RETO.lv, LV.length - 1), time:0 }; scene = 'intro'; }   // llegó con ?reto=hoy: directo al desafío
+if (RETO){ G = { i:Math.min(RETO.lv, LV.length - 1), time:0 }; scene = 'intro'; }
+else { const n = parseInt(new URLSearchParams(location.search).get('n'), 10); if (n >= 1 && n <= LV.length){ G = { i:n - 1, time:0 }; scene = 'intro'; } }   // ?n=4 abre directo el nivel 4   // llegó con ?reto=hoy: directo al desafío
 requestAnimationFrame(loop);
 window.EH = { goLevels(){ scene = 'levels'; }, get G(){ return G; }, startLevel, frame, update, hz:populate, get scene(){ return scene; }, ED, route, takeMetro, setVeh:v => { VSEL = v; } };
 </script>

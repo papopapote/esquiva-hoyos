@@ -38,7 +38,7 @@
     }
     setTimeout(tick, 0);
   }
-  function done(){ const pre = document.createElement('pre'); pre.id = 'bot'; pre.textContent = 'BOT ' + window.COMUNA + '\n' + out.join('\n'); document.body.appendChild(pre); }
+  function done(){ const pre = document.createElement('pre'); pre.id = 'bot'; pre.textContent = 'BOT ' + window.COMUNA + '\n' + out.join('\n') + (window.GLOB ? '' : '') + (typeof GLOB !== 'undefined' && new URLSearchParams(location.search).get('glob') ? '\nGLOB churus=' + GLOB.churus + ' logros=' + Object.keys(GLOB.logros).join(',') + ' comunas=' + JSON.stringify(GLOB.comunas) : ''); document.body.appendChild(pre); }
   addEventListener('error', e => { out.push('ERROR JS: ' + e.message + ' @' + e.lineno); done(); });
   setTimeout(() => { try { start(); tick(); } catch(e){ out.push('ERROR: ' + e.message); done(); } }, 300);
 })();
