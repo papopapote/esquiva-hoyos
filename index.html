@@ -24,11 +24,13 @@ if (window.GC_CODE && location.hostname.endsWith('github.io')){
   canvas{display:block;margin:0 auto;touch-action:none}
   #safe{position:fixed;left:0;top:0;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom);visibility:hidden;pointer-events:none}
 </style>
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon.svg">
 </head>
 <body>
 <div id="safe"></div>
 <canvas id="c"></canvas>
 <script src="comunas.js"></script>
+<script>if ('serviceWorker' in navigator && location.hostname.endsWith('github.io')) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));</script>
 <script>
 // Comuna elegida (?c=slug o la última jugada). Maipú usa data.js; el resto data/<slug>.js
 (function(){ var q = new URLSearchParams(location.search).get('c'), last = null; try { last = JSON.parse(localStorage.getItem('eh2_comuna')); } catch(e){}
@@ -331,9 +333,11 @@ const SFX = (() => {
 // ---------- Utilidades de dibujo ----------
 function rr(x, y, w, h, r){ r = Math.min(r, Math.abs(w) / 2, Math.abs(h) / 2); ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
 function font(size, w = 900){ ctx.font = `${w} ${size}px "Arial Black", "Arial Rounded MT Bold", Impact, sans-serif`; }
+const TXTFIT = new Map();   // tamaño de letra ya ajustado por texto (evita medir cada cuadro)
 function txt(s, x, y, size, fill = '#ffe14d', align = 'center', stroke = true, maxW){
   if (OPT.grande && scene === 'play') size = Math.round(size * 1.18);
-  font(size); if (maxW) while (size > 8 && ctx.measureText(s).width > maxW) font(--size);
+  if (maxW){ const k = s + '|' + size + '|' + maxW, c = TXTFIT.get(k); if (c) size = c; else { font(size); while (size > 8 && ctx.measureText(s).width > maxW) font(--size); if (TXTFIT.size > 600) TXTFIT.clear(); TXTFIT.set(k, size); } }
+  font(size);
   ctx.textAlign = align; ctx.textBaseline = 'middle';
   if (stroke){ ctx.lineWidth = Math.max(3, size / 5); ctx.strokeStyle = '#1a1a1a'; ctx.lineJoin = 'round'; ctx.strokeText(s, x, y); }
   ctx.fillStyle = fill; ctx.fillText(s, x, y);
