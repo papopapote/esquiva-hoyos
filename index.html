@@ -174,6 +174,7 @@ const CARGO = {
   especial:  { ico:'🎁', lab:'ENCARGO',           hoyo:6,  choque:9,  curva:4, agua:3, paco:7,  decay:0.15, churu:2, fail:'¡El encargo llegó hecho pebre!' },
   sopaipillas:{ ico:'🟠', lab:'CROCANCIA',        hoyo:3,  choque:5,  curva:2, agua:4, paco:5,  decay:0.18, churu:1, fail:'Sopaipillas aguachentas. Fome.' },
 };
+const cargoDe = L => L.cargo === 'especial' ? Object.assign({}, CARGO.especial, L.em && { ico:L.em }, L.lab && { lab:L.lab }, L.failmsg && { fail:L.failmsg }) : CARGO[L.cargo];
 const STORY = {
   michi: 'Un michi de la Plaza Bueras lleva 3 días sin churu y ya está maullando ópera. Llévalo al Mercado de Maipú. Cada hoyo lo asusta: si se asusta mucho, ¡salta del auto y hay que pillarlo!',
   torta: 'La tía cumple 80 en Boulevard Terrazas y tú llevas la torta de 3 pisos en el techo. Cada hoyo y cada choque la desarman.',
@@ -489,7 +490,7 @@ function chooseTurn(k){ if (!G.opts || !G.opts.cat[k]) return; G.choice = G.choi
 // ---------- Partida ----------
 function startLevel(i){
   const L = LV[i]; HZ.clear(); metroInit(); SFX.music(i);
-  G = { i, L, C:L.cargo === 'especial' ? Object.assign({}, CARGO.especial, L.em && { ico:L.em }, L.lab && { lab:L.lab }, L.failmsg && { fail:L.failmsg }) : CARGO[L.cargo], seed:1234 + i * 977, time:0, t:0, pen:0, state:'count', cd:2.4, paused:false,
+  G = { i, L, C:cargoDe(L), seed:1234 + i * 977, time:0, t:0, pen:0, state:'count', cd:2.4, paused:false,
         meter:100, churus:0, caught:0, escaped:0, hits:0, cars:[], cops:[], trail:[], trailD:0, fx:[], msgs:[], shake:0,
         copName:0, choice:null, opts:null, wrongT:0, copCool:0, nightT:20, spawnT:0, Z:13, cat:null };
   const st = L.start, e = ED[st.e];
@@ -1147,6 +1148,7 @@ function finish(ok, why){
     const prev = SAVE[G.L.id];
     if (!prev || G.stars > prev.stars || (G.stars === prev.stars && G.total < prev.time)) SAVE[G.L.id] = { stars:Math.max(G.stars, prev ? prev.stars : 0), time:Math.min(G.total, prev ? prev.time : 1e9) };
     store.set(PKEY, SAVE); SFX.win();
+    if (RETO_ON && G.i === Math.min(RETO_HOY.lv, LV.length - 1) && RETO_HOY.c.s === window.COMUNA){ const k = 'reto_' + RETO_HOY.fecha, b = store.get(k, null); if (b === null || G.total < b) store.set(k, G.total); G.retoBest = store.get(k, null); }
   } else SFX.lose();
   const tok = G; setTimeout(() => { if (G === tok && scene === 'play'){ scene = 'end'; menuT = 0; } }, ok ? 900 : 1300);
 }
@@ -1849,6 +1851,45 @@ function menuBg(){
   ctx.fillStyle = 'rgba(15,18,24,.45)'; ctx.fillRect(0, 0, W, H);
 }
 let menuMusic = false;
+// ---------- Compartir, desafío del día y ranking de comunas (2026-12-03) ----------
+const URL_JUEGO = 'https://papopapote.github.io/esquiva-hoyos/';
+const hoyStr = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+function retoDe(fecha){   // mismo desafío para todos el mismo día: comuna + nivel elegidos con un hash de la fecha
+  let h = 2166136261; for (const ch of 'eh-' + fecha){ h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619) >>> 0; }
+  const L = window.COMUNAS.filter(c => c.ok); return { c:L[h % L.length], lv:(h >>> 8) % 8, fecha };
+}
+const RETO_HOY = retoDe(hoyStr());
+const RETO = (() => { const q = new URLSearchParams(location.search).get('reto'); return q && q === RETO_HOY.fecha && RETO_HOY.c.s === window.COMUNA ? RETO_HOY : null; })();
+let RETO_ON = !!RETO, shareMsg = '', shareT = 0;
+function compartir(){
+  const reto = RETO_ON && RETO_HOY.c.s === window.COMUNA && G.i === Math.min(RETO_HOY.lv, LV.length - 1) ? '📅 Desafío del día ' + RETO.fecha.slice(8) + '/' + RETO.fecha.slice(5, 7) + ': ' : '';
+  const text = G.ok ? `${reto}Entregué «${G.L.name}» en ${CNAME} en ${fmtT(G.total)} ${'⭐'.repeat(G.stars)} y caí en ${G.hits} hoyos 🕳️🚗 ¿Me ganas?`
+                    : `${reto}Los hoyos de ${CNAME} me ganaron en «${G.L.name}» 🕳️😵 ¿Tú puedes?`;
+  const url = URL_JUEGO + '?c=' + window.COMUNA + (reto ? '&reto=' + RETO_HOY.fecha : '');
+  if (navigator.share) navigator.share({ title:'Esquiva Hoyos', text, url }).catch(() => {});
+  else if (navigator.clipboard) navigator.clipboard.writeText(text + ' ' + url).then(() => { shareMsg = '¡Copiado! Pégalo donde quieras'; shareT = 2.5; }, () => { shareMsg = text; shareT = 4; });
+  else { shareMsg = text; shareT = 4; }
+}
+let RANK = null;   // [{s, n, v}] desde el contador público de GoatCounter (requiere "Allow adding visitor counts" en su configuración)
+function cargarRanking(){
+  if (RANK) return; RANK = 'cargando';
+  const L = window.COMUNAS.filter(c => c.ok);
+  Promise.all(L.map(c => fetch('https://' + window.GC_CODE + '.goatcounter.com/counter/' + encodeURIComponent('/esquiva-hoyos/' + c.s) + '.json')
+    .then(r => r.ok ? r.json() : { count:'0' }).then(j => ({ s:c.s, n:c.n, v:parseInt(String(j.count).replace(/\D/g, ''), 10) || 0 })).catch(() => null)))
+    .then(a => { a = a.filter(Boolean); RANK = a.length && a.some(x => x.v) ? a.sort((x, y) => y.v - x.v) : 'vacio'; });
+}
+function drawRanking(){
+  UI = []; menuBg(); cargarRanking();
+  txt('🏆 COMUNAS MÁS JUGADAS', W / 2, SAFE_T + 40, 24, '#ffd23f', 'center', true, W - 20);
+  txt('¿Cuál comuna esquiva más hoyos? ¡Juega por la tuya!', W / 2, SAFE_T + 64, 12, '#cde');
+  if (!Array.isArray(RANK)){ txt(RANK === 'cargando' ? 'Contando visitas...' : 'El ranking aún no tiene datos. ¡Vuelve pronto!', W / 2, H / 2, 16, '#fff', 'center', true, W - 40); }
+  else { const top = SAFE_T + 84, n = Math.min(RANK.length, 15), bh = Math.min(34, (H - top - SAFE_B - 90) / n - 4), mx = RANK[0].v || 1;
+    RANK.slice(0, n).forEach((r, i) => { const y = top + i * (bh + 4), cur = r.s === window.COMUNA;
+      ctx.fillStyle = cur ? '#2f5d3a' : 'rgba(30,36,46,.92)'; rr(16, y, W - 32, bh, 8); ctx.fill();
+      ctx.fillStyle = i === 0 ? '#ffd23f' : i < 3 ? '#ffb347' : '#5aa9e6'; rr(16, y, Math.max(8, (W - 32) * r.v / mx), bh, 8); ctx.globalAlpha = 1; ctx.fill();
+      txt(`${i + 1}. ${r.n}`, 26, y + bh / 2 + 5, Math.min(15, bh * 0.45), '#fff', 'left', true, W - 120); txt(r.v.toLocaleString('es-CL'), W - 26, y + bh / 2 + 5, Math.min(15, bh * 0.45), '#fff', 'right', true); }); }
+  button('VOLVER', W / 2, H - SAFE_B - 44, 180, 44, '#9fd8ff', () => { scene = 'title'; menuT = 0; });
+}
 function drawTitle(){
   UI = []; menuBg(); if (!menuMusic){ menuMusic = true; SFX.music(6); }
   const t = menuT, y0 = SAFE_T + H * 0.13;
@@ -1863,7 +1904,11 @@ function drawTitle(){
   const px = W / 2 - 150 + Math.sin(t * 1.5 - 0.6) * 20; ctx.save(); ctx.translate(px, cy + 8 + Math.sin(t * 12) * 3); ctx.scale(12, 12); ctx.rotate(Math.PI / 2 + Math.sin(t * 9) * 0.15); drawCar(4.8, 2.3, '#f4f4f4', { kind:'paco' }); ctx.restore();
   emoji('💫', px, cy - 28, 24); bubble(BUB.hoyo[Math.floor(t / 2.5) % BUB.hoyo.length], px + 40, cy - 40);
   const lines = ['Rescata michis, reparte tortas y completos', 'por las calles reales de ' + CNAME + ' (con sus sentidos).', 'Esquiva hoyos de verdad... ¡y arráncate de los pacos!'];
-  lines.forEach((l, i) => { ctx.font = '700 14px Arial'; ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.fillText(l, W / 2, cy + 80 + i * 21); });
+  const rowY = H - SAFE_B - 222; lines.forEach((l, i) => { if (cy + 80 + i * 21 > rowY - 44) return; ctx.font = '700 14px Arial'; ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.fillText(l, W / 2, cy + 80 + i * 21); });
+  { const R0 = RETO_HOY, done = store.get('reto_' + R0.fecha, null);
+    button('📅 DESAFÍO DEL DÍA', W / 2 - 78, rowY, 148, 40, '#ffe14d', () => { if (R0.c.s === window.COMUNA){ G = { i:Math.min(R0.lv, LV.length - 1), time:0 }; scene = 'intro'; menuT = 0; history.replaceState(null, '', '?c=' + R0.c.s + '&reto=' + R0.fecha); RETO_ON = true; } else location.href = location.pathname + '?c=' + R0.c.s + '&reto=' + R0.fecha; });
+    button('🏆 RANKING', W / 2 + 78, rowY, 148, 40, '#ffb347', () => { scene = 'ranking'; menuT = 0; });
+    ctx.font = '700 11px Arial'; ctx.fillStyle = '#ffe14d'; ctx.textAlign = 'center'; ctx.fillText('Hoy: ' + R0.c.n + ' · nivel ' + (R0.lv + 1) + (done ? ' · tu mejor: ' + fmtT(done) : ''), W / 2, rowY - 28, W - 30); }
   button('JUGAR', W / 2, H - SAFE_B - 168, 240, 60, '#7dff8a', () => { scene = 'levels'; menuT = 0; }, true);
   button('📍 COMUNAS', W / 2 - 78, H - SAFE_B - 112, 148, 40, '#9fd8ff', () => { verRutas = false; scene = 'comunas'; menuT = 0; });
   button('🛣️ ENTRE COMUNAS', W / 2 + 78, H - SAFE_B - 112, 148, 40, '#ffb3e6', () => { verRutas = true; scene = 'comunas'; menuT = 0; });
@@ -1903,7 +1948,7 @@ function drawLevels(){
   LV.forEach((L, i) => {
     const y = top + i * (h + 10), ok = unlocked(i), sv = SAVE[L.id];
     ctx.fillStyle = ok ? 'rgba(30,36,46,.92)' : 'rgba(30,36,46,.6)'; ctx.strokeStyle = ok ? '#ffd23f' : '#555'; ctx.lineWidth = 2; rr(16, y, W - 32, h, 14); ctx.fill(); ctx.stroke();
-    emoji(ok ? (L.night ? '🌙' : L.rain ? '🌧️' : CARGO[L.cargo].ico === '🟠' ? '🍩' : CARGO[L.cargo].ico) : '🔒', 52, y + h / 2, 34);
+    emoji(ok ? (L.night ? '🌙' : L.rain ? '🌧️' : cargoDe(L).ico === '🟠' ? '🍩' : cargoDe(L).ico) : '🔒', 52, y + h / 2, 34);
     txt(`${i + 1}. ${L.name}`, 82, y + h * 0.32, 18, ok ? '#fff' : '#888', 'left', true, W - 200);
     ctx.font = '700 12px Arial'; ctx.fillStyle = ok ? '#bcd' : '#777'; ctx.textAlign = 'left'; ctx.fillText(`${L.frm} → ${L.to}`, 82, y + h * 0.62, W - 200);
     ctx.fillText(`${(L.best / 1000).toFixed(1)} km${L.night ? ' · noche' : ''}${L.rain ? ' · lluvia' : ''}${L.rush ? ' · hora punta' : ''}`, 82, y + h * 0.84, W - 200);
@@ -1915,7 +1960,7 @@ function drawLevels(){
 }
 function drawIntro(){
   UI = []; menuBg();
-  const L = LV[G.i], C = CARGO[L.cargo];
+  const L = LV[G.i], C = cargoDe(L);
   ctx.fillStyle = 'rgba(25,30,38,.94)'; ctx.strokeStyle = '#ffd23f'; ctx.lineWidth = 3; const y0 = SAFE_T + 40, ch = H - y0 - SAFE_B - 130; rr(16, y0, W - 32, ch, 18); ctx.fill(); ctx.stroke();
   emoji(C.ico === '🟠' ? '🍩' : C.ico, W / 2, y0 + 50, 56);
   txt(`NIVEL ${G.i + 1}: ${L.name.toUpperCase()}`, W / 2, y0 + 112, 22, '#ffd23f', 'center', true, W - 60);
@@ -1959,7 +2004,10 @@ function drawEnd(){
   if (ok && G.i + 1 < LV.length) button('SIGUIENTE NIVEL', W / 2, by, 260, 56, '#7dff8a', () => { G = { i:G.i + 1, time:0 }; scene = 'intro'; menuT = 0; }, true);
   else if (ok) button('¡TERMINASTE! VOLVER', W / 2, by, 280, 56, '#7dff8a', () => { scene = 'levels'; menuT = 0; }, true);
   button('REINTENTAR', W / 2, by + 66, 220, 48, '#ffd23f', () => startLevel(G.i), !ok);
-  button('NIVELES', W / 2, by + 124, 180, 44, '#9fd8ff', () => { scene = 'levels'; menuT = 0; });
+  button('NIVELES', W / 2 - 92, by + 124, 170, 44, '#9fd8ff', () => { scene = 'levels'; menuT = 0; });
+  button('📤 COMPARTIR', W / 2 + 92, by + 124, 170, 44, '#ffb3e6', compartir);
+  if (G.retoBest) txt('📅 Desafío del día · tu mejor: ' + fmtT(G.retoBest), W / 2, by - 48, 14, '#ffe14d', 'center', true, W - 40);
+  if (shareT > 0){ shareT -= 1 / 60; ctx.globalAlpha = Math.min(1, shareT); txt(shareMsg, W / 2, by - 72, 13, '#7dff8a', 'center', true, W - 30); ctx.globalAlpha = 1; }
 }
 
 // ---------- Bucle ----------
@@ -1971,6 +2019,7 @@ function frame(dt){
   if (scene === 'title') drawTitle();
   else if (scene === 'levels') drawLevels();
   else if (scene === 'comunas') drawComunas();
+  else if (scene === 'ranking') drawRanking();
   else if (scene === 'intro') drawIntro();
   else if (scene === 'play') drawPlay();
   else if (scene === 'end') drawEnd();
@@ -1987,6 +2036,7 @@ function loop(now){
   requestAnimationFrame(loop);
 }
 resize();
+if (RETO){ G = { i:Math.min(RETO.lv, LV.length - 1), time:0 }; scene = 'intro'; }   // llegó con ?reto=hoy: directo al desafío
 requestAnimationFrame(loop);
 window.EH = { goLevels(){ scene = 'levels'; }, get G(){ return G; }, startLevel, frame, update, hz:populate, get scene(){ return scene; }, ED, route, takeMetro, setVeh:v => { VSEL = v; } };
 </script>

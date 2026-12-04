@@ -87,6 +87,13 @@ Decisión del usuario: las 34 comunas del Gran Santiago (32 de la provincia de S
 - Bot: 12/12 etapas OK.
 - Pendiente opcional: etapas desde/hacia Maipú (su mapa usa otro generador, `tools/build_data.py`).
 
+
+### 2026-12-03 (noche): Compartir, desafío del día y ranking
+- **📤 Compartir** en la pantalla final: usa el menú de compartir del celular (o copia el texto) con el resultado y el enlace `?c=<comuna>`.
+- **📅 Desafío del día:** comuna + nivel elegidos con un hash de la fecha (igual para todos); enlace `?c=<comuna>&reto=AAAA-MM-DD` abre directo el nivel; guarda tu mejor tiempo del día.
+- **🏆 Ranking de comunas:** lee el contador público de GoatCounter por comuna. **Requiere activar** en GoatCounter → Settings → "Allow adding visitor counts on your website" (hoy responde 403; mientras tanto muestra "aún no tiene datos").
+- Ideas del agente en `investigacion/IDEAS-MEJORAS.md` (28 ideas + 11 problemas).
+
 ## Controles
 - **Táctil:** el auto acelera solo. Arrastra el dedo para moverte de pista. En cada cruce aparecen ⬅ ⬆ ➡ con el nombre de la calle; si no eliges, sigue el GPS (que respeta los sentidos). Botón **FRENO** (o dos dedos).
 - **Teclado:** ← → pista · ↑ acelerar · ↓ / Espacio frenar · A / W / D girar en el cruce · P pausa · M sonido.

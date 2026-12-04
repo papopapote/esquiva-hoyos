@@ -129,7 +129,7 @@
    "cazuela": "🍲 ¡Cazuela calentita! 🎸",
    "humitas": "🌽 ¡Humitas con tomate! 🎸",
    "kuchen": "🍰 ¡Kuchen para la junta! 🎸",
-   "propia": "🎸 ¡Chica ricaaa... digo, show perfecto! 🎸",
+   "propia": "🎸 ¡Show perfecto! ¡Otra, otra! 🎸",
    "puesto": "🐚 ¡Puesto abastecido! 🎸"
   },
   "efecto": "selfie",
@@ -147,7 +147,7 @@
    "lab": "GUITARRA AFINADA",
    "fail": "La guitarra se desafinó: ahora suena a bocina.",
    "story": "{ALC} tiene show en {B} y dejó su guitarra en {A}. Cada hoyo la desafina.",
-   "fin": "🎸 ¡Chica ricaaa... digo, show perfecto!"
+   "fin": "🎸 ¡Show perfecto! ¡Otra, otra!"
   },
   "gent": "conchalino"
  }
